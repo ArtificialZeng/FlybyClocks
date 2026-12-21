@@ -1,0 +1,6 @@
+# Keep the byte-for-byte snapshots and generated results stable across platforms.
+*.nc binary
+*.xz binary
+*.gz binary
+data/light*.txt -text whitespace=cr-at-eol
+data/usg.json -text

@@ -1,0 +1,5 @@
+file,url,sha256_raw
+glm.json,https://neo-bolide.ndc.nasa.gov/service/event/public,74e90c25808758db7fd0ba7266fc47e1252823d3eacf70cb358c9c2f1fda977e
+usg.json,https://ssd-api.jpl.nasa.gov/fireball.api?vel-comp=true,8b1561636e1e3c59519d9e60d737a7d146ee52632f79253c6c801ee567759bbd
+light.txt,https://cneos.jpl.nasa.gov/fireballs/lc/2023.217.195449.txt,dc05376513091abc8c77578e876f9b847319cdc7008c59079a19431763fc0788
+light22.txt,https://cneos.jpl.nasa.gov/fireballs/lc/2022.188.014925.txt,f53ca4f32802737fe716972e327e7b4711e1f3d1713f0f35445b33c0164c7081
