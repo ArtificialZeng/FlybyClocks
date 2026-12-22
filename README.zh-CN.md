@@ -1,6 +1,21 @@
-# FlybyClocks · 火流星、小行星飞掠与系外行星
+# FlybyClocks · 天象几何与天文档案
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
+
+## 从地球看太阳与月亮
+
+以下四项研究按理想地平线推算几何位置，涉及人口时使用固定地图。实际观测还受天气和地形影响。
+
+| 专题 | 代表性发现 | 记录 |
+| --- | --- | --- |
+| [一分钟的全食与 75 条日食路径](studies/Totality/README.zh-CN.md) | 在固定的 2025 年人口图上比较本世纪 75 场全食阶段。2009 年 7 月 22 日连续约一分钟，每秒本影覆盖的居住人口都超过其余任一场的全程覆盖人口。 | [1](studies/Totality/README.zh-CN.md#r004) |
+| [日出带经过两座城市和一块大西洋岩礁](studies/Sunrise/README.zh-CN.md) | 2027 年 9 月 27 日东八区约 05:44:34 起的一分钟，全球约 6,548 万或 6,713 万居民的住址迎来日出。上海、马尼拉各半径 25 公里的圆合占 55.34% 或 56.14%。 | [3](studies/Sunrise/README.zh-CN.md#r005) |
+| [月亮同时升在多少人的住址上空？](studies/Moon/README.zh-CN.md) | 北京时间 2026 年 12 月 24 日 05:54，两版 2025 年地图分别有 73.62 亿、74.01 亿人的住址上空有月亮。05:51:20 至 05:57:20 全段超过本世纪太阳的瞬时上界。 | [5](studies/Moon/README.zh-CN.md#r019) |
+| [月全食中的四处地平线](studies/FourHorizons/README.zh-CN.md) | 按 NASA 目录，取每场以食甚为中心的中间 80% 时段。85 场均能找到四个地点，开头和结尾四种升落对调。 | [6](studies/FourHorizons/README.zh-CN.md#r024) |
+
+[按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
+
+## 火流星、小行星飞掠与系外行星
 
 一份天文记录从仪器测量到公开发布，哪些信息会改变？这里有两种可以亲手核对的例子。一种追踪同一个数字怎样从正数变成负数，另一种追踪同一颗小行星从首次成像到公报发布的时间差。
 

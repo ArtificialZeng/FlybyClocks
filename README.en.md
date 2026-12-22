@@ -1,6 +1,21 @@
-# FlybyClocks · Fireballs, asteroid flybys and exoplanets
+# FlybyClocks · Sky geometry and astronomical records
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
+
+## The Sun and Moon from Earth
+
+These four studies use modeled horizons and fixed population maps where relevant. They describe possible geometry and residential coverage. Actual observing conditions vary.
+
+| Study | One finding | Records |
+| --- | --- | --- |
+| [One minute of totality across 75 eclipse paths](studies/Totality/README.md) | For about a minute on 22 July 2009, each second of totality covered more residents’ homes than the entire path of any other event in a set of 75 solar eclipses. | [1](studies/Totality/README.md#r004) |
+| [A sunrise over two cities and a rock in the Atlantic](studies/Sunrise/README.md) | In a minute starting around 05:44:34 UTC+8 on 27 September 2027, two 25 km circles accounted for 55.34% or 56.14% of the global sunrise population on two maps. | [3](studies/Sunrise/README.md#r005) |
+| [How many homes have the Moon above the horizon?](studies/Moon/README.md) | At 05:54 UTC+8 on 24 December 2026, two maps placed the Moon above the homes of 7.362 and 7.401 billion people. The six-minute interval around this instant exceeded the modeled solar upper bound for the century. | [5](studies/Moon/README.md#r019) |
+| [Four horizons during a lunar eclipse](studies/FourHorizons/README.md) | For each of 85 total lunar eclipses, four sites exchange the rising and setting events between the endpoints of the middle 80% of totality. | [6](studies/FourHorizons/README.md#r024) |
+
+[Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
+
+## Fireballs, asteroid flybys and exoplanets
 
 What changes between an astronomical observation and a public record? The studies below track a measurement through two ways of reading the same bits, a spacecraft position through two archives, and an asteroid observation through to a published circular.
 
