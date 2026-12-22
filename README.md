@@ -1,104 +1,61 @@
-# FlybyClocks · 从小行星飞掠到火流星观测
+# FlybyClocks · Fireballs, asteroid flybys and exoplanets
 
-[English](README.en.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
+[English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
-一份天文记录从仪器测量到公开发布，哪些信息会改变？这里有两种可以亲手核对的例子。一种追踪同一个数字怎样从正数变成负数，另一种追踪同一颗小行星从首次成像到公报发布的时间差。
+What changes between an astronomical observation and a public record? The studies below track a measurement through two ways of reading the same bits, a spacecraft position through two archives, and an asteroid observation through to a published circular.
 
-## 研究索引
-
-按证据的直接程度和对数据使用者的影响排序。两项火流星核查来自同一份目录。
-
-| 排名 | 课题 | 主要发现 | 复核入口 |
+| Rank | Study | Finding | Evidence |
 |---:|---|---|---|
-| 1 | [火流星的负能量读数](studies/glm/) | 两次火流星观测的 1,853 个闪光组中，708 组发生符号翻转。按卫星文件规定解码后，分组能量和分别为接口直接求和的 11.76 和 28.03 倍。 | [双案例脚本](studies/glm/spotcheck.py) · [结果表](studies/glm/results/energy.csv) |
-| 2 | [两颗卫星为何出现在同一位置](studies/glm/#positions) | 2,826 条双星记录中有 204 条的两组卫星坐标完全相同。195 条取得双侧源文件，名义星下点经度相隔约 62°。 | [目录](studies/glm/results/dual_catalog.csv) · [源文件核对](studies/glm/results/attachments.csv) |
-| 3 | [小行星飞过地球时，谁已经看见了它？](#flybys) | 1,144 次已编目飞掠中，94 次在最近点前已有两站复测记录，专门公报在最近点后发布。 | [双站清单](data/pairs.csv) · [公报核对](data/papers.csv) · [方法](docs/methods.md) |
+| 1 | [Negative energy readings in two fireball light curves](studies/glm/README.en.md) | 708 of 1,853 groups changed sign. Standard decoding yielded sums 11.76 and 28.03 times the corresponding sums of the event API values. | [Offline check](studies/glm/spotcheck.py) · [Totals](studies/glm/results/energy.csv) |
+| 2 | [Two satellites at one reported position](studies/glm/README.en.md#positions) | 204 of 2,826 dual-platform records assigned identical coordinates to the two satellites. Both source files were available in 195 cases. | [Catalogue](studies/glm/results/dual_catalog.csv) · [File comparisons](studies/glm/results/attachments.csv) |
+| 3 | [Before the circular](#flybys) | In 94 of 1,144 catalogued passes, two stations met the observation criterion before closest approach and the dedicated circular came later. | [Station pairs](data/pairs.csv) · [Circulars](data/papers.csv) · [Methods in Chinese](docs/methods.md) |
+| 4 | [Exoplanet masses](studies/PlanetReplay/README.md) | A radius lookup came within 10% of **50 of 50** earlier formula masses and **5 of 50** later literature values for the same planets. The comparison depends on how the reference masses were obtained. | [Planet table](studies/PlanetReplay/replay.csv) · [Offline report](https://github.com/ArtificialZeng/FlybyClocks/raw/refs/heads/main/studies/PlanetReplay/PlanetReplay.html) |
 
-**解读范围**　火流星的两个倍数只比较同一仪器的两种读法，不能用来修订撞击当量。公报时间也无法单独确定预警时间。
+The order reflects the directness of the evidence and its implications for archive users. The two GLM checks share one catalogue. The energy ratios apply only to the two readings of the same instrument data. They cannot revise impact yields.
 
-[![两次火流星的分组能量曲线。绿色为按源文件解码的数值，红色为事件接口返回的数值。](studies/glm/energy.png)](studies/glm/)
+[![Green traces show standard NOAA group energies, red traces show the public event values. Each step represents 40 ms.](studies/glm/energy.png)](studies/glm/README.en.md)
 
 <a id="flybys"></a>
 
-## 小行星飞过地球时，谁已经看见了它？
+## Before the circular
 
-2024 年 6 月 6 日，世界时 16 时 34 分，小行星中心刊出了一份[关于 2024 LH1 的电子公报](https://www.minorplanetcenter.net/mpec/K24/K24L71.html)。那时，这颗小行星已经越过离地球最近的位置约两个半小时。
+By the time the Minor Planet Center published its [circular on 2024 LH1](https://www.minorplanetcenter.net/mpec/K24/K24L71.html) on June 6, the asteroid had already passed Earth about two and a half hours earlier.
 
-如果只读公报的落款，很容易以为人们发现得太晚了。
+Yet [ESA's observers](https://neo.ssa.esa.int/-/2024-lh1-the-second-closest-close-approach) had time to point a telescope in Hawaii at the object before closest approach. Their Meerkat system had issued a close-approach notice. ESA described a close pass and gave no exact timestamp for that notice.
 
-但[欧洲航天局的观测纪要](https://neo.ssa.esa.int/-/2024-lh1-the-second-closest-close-approach)记下了另一件事。观测报告送达小行星中心后几分钟，Meerkat 系统就发出了近距离飞掠提示。距离最近点还有几分钟时，夏威夷的观测者甚至来得及再拍一次。目标在天空中移动得很快，望远镜跟踪恒星，让小行星在 20 秒曝光中穿过视场。
+![The discovery mark, second qualifying station, closest approach and circular publication for 2024 LH1, plotted in UTC.](figures/lh1.png)
 
-![2024 LH1 的四个时间点。09 时 26 分左右为发现标记，10 时 34 分达到两站复测条件，14 时抵达最近点，16 时 34 分发布公报。](figures/lh1.png)
+| 6 June 2024 UTC | What the record shows |
+|---|---|
+| 09:25:59 | Discovery-marked measurement at station 703. ESA gives 09:21 in its account. |
+| 10:34:02 | Stations 703 and T08, about 4,672 km apart, each had two qualifying measurements. |
+| 14:00:31 | Closest approach reconstructed from the current orbit. |
+| 16:34:03 | Publication time in MPC metadata. |
 
-这是一条**近距离飞掠提示**。ESA 没有说它会撞击地球，也没有公布提示发出的准确时刻。时间线上特意留出了这个未知数。
+## The missing clock
 
-## 一张已有的统计表，留下了一个问题
+[iXam](https://www.ixam.net/en/blog/2026/12/near-earth-asteroids-found-after-passing/) had counted 1,144 cataloged asteroid passes within one lunar distance of Earth's center in 2016–2025. Discovery-marked observations preceded closest approach for 554 passes and followed it for 590. We asked a different question. How often was the first matching object-specific circular published after a pass for which the discovery observation already existed?
 
-[iXam 已经统计过](https://www.ixam.net/en/blog/2026/12/near-earth-asteroids-found-after-passing/)，2016–2025 年有 1,144 次已编目的近地小行星飞掠，最近时距地心不超过一倍平均地月距离。其中 554 次的发现观测早于最近点，590 次晚于最近点。
+The [JPL orbit table](https://ssd-api.jpl.nasa.gov/doc/cad.html) records closest approach in TDB. We converted the Julian dates to UTC before comparing them with observation and publication times. That removes a difference of about a minute.
 
-我们沿着这张表继续追问。**在飞掠前已经拍到的 554 次里，有多少次要到飞掠后才能查到一份专门以它为题的公报？**
+Our first count was 170. Then we found [a circular linking 2018 GY3 to 2008 GY21](https://www.minorplanetcenter.net/mpec/K18/K18GC3.html). The 2018 announcement came after the April 10 pass. The [2008 circular](https://www.minorplanetcenter.net/mpec/K08/K08G80.html) predated it by a decade. Using the earliest circular across known aliases removed one case. The later identification cannot tell us what observers knew on April 10.
 
-要回答它，得把三个时钟拨到同一时区。
+Of the 554 passes, 375 already had a matching circular, **169 had one published later**, and 10 had no match.
 
-| 时钟 | 能查到什么 | 仍然不知道什么 |
-|---|---|---|
-| 望远镜 | 小行星中心现存记录中带发现星号的观测时间 | 当时是否已认出目标，报告何时送达 |
-| 轨道 | NASA/JPL 用当前轨道重建的地心最近点 | 当时的观测者知道多少轨道信息 |
-| 公报 | 当前编号或已知旧编号下最早匹配的专门电子公报 | 候选何时上线，谁在何时收到了提示 |
+## How much had telescopes recorded?
 
-还有一个小陷阱。[JPL 的时刻字段](https://ssd-api.jpl.nasa.gov/doc/cad.html)用太阳系质心动力学时 TDB，公报用世界时。两列数字直接比较，在研究时段会差约一分钟。我们从儒略日重新换算成 UTC，然后才比较先后。
+We required two ground stations at least 1,000 km apart, including the discovery station. Each needed two optical measurements at least a minute apart, from the discovery mark up to a conservative cutoff before closest approach. That left 106 cases. Requiring both stations in the [circular index](https://projectpluto.com/mpecs/mpecs.htm) left **94**. The index lists only the first few stations.
 
-## 从 170 次到 169 次，一个旧编号改了答案
+![The 94 passes on logarithmic axes. Horizontal distance is the time from both stations meeting the criterion to closest approach. Height is time from closest approach to publication.](figures/pairs.png)
 
-第一次按现有编号检索，得到 170 次。检查旧编号时，2018 GY3 让这个数字减了一。
+*Each dot represents a pass. Further right means the two stations completed their measurements earlier. Higher means the first circular appeared later.*
 
-- **2008 年 4 月**，小行星中心曾以 [2008 GY21](https://www.minorplanetcenter.net/mpec/K08/K08G80.html) 发布过公报。
-- **2018 年 4 月 10 日**，按今天的轨道回算，目标飞过地球。5 天后又有一份以 [2018 GY3](https://www.minorplanetcenter.net/mpec/K18/K18GA2.html) 为题的公报。
-- [后续公报把两个编号关联起来](https://www.minorplanetcenter.net/mpec/K18/K18GC3.html)。按最早公报计，这一例必须移出。今天能把两次记录连上，也不能证明飞掠前人们就已知道它们是同一个目标。
+The median lead from the two-station criterion to closest approach was 9.33 hours. The separate median interval from closest approach to publication was 11.74 hours. In 63 cases both stations met the criterion at least six hours before the pass.
 
-修正后，554 次中有 375 次在飞掠前已有匹配公报，**169 次在飞掠后刊出**，另 10 次没有匹配到。保留这 10 次作为未知，169 次占全部 554 次的 30.5%。
+We also looked in the other direction. Of the 590 passes with later discovery marks, 17 now have earlier measurements on file. An archived exposure does not establish when someone recognized the object. **Neither clock measures missed warnings.** [NASA Scout](https://cneos.jpl.nasa.gov/scout/intro.html) describes how candidates are monitored before formal confirmation.
 
-![从一千一百四十四次已编目近距离飞掠，到五百五十四次发现观测在前，一百六十九次公报在后，九十四次达到双站复测及索引条件。](figures/selection.png)
+## Reproduce
 
-## 如果一张照片还不够
+Run `python3 verify.py` from the repository root with Python 3.10 or later. The offline check covers 1,303 passes including the 2026 extension, 1,286 objects and 56,925 measurement rows. It checks four timestamps against [circular excerpts](data/circular_observations.csv) in 52 historical and three later cases.
 
-一个星号只能指向一次观测。我们想知道，在公报晚于飞掠的这些案例里，有多少次在相距很远的两个地方，都已经留下了重复观测？
-
-我们回到逐条观测档案，要求发现站和另一个相距至少 1,000 公里的地面站，各有两条至少间隔 60 秒的光学观测。只算发现标记起、留足最近点时间误差后仍在飞掠前的记录。先得到 106 次。再要求两站的代码都能在[公报索引](https://projectpluto.com/mpecs/mpecs.htm)里找到，剩下 **94 次**。索引只列最前面的几个站号，另外 12 次仍可能有充分观测。
-
-以开篇的 2024 LH1 为例。两站相隔约 4,672 公里，下面的四个时刻都能在[原公报](https://www.minorplanetcenter.net/mpec/K24/K24L71.html)中找到相应记录。
-
-| 站号 | 第一条入选观测（UTC） | 相隔至少一分钟的下一条 |
-|---|---|---|
-| 703 | 09:25:59 | 09:29:20 |
-| T08 | 10:30:03 | 10:34:02 |
-
-取两站中较晚达成条件的时刻 10:34:02，距离最近点还有约 3 小时 26 分。ESA 纪要把发现写作 09:21，MPC 星号记录约为 09:26。我们分别保留这两种说法，统计统一使用后者。
-
-![94 次飞掠的双站观测提前量与公报晚于最近点的时长。每点一次飞掠，两轴均使用对数刻度。](figures/pairs.png)
-
-在这 94 次里，双站达到条件时距离最近点的中位数是 **9.33 小时**，公报晚于最近点的中位数是 **11.74 小时**。两者分开计算。63 次至少提前 6 小时已有双站记录，39 次的公报在最近点一天以后才刊出。
-
-## 反过来查，又遇到一件怪事
-
-最初那 590 次标记为飞掠后发现的事件，今天的档案里有 **17 次**能找到更早、甚至早于最近点的观测。把条件收紧到飞掠前一周内、同一站至少两条相隔一分钟的光学记录，仍有 5 次。[逐事件核对表](data/raw_check.csv)保留了这些记录。
-
-一张照片的拍摄时刻和人们知道照片里有什么，可以相隔很久。正向看，公报时间可能让我们低估飞掠前已有的观测。反向看，把档案里最早的照片当成发现时间，又可能高估当时掌握的信息。
-
-**94 是满足观测条件的飞掠次数。现有档案不足以计算漏警率。** 若要讨论当时的告警，需要当时的候选页、轨道解和系统消息记录。[NASA Scout](https://cneos.jpl.nasa.gov/scout/intro.html)介绍了正式确认前怎样追踪候选目标。
-
-## 亲手复算
-
-下载仓库，在根目录用 Python 3.10 或更高版本运行。无需联网或安装第三方包。
-
-```sh
-python3 verify.py
-```
-
-主样本和 2026 年延伸样本共覆盖 1,303 次飞掠、1,286 个天体和 56,925 行观测。脚本重新配对发现星号、最近点与公报，计算站距并检查 55 个双站案例的公报观测摘录。成功时输出 `PASS`。
-
-[全部飞掠](data/events.csv) · [四条关键观测及公报链接](data/pairs.csv) · [公报中的观测摘录](data/circular_observations.csv) · [旧编号、误差与跨期检验](docs/methods.md)
-
----
-
-快照取自 2026 年 12 月 20 日 UTC。研究只覆盖已编目目标。双站条件是探索性分析，未经外部预注册或同行评审。数据来自 NASA/JPL Solar System Dynamics、Minor Planet Center、Project Pluto 等，完整出处见[来源说明](docs/methods.md#资料来源)。
+Data snapshot 20 December 2026 UTC. Sources include NASA/JPL Solar System Dynamics, the Minor Planet Center, Project Pluto, ESA and iXam. The station test was exploratory. This independent archive analysis has not been externally preregistered or peer reviewed. It cannot estimate the population of undiscovered objects.

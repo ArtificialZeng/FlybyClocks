@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Planet Replay · Exoplanet Archive audit</title>
+<style>
+*{box-sizing:border-box}html[lang="en"] .z,html[lang="zh-CN"] .e{display:none}body{margin:0;background:#f7f5ed;color:#112c3a;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}a{color:#006a68;text-underline-offset:3px}header{background:#0d2739;color:#fdf8ed}header>div,main{max-width:1030px;margin:auto;padding:27px 34px 35px}
+nav,.row,.options,article,.barline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{border-bottom:1px solid #ffffff52;padding-bottom:19px;color:#9be0d6}nav b,.label,small{font:600 13px/1.45 ui-monospace,monospace;letter-spacing:.06em}button,select,input{font:inherit;max-width:100%;border:1px solid #91a7b2;border-radius:5px;background:#fff;padding:7px 12px;color:inherit}button,select{cursor:pointer}nav button{background:transparent;font-size:14px}h1,h2,h3{font-family:Georgia,"Songti SC",serif;font-weight:500;letter-spacing:-.035em;line-height:1.1}h1{font-size:clamp(36px,6vw,65px);margin:30px 0 14px;max-width:890px}h2{font-size:clamp(29px,4.2vw,42px);margin:5px 0 13px}h3{font-size:24px;margin:10px 0}
+p{max-width:835px;margin:10px 0 16px}header p{color:#d5e2eb;font-size:18px;margin-bottom:17px}.options{justify-content:start;align-items:end;margin:17px 0;gap:10px 20px}.options label{display:flex;flex-direction:column;gap:5px;font-size:14px}.options select{font-size:16px}.panel{padding:25px;background:white;border:1px solid #cbd7d7;border-radius:10px}.numbers{display:grid;grid-template-columns:1fr 1fr;gap:32px}strong.score{display:block;font:500 56px/1.35 Georgia,serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:7px}.dots span{aspect-ratio:1;border-radius:50%;max-width:27px;background:#f6f8f7;border:1px solid #c1cccd}.dots .yes{background:#007f73;border-color:#007f73}#newdots .yes{background:#bb4c25;border-color:#bb4c25}.teal,.label{color:#006d66}.orange{color:#ae401e}.note,footer{font-size:14px;color:#47616e}.note{margin:19px 0 0}.title{display:block;font-weight:630}section{margin:38px 0;border-top:1px solid #aababa;padding-top:25px}.tag{color:#a73f1b;font-weight:bold}.scroll{max-height:480px;overflow:auto;border:1px solid #b9c9cd;background:white}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4;font-variant-numeric:tabular-nums}td,th{padding:10px 13px;border-bottom:1px solid #dde4e6;text-align:right}th:first-child,td:first-child,td:last-child{text-align:left}th{position:sticky;top:0;color:white;background:#1c4154;font-weight:550}tr:nth-child(even){background:#f0f4f4}td.good{color:#006a61;font-weight:650}td.miss{color:#9a441f}.case{background:#ebf1ed;border-left:4px solid #137a70;padding:19px 20px;margin-top:19px}.case .scroll{max-height:none}.case td:last-child{text-align:right}.case td.match{background:#c9ebe4;font-weight:650}.case tr:first-child td{background:#f4e5d3;font-weight:600}footer{border-top:1px solid #aababa;padding:20px 0 50px}footer a{display:inline-block;margin-right:12px}summary{cursor:pointer;color:#00665c;font-weight:600}details{margin-top:20px}
+@media(max-width:650px){header>div,main{padding:18px 16px 26px}.panel,.case{padding:14px}.options{display:grid;grid-template-columns:1fr 1fr}.options label:last-child{grid-column:1/-1}.options select{width:100%;min-width:0;padding:8px}.numbers{gap:15px}.dots{gap:4px}.title{font-size:14px;min-height:44px}strong.score{font-size:38px}.scroll{font-size:13px}td,th{font-size:13px;padding:9px 8px}nav b{font-size:11px}h1{line-height:1.18}.row{align-items:start}.case table{min-width:360px}#list{min-width:690px}#case{width:100%}.note{font-size:13px}}
+</style></head>
+<body><header><div><nav><b>PLANET REPLAY　/　01</b><button id="lang">简体中文</button></nav>
+<h1><span class="e">Same 50 planets. A different answer key.</span><span class="z">同样 50 颗行星，换一份答案。</span></h1>
+<p class="e">A simple radius lookup matched every old formula mass within 10%. When we checked those same estimates against later papers, just five matched.</p>
+<p class="z">只用半径查表，50 颗行星的估算值全部落在旧公式值的 10% 以内。保持估算值不变，换成后来论文的质量估计，只有 5 颗达标。</p>
+<nav style="border:0;padding:4px 0"><b>NASA EXOPLANET ARCHIVE　·　21 DEC 2026 UTC</b></nav>
+</div></header>
+<main>
+<div class="label"><span class="e">01　REPLAY THE TEST</span><span class="z">01　重做对照试验</span></div>
+<p class="e">For each planet, use its old radius. Find the nine closest radii on a log scale among formula entries orbiting other stars, include ties, then take the median mass. Change the settings below to see where the result holds.</p>
+<p class="z">取每颗行星的历史半径，在围绕其他恒星运行、质量由公式给出的行星中，按半径的对数距离找最近的 9 颗，并列全部计入。用它们的质量中位数作估计。可在下方改变检验条件。</p>
+<div class="options"><label><span class="e">Old export</span><span class="z">旧表</span><select id="year"><option value="2022">2022-11</option><option value="2023">2023-04</option></select></label>
+<label><span class="e">Neighbours</span><span class="z">相邻数</span><select id="near"><option>1</option><option>5</option><option selected>9</option><option>21</option></select></label>
+<label><span class="e">Tolerance</span><span class="z">相对误差上限</span><select id="tol"><option>5%</option><option selected>10%</option><option>20%</option><option>50%</option></select></label>
+<label><span class="e">Selection</span><span class="z">筛选条件</span><select id="filter"></select></label></div>
+<div class="panel">
+<div class="numbers"><div><span class="title"><span class="e">Against old formula values</span><span class="z">对照旧表的公式值</span></span><strong class="score teal" id="old"></strong><div class="dots" id="olddots"></div></div>
+<div><span class="title"><span class="e">Against later paper values</span><span class="z">对照后来论文的点估计</span></span><strong class="score orange" id="now"></strong><div class="dots" id="newdots"></div></div></div>
+<p id="legend" class="note"></p></div>
+<details open><summary><span class="e">How 2,800 entries became 50</span><span class="z">从 2,800 条记录到 50 颗行星</span></summary>
+<p class="e">In the November 2022 export, 2,800 masses came from a mass–radius relationship. In December 2026, 2,662 still did, 65 matched a literature point estimate, 45 an upper limit, 15 another label and 13 had no exact name match. Of the 65, 50 passed the filters below. Those 50 orbit 39 stars.</p>
+<p class="z">2022 年 11 月旧表有 2,800 个质量值来自质量与半径的经验关系。到 2026 年 12 月，2,662 个仍沿用公式，65 个配到文献点估计，45 个配到上限，15 个属于其他标记，13 个未精确匹配到名称。65 个点估计中有 50 个通过下列筛选，涉及 39 颗恒星。</p>
+<p class="e">We required an exact planet name, orbital periods within 1%, a later paper with a matching mass, uncertainty and flag, and no earlier or undated mass entry in the current PS data through the old export month. The 2023 check overlaps the original sample. Both are selected follow-ups. These scores cannot estimate performance on all planets. A paper value is uncertain and can change.</p>
+<p class="z">行星名须完全一致，轨道周期变化不超过 1%，新质量、误差与限值标记须对应较晚发表的论文。现有 PS 表中，旧表当月及之前不能已有质量条目，也不能有日期不详的质量条目。2023 年对照与原样本重叠。两组都经过后续研究筛选，不能外推到所有行星。文献值也有不确定性，今后可能修订。</p></details>
+<section><div class="label"><span class="e">02　PLANET BY PLANET</span><span class="z">02　逐颗核验</span></div>
+<h2><span class="e">Where do the numbers diverge?</span><span class="z">哪些行星差得最远？</span></h2>
+<p class="e">All masses are in Earth masses. Error is the absolute gap divided by the later paper’s central estimate. The two reference columns change colour with your tolerance. Follow a paper link to inspect its assumptions.</p>
+<p class="z">质量以地球质量为单位。误差是查表值与论文中心值之差的绝对值除以论文中心值。两个对照列用颜色标示是否达标。点击文献可查看假设。</p>
+<div class="row" style="margin:15px 0"><input id="search" type="search" aria-label="Find planet or paper"><small id="count"></small></div><div class="scroll"><table id="list"></table></div>
+</section>
+<section><div class="label"><span class="e">03　CHECK THE SOURCE ROW</span><span class="z">03　核对原始参数解</span></div>
+<h2><span class="e">One paper can give two answers</span><span class="z">一篇论文可以给出多个解</span></h2>
+<p class="e">Across 6,488 planets we checked 10,060 groups of two or more fields attributed to the same paper on the same planet. Of 237 groups with multiple source rows, 11 had values that could each be found separately but never together in a single source row. Nine involve mass and density.</p>
+<p class="z">对 6,488 颗行星，我们把同一行星上指向同一文献的两个及以上参数放在一组，共核对 10,060 组。其中 237 组对应多条参数解，有 11 组的值逐项都能查到，却没有一个解同时列出这组值。9 组涉及质量和密度。</p>
+<div class="case"><div class="row"><select id="case" aria-label="Planet"></select><a id="paper"></a></div><p id="fields"></p><div class="scroll"><table id="matrix"></table></div><p class="note" id="about"></p></div>
+<p class="e">NASA documents that its composite catalogue combines sources. Even matching the paper citation can leave multiple solutions. When using several parameters together, select a single PS solution and keep its limits. This check concerns catalogue joins, not the validity of the underlying papers.</p>
+<p class="z">NASA 说明综合表会结合不同来源。即使参考文献一致，也可能对应多个解。联合使用参数时，应回到 PS 表选择同一条参数解并保留限值。这里核查的是目录中参数的组合方式，不能据此判定论文对错。</p>
+</section>
+<footer><b>NASA Exoplanet Archive　·　Caltech / IPAC</b><p class="e">Independent analysis of public records. Calculations and source hashes are in the companion evidence package. The November 2022 and April 2023 files are third-party copies. External links require a connection.</p><p class="z">独立分析公开档案。配套证据包包含计算程序及原文件校验值。两个历史文件均由第三方留存。外部链接需要网络。</p>
+<a href="https://exoplanetarchive.ipac.caltech.edu/docs/pscp_calc.html">NASA · PSCompPars</a><a href="https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html">NASA · PS</a><a href="https://github.com/Apechs-F/Apechs-F.github.io/blob/8ad0b6b3822e1800a0678351c8a69fbd27c2956a/PSCompPars_2022.11.30_22.37.05.csv">2022-11</a><a href="https://github.com/andr-line/zinzins-d-espace/blob/02bcc8d6d44ec0bb246175f733eef1bf187a6c9f/ExoPlanet/PSCompPars_2023.04.30_00.04.35.csv">2023-04</a></footer>
+</main>
+<script>
+const data=/*PAYLOAD*/,q=id=>document.getElementById(id),cn=()=>document.documentElement.lang==='zh-CN',T=(en,zh)=>cn()?zh:en
+const splitNames=new Set(data.split.map(x=>x.name))
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+function citation(r){return 'https://ui.adsabs.harvard.edu/abs/'+encodeURIComponent(r.code||r.bibcode)+'/abstract'}
+function update(){
+ let k=q('near').value,t=parseFloat(q('tol').value)/100,f=q('filter').value
+ let g=data.rows.filter(x=>x.yr===q('year').value&&[true,x.radius,!splitNames.has(x.name),x.code!=='2025AJ....169...90O',x.default][+f])
+ let hit=(x,key)=>Math.abs(x.values[k]-x[key])<=t*x[key]+1e-11
+ for(let [field,id] of [['old','olddots'],['now','newdots']]){
+  q(field).textContent=g.filter(r=>hit(r,field)).length+' / '+g.length
+  q(id).innerHTML=g.map(r=>'<span title="'+esc(r.name)+'" class="'+(hit(r,field)?'yes':'')+'"></span>').join('')
+ }
+ q('legend').textContent=T('Each dot is one planet, in the same order on both sides. Filled dots are within '+q('tol').value+' of the comparison value. Default settings are November 2022, nine neighbours, 10% and all screened planets.','两侧按相同顺序排列，每点代表一颗行星。实心点表示相对误差不超过 '+q('tol').value+'。标题对应默认条件，使用 2022 年 11 月旧表、9 颗近邻、10% 误差上限和全部入选行星。')
+ let err=x=>Math.abs(x.values[k]/x.now-1)
+ let rows=g.filter(r=>(r.name+' '+r.ref).toLowerCase().includes(q('search').value.trim().toLowerCase())).sort((a,b)=>err(b)-err(a))
+ q('count').textContent=T('Table','表格')+'　'+rows.length+' / '+g.length
+ const cell=(r,f)=>'<td class="'+(hit(r,f)?'good':'miss')+'">'+r[f]+'</td>'
+ q('list').innerHTML='<thead><tr>'+T(['Planet','Lookup','Formula','Paper','Error','Reference'],['行星','查表值','旧公式','论文值','误差','来源']).map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr><td>'+esc(r.name)+'</td><td>'+r.values[k]+'</td>'+cell(r,'old')+cell(r,'now')+'<td>'+(100*err(r)).toFixed(1)+'%</td><td><a href="'+citation(r)+'">'+esc(r.ref)+'</a></td></tr>').join('')+'</tbody>'
+}
+function displayCase(){
+ let r=data.split[+q('case').value],keys=r.fields.split(' '),names={pl_bmasse:T('Mass (Earth)','质量（地球）'),pl_orbincl:T('Inclination (°)','倾角 (°)'),pl_dens:T('Density (g/cm³)','密度 (g/cm³)'),pl_imppar:T('Impact parameter','撞击参数'),pl_orbsmax:T('Semi-major axis (au)','半长轴 (au)')}
+ q('paper').textContent=r.reference+' ↗';q('paper').href=citation(r)
+ q('fields').textContent=T('Teal cells match the composite value above. No row matches every field.','青绿色单元格与综合表对应参数相同。没有一行同时匹配全部参数。')
+ let parts=r.composite.split(' | ')
+ q('matrix').innerHTML='<thead><tr><th>'+T('Source','来源')+'</th>'+keys.map(x=>'<th>'+names[x]+'</th>').join('')+'</tr></thead><tbody>'+[r.composite,r.option1,r.option2,r.option3].filter(Boolean).map((s,i)=>'<tr><td>'+(i?'PS '+i:T('Composite','综合表'))+'</td>'+s.split(' | ').map((x,j)=>'<td class="'+(parts[j]===x?'match':'')+'">'+esc(x)+'</td>').join('')+'</tr>').join('')+'</tbody>'
+ q('about').textContent=T('Masses are in Earth masses. The < sign marks an upper limit. PS numbers label the order of the retrieved rows.','质量单位为地球质量。小于号表示上限。PS 编号只代表下载时各行的排列顺序。')+(r.name==='GJ 463 b'?T(' In Jupiter masses the two source rows give 3.4 at 27° and 3.6 at 152°.',' 换成木星质量，原始两行分别为 3.4 配 27° 和 3.6 配 152°。'):'')
+}
+function lang(zh){
+ document.documentElement.lang=zh?'zh-CN':'en';q('lang').textContent=zh?'English':'简体中文'
+ q('search').placeholder=T('Find a planet or paper','查找行星或文献')
+ let f=q('filter').value||'0'
+ q('filter').innerHTML=T(['All screened planets','Radius change ≤5%','Remove mixed rows','Remove Ofir et al.','PS default rows only'],['全部入选行星','半径变动不超过 5%','去除参数混用行星','去除 Ofir 等人的论文','仅保留 PS 默认解']).map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('')
+ q('filter').value=f;update();displayCase()
+}
+q('case').innerHTML=data.split.map((r,i)=>'<option value="'+i+'">'+esc(r.name)+'</option>').join('')
+q('case').onchange=displayCase
+for(let id of ['year','near','tol','filter'])q(id).onchange=update
+q('search').oninput=update
+q('lang').onclick=()=>lang(!cn())
+lang(location.hash==='#zh')
+</script></body></html>
