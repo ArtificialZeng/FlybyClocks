@@ -1,0 +1,238 @@
+name,reference,bibcode,fields,candidates,joint
+1RXS J160929.1-210524 b,Lachapelle et al. 2015,2015ApJ...802...61L,pl_bmasse pl_orbsmax,2,1
+GJ 463 b,Sozzetti 2023,2023A&A...670L..17S,pl_bmasse pl_orbincl,2,0
+GSC 06214-00210 b,Lachapelle et al. 2015,2015ApJ...802...61L,pl_bmasse pl_orbsmax,2,1
+Gaia22dkvL b,Wu et al. 2024,2024AJ....168...62W,pl_bmasse pl_orbsmax,7,1
+HD 100508 b,Wu et al. 2026,2026AJ....171..189W,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+HD 164604 b,Xiao et al. 2026,2026arXiv260210919X,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+HD 164604 c,Xiao et al. 2026,2026arXiv260210919X,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+HD 16760 b,Piccinini et al. 2026,2026A&A...707A.104P,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+HD 233832 b,Barbato et al. 2019,2019A&A...621A.110B,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax,2,1
+HD 5388 b,Piccinini et al. 2026,2026A&A...707A.104P,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+HD 6718 b,Piccinini et al. 2026,2026A&A...707A.104P,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+HD 89345 b,Yu et al. 2018,2018AJ....156..127Y,pl_bmasse pl_dens pl_rade pl_orbper pl_orbeccen pl_orbsmax pl_orbincl pl_imppar pl_trandep pl_trandur,2,1
+HIP 78530 b,Lachapelle et al. 2015,2015ApJ...802...61L,pl_bmasse pl_orbsmax,2,1
+K2-2016-BLG-0005L b,Specht et al. 2023,2023MNRAS.520.6350S,pl_bmasse pl_orbper pl_orbsmax,2,1
+KMT-2016-BLG-0212L b,Hwang et al. 2018,2018JKAS...51..197H,pl_bmasse pl_orbsmax,4,1
+KMT-2016-BLG-1105L b,Zang et al. 2023,2023AJ....165..103Z,pl_bmasse pl_orbsmax,6,1
+KMT-2016-BLG-1107L b,Hwang et al. 2019,2019AJ....157...23H,pl_bmasse pl_orbsmax,2,1
+KMT-2016-BLG-1337L b,Han et al. 2026,2026PASP..138c4401H,pl_bmasse pl_orbsmax,2,1
+KMT-2016-BLG-1397L b,Zang et al. 2018,2018AJ....156..236Z,pl_bmasse pl_orbsmax,2,1
+KMT-2016-BLG-1836L b,Yang et al. 2020,2020AJ....159...98Y,pl_bmasse pl_orbsmax,7,3
+KMT-2016-BLG-2142L b,Jung et al. 2018,2018AJ....156..208J,pl_bmasse pl_orbsmax,2,1
+KMT-2016-BLG-2321L b,Shin et al. 2024,2024AJ....167..269S,pl_bmasse pl_orbsmax,3,1
+KMT-2016-BLG-2397L b,Han et al. 2020,2020A&A...642A.110H,pl_bmasse pl_orbsmax,2,1
+KMT-2017-BLG-0165L b,Jung et al. 2019,2019AJ....157...72J,pl_bmasse pl_orbsmax,2,1
+KMT-2017-BLG-0428L b,Zang et al. 2023,2023AJ....165..103Z,pl_bmasse pl_orbsmax,3,1
+KMT-2017-BLG-1003L b,Zang et al. 2023,2023AJ....165..103Z,pl_bmasse pl_orbsmax,3,1
+KMT-2017-BLG-1038L b,Shin et al. 2019,2019AJ....157..146S,pl_bmasse pl_orbsmax,2,1
+KMT-2017-BLG-1146L b,Shin et al. 2019,2019AJ....157..146S,pl_bmasse pl_orbsmax,2,1
+KMT-2017-BLG-2197L b,Han et al. 2025,2025AJ....169..288H,pl_bmasse pl_orbsmax,2,1
+KMT-2018-BLG-0029L b,Gould et al. 2020,2020JKAS...53....9G,pl_bmasse pl_orbsmax,2,1
+KMT-2018-BLG-0087L b,Jung et al. 2022,2022AJ....164..262J,pl_bmasse pl_orbsmax,2,1
+KMT-2018-BLG-0247L b,Jung et al. 2022,2022AJ....164..262J,pl_bmasse pl_orbsmax,3,1
+KMT-2018-BLG-0885L b,Han et al. 2023,2023A&A...675A..71H,pl_bmasse pl_orbsmax,2,1
+KMT-2018-BLG-1025L b,Han et al. 2021,2021A&A...649A..90H,pl_bmasse pl_orbsmax,3,1
+KMT-2018-BLG-1292L b,Ryu et al. 2020,2020AJ....159...58R,pl_bmasse pl_orbsmax,3,1
+KMT-2018-BLG-1743L b,Han et al. 2021,2021A&A...652A.145H,pl_bmasse pl_orbsmax,2,1
+KMT-2018-BLG-1976L b,Han et al. 2021,2021A&A...650A..89H,pl_bmasse pl_orbsmax,2,1
+KMT-2018-BLG-1988L b,Han et al. 2022,2022A&A...658A..62H,pl_bmasse pl_orbsmax,2,1
+KMT-2018-BLG-1990L b,Ryu et al. 2019,2019AJ....158..151R,pl_bmasse pl_orbsmax,11,1
+KMT-2018-BLG-1996L b,Han et al. 2021,2021A&A...650A..89H,pl_bmasse pl_orbsmax,2,1
+KMT-2019-BLG-0253L b,Bhadra et al. 2026,2026AJ....172..281B,pl_bmasse pl_orbsmax,2,1
+KMT-2019-BLG-0298L b,Jung et al. 2023,2023AJ....165..226J,pl_bmasse pl_orbsmax,3,1
+KMT-2019-BLG-0371L b,Kim et al. 2021,2021AJ....162...17K,pl_bmasse pl_orbsmax,2,1
+KMT-2019-BLG-0414L b,Han et al. 2022,2022A&A...666A.132H,pl_bmasse pl_orbsmax,4,1
+KMT-2019-BLG-0578L b,Yang et al. 2025,2025AJ....169..295Y,pl_bmasse pl_orbsmax,2,1
+KMT-2019-BLG-1216L b,Jung et al. 2023,2023AJ....165..226J,pl_bmasse pl_orbsmax,7,1
+KMT-2019-BLG-1339L b,Han et al. 2020,2020AJ....160...64H,pl_bmasse pl_orbsmax,4,1
+KMT-2019-BLG-1367L b,Zang et al. 2023,2023AJ....165..103Z,pl_bmasse pl_orbsmax,3,1
+KMT-2019-BLG-1715L b,Han et al. 2021,2021AJ....161..270H,pl_bmasse pl_orbsmax,2,1
+KMT-2019-BLG-1806L b,Zang et al. 2023,2023AJ....165..103Z,pl_bmasse pl_orbsmax,5,1
+KMT-2020-BLG-0414L b,Zhang et al. 2024,2024NatAs...8.1575Z,pl_bmasse pl_orbsmax,2,1
+KMT-2020-BLG-0414L c,Zhang et al. 2024,2024NatAs...8.1575Z,pl_bmasse pl_orbsmax,2,1
+KMT-2021-BLG-0119L b,Shin et al. 2023,2023AJ....165....8S,pl_bmasse pl_orbsmax,4,1
+KMT-2021-BLG-0171L b,Yang et al. 2022,2022MNRAS.516.1894Y,pl_bmasse pl_orbsmax,11,1
+KMT-2021-BLG-0192L b,Shin et al. 2023,2023AJ....165....8S,pl_bmasse pl_orbsmax,6,1
+KMT-2021-BLG-0240L b,Han et al. 2022,2022A&A...664A.114H,pl_bmasse pl_orbsmax,6,1
+KMT-2021-BLG-0320L b,Han et al. 2022,2022A&A...664A..33H,pl_bmasse pl_orbsmax,2,1
+KMT-2021-BLG-0712L b,Ryu et al. 2023,2023AJ....165...83R,pl_bmasse pl_orbsmax,3,1
+KMT-2021-BLG-0748L b,Ryu et al. 2022,2022AJ....164..180R,pl_bmasse pl_orbsmax,3,1
+KMT-2021-BLG-0852L b,Han et al. 2026,2026PASP..138c4402H,pl_bmasse pl_orbsmax,2,2
+KMT-2021-BLG-0912L b,Han et al. 2022,2022A&A...658A..94H,pl_bmasse pl_orbsmax,2,1
+KMT-2021-BLG-1077L b,Han et al. 2022,2022A&A...662A..70H,pl_bmasse pl_orbsmax,2,2
+KMT-2021-BLG-1077L c,Han et al. 2022,2022A&A...662A..70H,pl_bmasse pl_orbsmax,2,2
+KMT-2021-BLG-1105L b,Ryu et al. 2023,2023AJ....165...83R,pl_bmasse pl_orbsmax,7,1
+KMT-2021-BLG-1150L b,Han et al. 2023,2023A&A...675A..36H,pl_bmasse pl_orbsmax,2,2
+KMT-2021-BLG-1253L b,Ryu et al. 2022,2022AJ....164..180R,pl_bmasse pl_orbsmax,5,1
+KMT-2021-BLG-1372L b,Ryu et al. 2022,2022AJ....164..180R,pl_bmasse pl_orbsmax,3,1
+KMT-2021-BLG-1391L b,Ryu et al. 2022,2022AJ....164..180R,pl_bmasse pl_orbsmax,5,1
+KMT-2021-BLG-1554L b,Han et al. 2022,2022A&A...664A..33H,pl_bmasse pl_orbsmax,3,1
+KMT-2021-BLG-1689L b,Yang et al. 2022,2022MNRAS.516.1894Y,pl_bmasse pl_orbsmax,7,2
+KMT-2021-BLG-1898L b,Han et al. 2022,2022A&A...663A.145H,pl_bmasse pl_orbsmax,2,1
+KMT-2021-BLG-2010L b,Han et al. 2023,2023A&A...674A..90H,pl_bmasse pl_orbsmax,2,1
+KMT-2021-BLG-2294L b,Shin et al. 2023,2023AJ....165....8S,pl_bmasse pl_orbsmax,4,1
+KMT-2021-BLG-2478L b,Ryu et al. 2023,2023AJ....165...83R,pl_bmasse pl_orbsmax,3,1
+KMT-2021-BLG-2609L b,Han et al. 2024,2024A&A...689A.209H,pl_bmasse pl_orbsmax,2,1
+KMT-2022-BLG-0371L b,Han et al. 2023,2023A&A...674A..90H,pl_bmasse pl_orbsmax,2,1
+KMT-2022-BLG-0440L b,Zhang et al. 2023,2023MNRAS.522.6055Z,pl_bmasse pl_orbsmax,2,1
+KMT-2022-BLG-1818L b,Li et al. 2026,2026AJ....171...41L,pl_bmasse pl_orbsmax,4,1
+KMT-2022-BLG-1818L c,Li et al. 2026,2026AJ....171...41L,pl_bmasse pl_orbsmax,4,1
+KMT-2022-BLG-2076L b,Han et al. 2025,2025AJ....169..288H,pl_bmasse pl_orbsmax,2,1
+KMT-2022-BLG-2286L b,Han et al. 2024,2024A&A...691A.237H,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-0084L b,Li et al. 2026,2026PASP..138i4401L,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-0119L b,Han et al. 2025,2025A&A...694A..90H,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-0416L b,Han et al. 2024,2024A&A...683A.187H,pl_bmasse pl_orbsmax,4,1
+KMT-2023-BLG-0469L b,Han et al. 2024,2024A&A...683A.115H,pl_bmasse pl_orbsmax,3,1
+KMT-2023-BLG-0548L b,Han et al. 2025,2025A&A...702A.152H,pl_bmasse pl_orbsmax,8,1
+KMT-2023-BLG-0735L b,Han et al. 2024,2024A&A...683A.115H,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-0830L b,Han et al. 2025,2025A&A...702A.152H,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-0949L b,Han et al. 2025,2025A&A...702A.152H,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-1118L b,Li et al. 2026,2026PASP..138i4401L,pl_bmasse pl_orbsmax,4,1
+KMT-2023-BLG-1431L b,Bell et al. 2024,2024PASP..136e4402B,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-1454L b,Han et al. 2024,2024A&A...683A.187H,pl_bmasse pl_orbsmax,4,1
+KMT-2023-BLG-1592L b,Li et al. 2026,2026AJ....171..352L,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-1642L b,Han et al. 2024,2024A&A...683A.187H,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-1810L b,Li et al. 2026,2026PASP..138i4401L,pl_bmasse pl_orbsmax,2,1
+KMT-2023-BLG-1866L b,Han et al. 2024,2024A&A...687A.241H,pl_bmasse pl_orbsmax,3,1
+KMT-2023-BLG-1896L b,Han et al. 2025,2025A&A...694A..90H,pl_bmasse pl_orbsmax,2,1
+KMT-2024-BLG-0176L b,Han et al. 2026,2026PASP..138a4401H,pl_bmasse pl_orbsmax,2,1
+KMT-2024-BLG-0349L b,Han et al. 2026,2026PASP..138a4401H,pl_bmasse pl_orbsmax,2,1
+KMT-2024-BLG-1209L b,Han et al. 2025,2025A&A...699A..91H,pl_bmasse pl_orbsmax,2,1
+KMT-2024-BLG-1281L b,Han et al. 2025,2025A&A...702A.152H,pl_bmasse pl_orbsmax,3,3
+KMT-2024-BLG-1870L b,Han et al. 2026,2026PASP..138a4401H,pl_bmasse pl_orbsmax,2,1
+KMT-2024-BLG-2005L b,Han et al. 2026,2026PASP..138c4402H,pl_bmasse pl_orbsmax,2,2
+KMT-2024-BLG-2059L b,Han et al. 2025,2025A&A...702A.152H,pl_bmasse pl_orbsmax,2,1
+KMT-2024-BLG-2242L b,Han et al. 2025,2025A&A...702A.152H,pl_bmasse pl_orbsmax,2,1
+KMT-2025-BLG-0026L b,Han et al. 2026,2026AJ....172..110H,pl_bmasse pl_orbsmax,2,1
+KMT-2025-BLG-0030L b,Han et al. 2026,2026AJ....172..110H,pl_bmasse pl_orbsmax,2,1
+KMT-2025-BLG-1160L b,Han et al. 2026,2026PASP..138h4401H,pl_bmasse pl_orbsmax,2,1
+KMT-2025-BLG-1616L b,Yang et al. 2026,2026AJ....171..151Y,pl_bmasse pl_orbsmax,3,1
+KMT-2025-BLG-2272L b,Han et al. 2026,2026AJ....172..110H,pl_bmasse pl_orbsmax,2,1
+KOI-319 b,Nesvorný et al. 2014,2014ApJ...790...31N,pl_bmasse pl_rade pl_orbper pl_orbeccen pl_imppar,2,1
+KOI-319 c,Nesvorný et al. 2014,2014ApJ...790...31N,pl_bmasse pl_orbper pl_orbeccen pl_imppar,2,1
+KOI-984 b,Sun et al. 2022,2022MNRAS.512.4604S,pl_rade pl_orbper pl_orbeccen pl_orbsmax pl_imppar pl_trandep pl_trandur,2,1
+KOI-984 c,Sun et al. 2022,2022MNRAS.512.4604S,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax,2,1
+KOINTREAU-4 b,Walker et al. 2026,2026AJ....171..142W,pl_bmasse pl_orbsmax,2,1
+Kepler-114 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,1
+Kepler-161 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0
+Kepler-161 c,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,1
+Kepler-281 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,1
+Kepler-281 c,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,1
+Kepler-281 d,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0
+Kepler-32 d,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,1
+Kepler-32 e,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0
+Kepler-32 f,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens pl_imppar,2,1
+Kepler-345 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,1
+Kepler-350 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0
+Kepler-51 e,Masuda et al. 2024,2024AJ....168..294M,pl_bmasse pl_orbper pl_orbeccen,2,1
+Kepler-53 d,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0
+Kepler-595 c,Ofir et al. 2025,2025AJ....169...90O,pl_dens pl_imppar,2,1
+Kepler-725 b,Lammers & Winn 2026,2026AJ....171..345L,pl_bmasse pl_dens,2,0
+Kepler-80 f,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens pl_imppar,2,1
+Kepler-83 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens pl_imppar,2,0
+Kepler-83 c,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0
+Kepler-83 d,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0
+MOA-2007-BLG-400L b,Bhattacharya et al. 2021,2021AJ....162...60B,pl_bmasse pl_orbsmax,2,1
+MOA-2008-BLG-310L b,Bhattacharya et al. 2017,2017AJ....154...59B,pl_bmasse pl_orbsmax,2,2
+MOA-2008-BLG-379L b,Suzuki et al. 2014,2014ApJ...780..123S,pl_bmasse pl_orbsmax,2,2
+MOA-2009-BLG-266L b,Muraki et al. 2011,2011ApJ...741...22M,pl_bmasse pl_orbper pl_orbsmax,2,2
+MOA-2009-BLG-387L b,Batista et al. 2011,2011A%26A...529A.102B,pl_bmasse pl_orbper pl_orbsmax pl_orbincl,2,2
+MOA-2010-BLG-117L b,Bennett et al. 2018,2018AJ....155..141B,pl_bmasse pl_orbsmax,2,2
+MOA-2010-BLG-328L b,Furusawa et al. 2013,2013ApJ...779...91F,pl_bmasse pl_orbsmax,3,1
+MOA-2010-BLG-353L b,Rattenbury et al. 2015,2015MNRAS.454..946R,pl_bmasse pl_orbsmax,2,1
+MOA-2010-BLG-477L b,Bachelet et al. 2012,2012ApJ...754...73B,pl_bmasse pl_orbsmax,2,2
+MOA-2011-BLG-028L b,Skowron et al. 2016,2016ApJ...820....4S,pl_bmasse pl_orbsmax,2,2
+MOA-2011-BLG-262L b,Bennett et al. 2014,2014ApJ...785..155B,pl_bmasse pl_orbsmax,4,1
+MOA-2011-BLG-291L b,Bennett et al. 2018,2018AJ....156..113B,pl_bmasse pl_orbsmax,5,1
+MOA-2012-BLG-505L b,Nagakane et al. 2017,2017AJ....154...35N,pl_bmasse pl_orbsmax,2,2
+MOA-2013-BLG-605L b,Sumi et al. 2016,2016ApJ...825..112S,pl_bmasse pl_orbsmax,6,1
+MOA-2015-BLG-337L b,Miyazaki et al. 2018,2018AJ....156..136M,pl_bmasse pl_orbsmax,4,2
+MOA-2016-BLG-227L b,Koshimoto et al. 2017,2017AJ....154....3K,pl_bmasse pl_orbsmax,4,1
+MOA-2016-BLG-319L b,Han et al. 2018,2018AJ....156..226H,pl_bmasse pl_orbsmax,2,1
+MOA-2016-BLG-526L b,Shin et al. 2024,2024AJ....167..269S,pl_bmasse pl_orbsmax,6,1
+MOA-2020-BLG-108L b,Satoh et al. 2026,2026arXiv260712081S,pl_bmasse pl_orbsmax,2,1
+MOA-2020-BLG-135L b,Ishitani Silva et al. 2022,2022AJ....164..118I,pl_bmasse pl_orbsmax,2,1
+MOA-2020-BLG-208L b,Olmschenk et al. 2023,2023AJ....165..175O,pl_bmasse pl_orbsmax,2,1
+MOA-2022-BLG-033L b,Han et al. 2025,2025A&A...694A..90H,pl_bmasse pl_orbsmax,4,2
+MOA-2022-BLG-091L b,Han et al. 2025,2025A&A...699A..91H,pl_bmasse pl_orbsmax,4,1
+MOA-2022-BLG-249L b,Han et al. 2023,2023A&A...674A..89H,pl_bmasse pl_orbsmax,4,2
+MOA-2022-BLG-563L b,Han et al. 2024,2024A&A...683A.115H,pl_bmasse pl_orbsmax,2,1
+MOA-bin-29 b,Kondo et al. 2019,2019AJ....158..224K,pl_bmasse pl_orbsmax,6,1
+OGLE-2005-BLG-071L b,Dong et al. 2009,2009ApJ...695..970D,pl_bmasse pl_orbsmax,4,2
+OGLE-2011-BLG-0173L b,Poleski et al. 2018,2018AJ....156..104P,pl_bmasse pl_orbsmax,5,1
+OGLE-2011-BLG-0251L b,Kains et al. 2013,2013A%26A...552A..70K,pl_bmasse pl_orbsmax,2,1
+OGLE-2011-BLG-0265L b,Skowron et al. 2015,2015ApJ...804...33S,pl_bmasse pl_orbsmax,2,1
+OGLE-2012-BLG-0358L b,Han et al. 2013,2013ApJ...778...38H,pl_bmasse pl_orbsmax,3,1
+OGLE-2012-BLG-0406L b,Tsapras et al. 2014,2014ApJ...782...48T,pl_bmasse pl_orbsmax,2,1
+OGLE-2012-BLG-0563L b,Fukui et al. 2015,2015ApJ...809...74F,pl_bmasse pl_orbsmax,2,1
+OGLE-2012-BLG-0724L b,Hirao et al. 2016,2016ApJ...824..139H,pl_bmasse pl_orbsmax,2,2
+OGLE-2012-BLG-0950L b,Koshimoto et al. 2017,2017AJ....153....1K,pl_bmasse pl_orbsmax,12,1
+OGLE-2013-BLG-0102L b,Jung et al. 2015,2015ApJ...798..123J,pl_bmasse pl_orbsmax,2,1
+OGLE-2013-BLG-0341L B b,Gould et al. 2014,2014Sci...345...46G,pl_bmasse pl_orbsmax,4,1
+OGLE-2013-BLG-0911L b,Miyazaki et al. 2020,2020AJ....159...76M,pl_bmasse pl_orbsmax,6,1
+OGLE-2013-BLG-1761L b,Hirao et al. 2017,2017AJ....154....1H,pl_bmasse pl_orbsmax,2,2
+OGLE-2014-BLG-0124L b,Beaulieu et al. 2018,2018AJ....155...78B,pl_bmasse pl_orbsmax,2,2
+OGLE-2014-BLG-0221L b,Kirikawa et al. 2024,2024AJ....167..154K,pl_bmasse pl_orbsmax,3,1
+OGLE-2014-BLG-0676L b,Idei et al. 2026,2026AJ....172..155I,pl_bmasse pl_orbsmax,4,2
+OGLE-2014-BLG-1722L b,Suzuki et al. 2018,2018AJ....155..263S,pl_bmasse pl_orbsmax,3,1
+OGLE-2014-BLG-1722L c,Suzuki et al. 2018,2018AJ....155..263S,pl_bmasse pl_orbsmax,2,1
+OGLE-2015-BLG-0954L b,Bennett et al. 2017,2017AJ....154...68B,pl_bmasse pl_orbsmax,2,2
+OGLE-2015-BLG-0966L b,Street et al. 2016,2016ApJ...819...93S,pl_bmasse pl_orbsmax,16,8
+OGLE-2015-BLG-1395L b,Cole et al. 2026,2026arXiv261032020C,pl_bmasse pl_orbsmax,2,1
+OGLE-2015-BLG-1670L b,Ranc et al. 2019,2019AJ....157..232R,pl_bmasse pl_orbsmax,3,1
+OGLE-2015-BLG-1771L b,Zhang et al. 2020,2020AJ....159..116Z,pl_bmasse pl_orbsmax,6,1
+OGLE-2016-BLG-0261L b,Han et al. 2026,2026AJ....172..110H,pl_bmasse pl_orbsmax,2,1
+OGLE-2016-BLG-0263L b,Han et al. 2017,2017AJ....154..133H,pl_bmasse pl_orbsmax,2,2
+OGLE-2016-BLG-0613L AB b,Han et al. 2017,2017AJ....154..223H,pl_bmasse pl_orbsmax,6,1
+OGLE-2016-BLG-1067L b,Calchi Novati et al. 2019,2019AJ....157..121C,pl_bmasse pl_orbsmax,3,1
+OGLE-2016-BLG-1093L b,Shin et al. 2022,2022AJ....163..254S,pl_bmasse pl_orbsmax,4,1
+OGLE-2016-BLG-1190L b,Ryu et al. 2018,2018AJ....155...40R,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+OGLE-2016-BLG-1195L b,Shvartzvald et al. 2017,2017ApJ...840L...3S,pl_bmasse pl_orbsmax,8,8
+OGLE-2016-BLG-1227L b,Han et al. 2020,2020AJ....159...91H,pl_bmasse pl_orbsmax,3,1
+OGLE-2016-BLG-1266L b,Albrow et al. 2018,2018ApJ...858..107A,pl_bmasse pl_orbsmax,8,2
+OGLE-2016-BLG-1598L b,Shin et al. 2024,2024AJ....167..269S,pl_bmasse pl_orbsmax,3,1
+OGLE-2016-BLG-1800L b,Shin et al. 2024,2024AJ....167..269S,pl_bmasse pl_orbsmax,3,1
+OGLE-2017-BLG-0173L b,Hwang et al. 2018,2018AJ....155...20H,pl_bmasse pl_orbsmax,3,1
+OGLE-2017-BLG-0364L b,Gui et al. 2024,2024AJ....168...49G,pl_bmasse pl_orbsmax,4,1
+OGLE-2017-BLG-0373L b,Skowron et al. 2018,2018AcA....68...43S,pl_bmasse pl_orbsmax,2,1
+OGLE-2017-BLG-0406L b,Hirao et al. 2020,2020AJ....160...74H,pl_bmasse pl_orbsmax,2,1
+OGLE-2017-BLG-0448L b,Zhai et al. 2024,2024AJ....167..162Z,pl_bmasse pl_orbsmax,8,1
+OGLE-2017-BLG-0482L b,Han et al. 2018,2018AJ....155..211H,pl_bmasse pl_orbsmax,2,2
+OGLE-2017-BLG-1140L b,Calchi Novati et al. 2018,2018AJ....155..261C,pl_bmasse pl_orbsmax,2,1
+OGLE-2017-BLG-1275L b,Ryu et al. 2024,2024AJ....167...88R,pl_bmasse pl_orbsmax,5,1
+OGLE-2017-BLG-1375L b,Han et al. 2020,2020A&A...642A.110H,pl_bmasse pl_orbsmax,6,1
+OGLE-2017-BLG-1691L b,Han et al. 2022,2022A&A...664A..33H,pl_bmasse pl_orbsmax,3,1
+OGLE-2017-BLG-1806L b,Zang et al. 2023,2023AJ....165..103Z,pl_bmasse pl_orbsmax,7,1
+OGLE-2018-BLG-0298L b,Jung et al. 2022,2022AJ....164..262J,pl_bmasse pl_orbsmax,3,1
+OGLE-2018-BLG-0506L b,Hwang et al. 2022,2022AJ....163...43H,pl_bmasse pl_orbsmax,6,6
+OGLE-2018-BLG-0516L b,Hwang et al. 2022,2022AJ....163...43H,pl_bmasse pl_orbsmax,6,6
+OGLE-2018-BLG-0532L b,Ryu et al. 2020,2020AJ....160..183R,pl_bmasse pl_orbsmax,2,1
+OGLE-2018-BLG-0596L b,Jung et al. 2019,2019AJ....158...28J,pl_bmasse pl_orbsmax,4,1
+OGLE-2018-BLG-0677L b,Herrera-Martín et al. 2020,2020AJ....159..256H,pl_bmasse pl_orbsmax,2,1
+OGLE-2018-BLG-0740L b,Han et al. 2019,2019AJ....158..102H,pl_bmasse pl_orbper pl_orbeccen pl_orbsmax,6,1
+OGLE-2018-BLG-0799L b,Zang et al. 2022,2022MNRAS.514.5952Z,pl_bmasse pl_orbsmax,9,1
+OGLE-2018-BLG-1011L b,Han et al. 2019,2019AJ....158..114H,pl_bmasse pl_orbsmax,4,2
+OGLE-2018-BLG-1011L c,Han et al. 2019,2019AJ....158..114H,pl_bmasse pl_orbsmax,4,4
+OGLE-2018-BLG-1119L b,Jung et al. 2022,2022AJ....164..262J,pl_bmasse pl_orbsmax,3,1
+OGLE-2018-BLG-1126L b,Gould et al. 2022,2022A&A...664A..13G,pl_bmasse pl_orbsmax,3,1
+OGLE-2018-BLG-1185L b,Kondo et al. 2021,2021AJ....162...77K,pl_bmasse pl_orbsmax,2,1
+OGLE-2018-BLG-1212L b,Gould et al. 2022,2022A&A...664A..13G,pl_bmasse pl_orbsmax,5,1
+OGLE-2018-BLG-1269L b,Jung et al. 2020,2020AJ....160..148J,pl_bmasse pl_orbsmax,4,1
+OGLE-2018-BLG-1367L b,Gould et al. 2022,2022A&A...664A..13G,pl_bmasse pl_orbsmax,3,0
+OGLE-2018-BLG-1700L b,Han et al. 2020,2020AJ....159...48H,pl_bmasse pl_orbsmax,2,2
+OGLE-2019-BLG-0249L b,Jung et al. 2023,2023AJ....165..226J,pl_bmasse pl_orbsmax,5,1
+OGLE-2019-BLG-0362L b,Chung et al. 2022,2022JKAS...55..123C,pl_bmasse pl_orbsmax,2,1
+OGLE-2019-BLG-0468L b,Han et al. 2022,2022A&A...658A..93H,pl_bmasse pl_orbsmax,2,1
+OGLE-2019-BLG-0468L c,Han et al. 2022,2022A&A...658A..93H,pl_bmasse pl_orbsmax,2,1
+OGLE-2019-BLG-0960L b,Yee et al. 2021,2021AJ....162..180Y,pl_bmasse pl_orbsmax,4,1
+OGLE-2019-BLG-1053L b,Zang et al. 2021,2021AJ....162..163Z,pl_bmasse pl_orbsmax,3,1
+OGLE-2019-BLG-1470L AB c,Kuang et al. 2022,2022MNRAS.516.1704K,pl_bmasse pl_orbsmax,4,1
+OGLE-2019-BLG-1492L b,Hwang et al. 2022,2022AJ....163...43H,pl_bmasse pl_orbsmax,6,6
+OGLE-2023-BLG-0766L b,Li et al. 2026,2026AJ....171..352L,pl_bmasse pl_orbsmax,2,1
+TIC 172900988 b,Kostov et al. 2021,2021AJ....162..234K,pl_bmasse pl_dens pl_rade pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,6,1
+TOI-3894 b,Schulte et al. 2024,2024AJ....168...32S,pl_bmasse pl_dens pl_rade pl_orbper pl_orbeccen pl_orbsmax pl_orbincl pl_imppar pl_trandep pl_trandur,3,1
+TOI-5301 b,Schulte et al. 2024,2024AJ....168...32S,pl_bmasse pl_dens pl_rade pl_orbper pl_orbeccen pl_orbsmax pl_orbincl pl_imppar pl_trandep pl_trandur,3,1
+TOI-5882 b,Vowell et al. 2025,2025AJ....170...68V,pl_bmasse pl_dens pl_rade pl_orbper pl_orbeccen pl_orbsmax pl_orbincl pl_imppar pl_trandur,2,1
+VHS J125601.92-125723.9 b,Dupuy et al. 2023,2023MNRAS.519.1688D,pl_bmasse pl_rade pl_orbper pl_orbeccen pl_orbsmax pl_orbincl,2,1
+kap CrB b,Baines et al. 2013,2013ApJ...771L..17B,pl_bmasse pl_orbincl,4,1

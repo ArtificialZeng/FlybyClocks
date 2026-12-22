@@ -1,0 +1,196 @@
+edition,kind,drop,label,n,gt2
+2022,point,host,EPIC 201595106,49,18
+2022,point,host,HD 63433,49,18
+2022,point,host,HIP 41378,48,19
+2022,point,host,HIP 67522,49,18
+2022,point,host,HR 858,48,19
+2022,point,host,K2-121,49,19
+2022,point,host,K2-136,49,18
+2022,point,host,K2-157,49,19
+2022,point,host,K2-167,49,19
+2022,point,host,K2-184,49,18
+2022,point,host,K2-223,49,19
+2022,point,host,K2-277,49,19
+2022,point,host,K2-37,49,19
+2022,point,host,K2-370,49,19
+2022,point,host,K2-55,49,18
+2022,point,host,K2-62,48,19
+2022,point,host,K2-73,49,19
+2022,point,host,K2-85,49,19
+2022,point,host,Kepler-111,49,18
+2022,point,host,Kepler-139,48,19
+2022,point,host,Kepler-1513,49,19
+2022,point,host,Kepler-221,49,18
+2022,point,host,Kepler-238,49,18
+2022,point,host,Kepler-281,48,17
+2022,point,host,Kepler-287,48,17
+2022,point,host,Kepler-324,49,19
+2022,point,host,Kepler-350,49,18
+2022,point,host,Kepler-59,48,18
+2022,point,host,Kepler-725,49,18
+2022,point,host,Kepler-849,49,18
+2022,point,host,Kepler-85,49,18
+2022,point,host,LHS 3844,49,19
+2022,point,host,LP 791-18,49,19
+2022,point,host,TOI-1130,49,19
+2022,point,host,TOI-1411,49,19
+2022,point,host,TOI-2076,47,19
+2022,point,host,TOI-2427,49,19
+2022,point,host,TOI-451,47,18
+2022,point,host,TOI-544,49,19
+2022,point,reference,Barragán et al. 2026,47,18
+2022,point,reference,Bonfanti et al. 2025,48,19
+2022,point,reference,Bonomo et al. 2023,49,19
+2022,point,reference,Borsato et al. 2024,49,19
+2022,point,reference,Castro-González et al. 2025,49,19
+2022,point,reference,Chakraborty et al. 2026,49,18
+2022,point,reference,Dalba et al. 2024,48,17
+2022,point,reference,Greklek-McKeon et al. 2025,49,19
+2022,point,reference,Grouffal et al. 2026,48,19
+2022,point,reference,Hobson et al. 2026,47,18
+2022,point,reference,Howard et al. 2025,44,18
+2022,point,reference,Jankowski et al. 2026,49,19
+2022,point,reference,Lammers & Winn 2025,48,19
+2022,point,reference,Lammers & Winn 2026,49,18
+2022,point,reference,Leleu et al. 2023,49,18
+2022,point,reference,Livingston et al. 2024,49,18
+2022,point,reference,Mallorquín et al. 2023,49,18
+2022,point,reference,Mayo et al. 2023,49,18
+2022,point,reference,Nagel et al. 2026,49,19
+2022,point,reference,Ofir et al. 2025,40,11
+2022,point,reference,Osborne et al. 2024,49,19
+2022,point,reference,Polanski et al. 2024,49,19
+2022,point,reference,Schmerling et al. 2025,49,19
+2022,point,reference,Sozzetti et al. 2024,49,19
+2022,point,reference,Wang et al. 2026,47,19
+2022,point,reference,Yahalomi et al. 2024,49,19
+2022,upper,host,HD 22946,41,2
+2022,upper,host,HD 63433,42,2
+2022,upper,host,HR 858,42,2
+2022,upper,host,K2-12,42,2
+2022,upper,host,K2-136,41,2
+2022,upper,host,K2-223,42,2
+2022,upper,host,Kepler-176,41,1
+2022,upper,host,Kepler-1876,42,2
+2022,upper,host,Kepler-221,41,2
+2022,upper,host,Kepler-238,41,2
+2022,upper,host,Kepler-24,41,2
+2022,upper,host,Kepler-245,41,2
+2022,upper,host,Kepler-276,42,2
+2022,upper,host,Kepler-279,42,2
+2022,upper,host,Kepler-281,42,2
+2022,upper,host,Kepler-31,42,2
+2022,upper,host,Kepler-32,40,2
+2022,upper,host,Kepler-324,41,2
+2022,upper,host,Kepler-42,40,2
+2022,upper,host,Kepler-49,41,1
+2022,upper,host,Kepler-52,42,2
+2022,upper,host,Kepler-53,42,2
+2022,upper,host,Kepler-54,42,2
+2022,upper,host,Kepler-553,42,2
+2022,upper,host,Kepler-58,42,2
+2022,upper,host,Kepler-80,42,2
+2022,upper,host,Kepler-82,41,2
+2022,upper,host,Kepler-85,42,2
+2022,upper,host,TOI-2406,42,2
+2022,upper,reference,Bonfanti et al. 2025,42,2
+2022,upper,reference,Bonomo et al. 2023,41,2
+2022,upper,reference,Dalba et al. 2024,42,2
+2022,upper,reference,Garai et al. 2023,41,2
+2022,upper,reference,Hori et al. 2024,42,2
+2022,upper,reference,Jankowski et al. 2026,42,2
+2022,upper,reference,Mallorquín et al. 2023,42,2
+2022,upper,reference,Mayo et al. 2023,41,2
+2022,upper,reference,Ofir et al. 2025,11,0
+2023,point,host,EPIC 201595106,53,16
+2023,point,host,HIP 41378,52,17
+2023,point,host,HIP 67522,53,16
+2023,point,host,HR 858,52,17
+2023,point,host,K2-121,53,17
+2023,point,host,K2-157,53,17
+2023,point,host,K2-184,53,16
+2023,point,host,K2-223,53,17
+2023,point,host,K2-277,53,17
+2023,point,host,K2-37,53,17
+2023,point,host,K2-370,53,17
+2023,point,host,K2-55,53,16
+2023,point,host,K2-62,52,17
+2023,point,host,K2-73,53,17
+2023,point,host,K2-85,53,17
+2023,point,host,Kepler-111,53,16
+2023,point,host,Kepler-139,52,17
+2023,point,host,Kepler-1513,53,17
+2023,point,host,Kepler-221,53,16
+2023,point,host,Kepler-238,53,16
+2023,point,host,Kepler-281,52,15
+2023,point,host,Kepler-287,52,15
+2023,point,host,Kepler-324,53,17
+2023,point,host,Kepler-350,53,16
+2023,point,host,Kepler-59,52,16
+2023,point,host,Kepler-725,53,16
+2023,point,host,Kepler-849,53,16
+2023,point,host,LHS 3844,53,17
+2023,point,host,LP 791-18,53,17
+2023,point,host,TOI-1130,53,17
+2023,point,host,TOI-1136,48,16
+2023,point,host,TOI-1411,53,17
+2023,point,host,TOI-2076,51,17
+2023,point,host,TOI-2427,53,17
+2023,point,host,TOI-4342,52,17
+2023,point,host,TOI-451,51,16
+2023,point,host,TOI-544,53,17
+2023,point,reference,Barragán et al. 2026,51,16
+2023,point,reference,Beard et al. 2024,48,16
+2023,point,reference,Bonfanti et al. 2025,52,17
+2023,point,reference,Borsato et al. 2024,53,17
+2023,point,reference,Castro-González et al. 2025,53,17
+2023,point,reference,Chakraborty et al. 2026,53,16
+2023,point,reference,Dalba et al. 2024,52,15
+2023,point,reference,Greklek-McKeon et al. 2025,53,17
+2023,point,reference,Grouffal et al. 2026,52,17
+2023,point,reference,Hobson et al. 2026,51,16
+2023,point,reference,Howard et al. 2025,48,16
+2023,point,reference,Jankowski et al. 2026,53,17
+2023,point,reference,Lammers & Winn 2025,52,17
+2023,point,reference,Lammers & Winn 2026,53,16
+2023,point,reference,Livingston et al. 2024,53,16
+2023,point,reference,Nagel et al. 2026,53,17
+2023,point,reference,Ofir et al. 2025,44,9
+2023,point,reference,Osborne et al. 2024,53,17
+2023,point,reference,Parc et al. 2026,52,17
+2023,point,reference,Polanski et al. 2024,53,17
+2023,point,reference,Schmerling et al. 2025,53,17
+2023,point,reference,Sozzetti et al. 2024,53,17
+2023,point,reference,Wang et al. 2026,51,17
+2023,point,reference,Yahalomi et al. 2024,53,17
+2023,upper,host,HD 22946,36,2
+2023,upper,host,HR 858,37,2
+2023,upper,host,K2-223,37,2
+2023,upper,host,Kepler-176,36,1
+2023,upper,host,Kepler-221,36,2
+2023,upper,host,Kepler-238,36,2
+2023,upper,host,Kepler-24,36,2
+2023,upper,host,Kepler-245,36,2
+2023,upper,host,Kepler-276,37,2
+2023,upper,host,Kepler-279,37,2
+2023,upper,host,Kepler-281,37,2
+2023,upper,host,Kepler-31,37,2
+2023,upper,host,Kepler-32,35,2
+2023,upper,host,Kepler-324,36,2
+2023,upper,host,Kepler-42,35,2
+2023,upper,host,Kepler-49,36,1
+2023,upper,host,Kepler-52,37,2
+2023,upper,host,Kepler-53,37,2
+2023,upper,host,Kepler-54,37,2
+2023,upper,host,Kepler-553,37,2
+2023,upper,host,Kepler-58,37,2
+2023,upper,host,Kepler-80,37,2
+2023,upper,host,Kepler-82,36,2
+2023,upper,host,Kepler-85,37,2
+2023,upper,host,TOI-2406,37,2
+2023,upper,reference,Bonfanti et al. 2025,37,2
+2023,upper,reference,Dalba et al. 2024,37,2
+2023,upper,reference,Garai et al. 2023,36,2
+2023,upper,reference,Hori et al. 2024,37,2
+2023,upper,reference,Jankowski et al. 2026,37,2
+2023,upper,reference,Ofir et al. 2025,6,0

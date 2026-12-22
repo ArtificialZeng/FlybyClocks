@@ -1,6 +1,6 @@
-# FlybyClocks · Fireballs and asteroid flybys
+# FlybyClocks · Fireballs, asteroid flybys and exoplanets
 
-[中文图文全文](README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
+[English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
 What changes between an astronomical observation and a public record? The studies below track a measurement through two ways of reading the same bits, a spacecraft position through two archives, and an asteroid observation through to a published circular.
 
@@ -9,6 +9,7 @@ What changes between an astronomical observation and a public record? The studie
 | 1 | [Negative energy readings in two fireball light curves](studies/glm/README.en.md) | 708 of 1,853 groups changed sign. Standard decoding yielded sums 11.76 and 28.03 times the corresponding sums of the event API values. | [Offline check](studies/glm/spotcheck.py) · [Totals](studies/glm/results/energy.csv) |
 | 2 | [Two satellites at one reported position](studies/glm/README.en.md#positions) | 204 of 2,826 dual-platform records assigned identical coordinates to the two satellites. Both source files were available in 195 cases. | [Catalogue](studies/glm/results/dual_catalog.csv) · [File comparisons](studies/glm/results/attachments.csv) |
 | 3 | [Before the circular](#flybys) | In 94 of 1,144 catalogued passes, two stations met the observation criterion before closest approach and the dedicated circular came later. | [Station pairs](data/pairs.csv) · [Circulars](data/papers.csv) · [Methods in Chinese](docs/methods.md) |
+| 4 | [Exoplanet masses](studies/PlanetReplay/README.md) | A radius lookup came within 10% of **50 of 50** earlier formula masses and **5 of 50** later literature values for the same planets. The comparison depends on how the reference masses were obtained. | [Planet table](studies/PlanetReplay/replay.csv) · [Offline report](https://github.com/ArtificialZeng/FlybyClocks/raw/refs/heads/main/studies/PlanetReplay/PlanetReplay.html) |
 
 The order reflects the directness of the evidence and its implications for archive users. The two GLM checks share one catalogue. The energy ratios apply only to the two readings of the same instrument data. They cannot revise impact yields.
 

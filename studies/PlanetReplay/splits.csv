@@ -1,0 +1,12 @@
+name,reference,bibcode,fields,candidates,joint,composite,option1,option2,option3
+GJ 463 b,Sozzetti 2023,2023A&A...670L..17S,pl_bmasse pl_orbincl,2,0,1080.6165838 | 152,1080.6165838 | 27,1144.1822652 | 152,
+Kepler-161 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0,2.63 | 0.45,2.63 | 1.29,<6.20061 | 0.45,
+Kepler-281 d,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0,654 | 12.3,557 | 12.3,654 | 14.5,
+Kepler-32 e,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0,<4.08181 | 0.091,<1.11884 | 0.091,<4.08181 | 1.9,
+Kepler-350 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0,16.9 | 4.9,<26.2338 | 4.9,16.9 | 17.1,
+Kepler-53 d,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0,<166.503 | 1.4,<166.503 | 14.8,<37.1907 | 1.4,
+Kepler-725 b,Lammers & Winn 2026,2026AJ....171..345L,pl_bmasse pl_dens,2,0,666.95412 | 2.3,666.95412 | 2.9,521.76244 | 2.3,
+Kepler-83 b,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens pl_imppar,2,0,2.94 | 0.52 | 0.09,<4.68968 | 0.52 | 0.09,2.94 | 0.83 | 0.09,
+Kepler-83 c,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0,2.03 | 0.38,<3.08558 | 0.38,2.03 | 0.56,
+Kepler-83 d,Ofir et al. 2025,2025AJ....169...90O,pl_bmasse pl_dens,2,0,4.1 | 0.56,4.1 | 2.82,<5.82241 | 0.56,
+OGLE-2018-BLG-1367L b,Gould et al. 2022,2022A&A...664A..13G,pl_bmasse pl_orbsmax,3,0,301.93698665 | 1.21,314.65012293 | 1.21,301.93698665 | 3.63,301.93698665 | –

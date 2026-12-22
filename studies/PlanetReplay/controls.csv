@@ -1,0 +1,15 @@
+edition,scope,n,old10,now10,old20,now20,old50,now50
+2022,baseline,50,50,5,50,12,50,27
+2022,all_test_hosts_removed,50,50,5,50,12,50,27
+2022,also_remove_equal_radii,50,50,5,50,12,50,27
+2022,same_radius_5pct,30,30,3,30,7,30,13
+2022,ps_default,34,34,5,34,10,34,22
+2022,omit_ofir,40,40,5,40,12,40,26
+2022,omit_split,47,47,5,47,12,47,27
+2023,baseline,54,54,6,54,11,54,33
+2023,all_test_hosts_removed,54,53,6,54,11,54,33
+2023,also_remove_equal_radii,54,53,6,54,11,54,33
+2023,same_radius_5pct,35,35,4,35,6,35,19
+2023,ps_default,39,39,6,39,10,39,29
+2023,omit_ofir,44,44,6,44,11,44,32
+2023,omit_split,51,51,6,51,11,51,33

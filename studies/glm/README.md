@@ -1,6 +1,6 @@
 # 为什么火流星的强光信号会被记成负能量？
 
-[English](README.en.md) · [研究索引](../../README.md) · [离线复核](METHODS.md) · [数据来源](data/inputs.csv)
+[English](README.en.md) · [研究索引](../../README.zh-CN.md) · [离线复核](METHODS.md) · [数据来源](data/inputs.csv)
 
 **两次观测共 1,853 个闪光组，708 个在公开接口中出现负值。** 按 NOAA 卫星文件的规定读取同一批数据，2022 年新西兰火流星的分组能量总和是 NASA 事件接口直接求和的 **11.76 倍**，2023 年北太平洋火流星的比值为 **28.03**。
 

@@ -1,6 +1,6 @@
 # FlybyClocks 复核笔记
 
-[返回图文故事](../README.md) · [离线程序](../verify.py) · [双站记录](../data/pairs.csv)
+[返回图文故事](../README.zh-CN.md) · [离线程序](../verify.py) · [双站记录](../data/pairs.csv)
 
 ## 分母和时间
 
