@@ -1,0 +1,33 @@
+Gemini-reported sections 1, 2 and 4. Formatting normalized. No independent rerun.
+Section 3 is exploratory and omitted. See README.md for scope.
+
+1. UNIT & CONSTANT SELF-CHECK
+   1e-8 au/day^2         = 2.004000968525e-07 m/s^2
+   m_H2O, m_CO2          = 2.9915076246e-26 kg, 7.3079494077e-26 kg
+   M_nuc(1.30 km, 500)   = 4.6013860400e+12 kg
+   M_nuc(1.10 km, 500)   = 2.7876398813e+12 kg
+   ng2 |a|(e-1) vs q     = 1.35648008 au vs 1.35648010 au (diff = 2.46e-08 au)
+
+2. EIGHT-COMPARISON MAIN & COUNTEREXAMPLE RESULTS
+Date_UT | Solution | DT_bound_d | r_lag_max_au | a_req_min_1e-8au/d2 | a_req_min_m/s2 | a_avail_1.30_1e-8 | a_avail_1.30_m/s2 | Deficit_1.30 | a_avail_1.10_1e-8 | Deficit_1.10
+2025-11-02.25 | JPL54 | 12.34 | 1.392378 | 2.6655 | 5.3417e-07 | 2.3346 | 4.6786e-07 | True | 3.8537 | False
+2025-11-02.25 | Spada_ng2 | 9.33 | 1.371739 | 2.8352 | 5.6817e-07 | 2.3346 | 4.6786e-07 | True | 3.8537 | False
+2025-11-12.30 | JPL54 | 6.62 | 1.381725 | 2.7068 | 5.4244e-07 | 2.0193 | 4.0468e-07 | True | 3.3332 | False
+2025-11-12.30 | Spada_ng2 | 5.65 | 1.388911 | 2.7655 | 5.5421e-07 | 2.0193 | 4.0468e-07 | True | 3.3332 | False
+2025-11-19.30 | JPL54 | 6.62 | 1.452270 | 2.4502 | 4.9102e-07 | 1.6011 | 3.2085e-07 | True | 2.6428 | False
+2025-11-19.30 | Spada_ng2 | 5.65 | 1.465286 | 2.4847 | 4.9794e-07 | 1.6011 | 3.2085e-07 | True | 2.6428 | False
+2025-11-25.63 | JPL54 | 6.62 | 1.549747 | 2.1517 | 4.3120e-07 | 1.5220 | 3.0501e-07 | True | 2.5123 | False
+2025-11-25.63 | Spada_ng2 | 5.65 | 1.567124 | 2.1723 | 4.3533e-07 | 1.5220 | 3.0501e-07 | True | 2.5123 | False
+RESULT R=1.30 km: 4/4 dates pass -> SUPPORTED
+RESULT R=1.10 km: 0/4 dates pass -> REFUTED
+
+4. REVERSAL BOUNDARIES & MINIMUM DIRECT-RECOIL WATER FRACTION
+Date_UT | Solution | R_crit_km | rho_max_1.30 | rho_max_1.10 | v_fixedQ_1.30 | v_scaledQ_1.30 | f_H2O_min_1.30 | f_H2O_min_1.10 | R_crit_fH2O=0
+2025-11-02.25 | JPL54 | 1.2438 | 437.9 | 722.9 | 0.6850 | 0.6411 | 117.7% | 61.5% | 0.7269
+2025-11-02.25 | Spada_ng2 | 1.2185 | 411.7 | 679.6 | 0.7286 | 0.6612 | 126.8% | 67.0% | 0.7121
+2025-11-12.30 | JPL54 | 1.1790 | 373.0 | 615.7 | 0.8043 | 0.6947 | 143.1% | 76.2% | 0.7003
+2025-11-12.30 | Spada_ng2 | 1.1706 | 365.1 | 602.6 | 0.8217 | 0.7022 | 146.7% | 78.5% | 0.6953
+2025-11-19.30 | JPL54 | 1.1281 | 326.7 | 539.3 | 0.9182 | 0.7422 | 171.5% | 90.2% | 0.7185
+2025-11-19.30 | Spada_ng2 | 1.1228 | 322.2 | 531.8 | 0.9312 | 0.7475 | 174.4% | 91.9% | 0.7152
+2025-11-25.63 | JPL54 | 1.1583 | 353.7 | 583.8 | 0.8482 | 0.7134 | 149.8% | 82.7% | 0.6400
+2025-11-25.63 | Spada_ng2 | 1.1546 | 350.3 | 578.3 | 0.8564 | 0.7168 | 151.4% | 83.7% | 0.6380

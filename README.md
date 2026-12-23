@@ -15,6 +15,10 @@ These four studies use modeled horizons and fixed population maps where relevant
 
 [Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
 
+## Interstellar comet 3I/ATLAS
+
+[How much recoil can water and CO₂ supply?](studies/AtlasRecoil/README.md) At fixed density and gas speed, the idealized supply falls short on all four dates for both fits at a radius of 1.30 km. At 1.10 km, none of the eight comparisons shows a shortfall. Actual thrust remains uncertain. [Model and inputs](studies/AtlasRecoil/verify_3i_atlas_recoil.py) · [Reported output](studies/AtlasRecoil/reported-output.txt)
+
 ## Fireballs, asteroid flybys and exoplanets
 
 What changes between an astronomical observation and a public record? The studies below track a measurement through two ways of reading the same bits, a spacecraft position through two archives, and an asteroid observation through to a published circular.
