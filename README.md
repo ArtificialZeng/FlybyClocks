@@ -15,6 +15,10 @@ These four studies use modeled horizons and fixed population maps where relevant
 
 [Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
 
+## Earth rotation and timekeeping
+
+[Two Earth rotation projections](studies/EarthRotation/README.md) · From July 2025 through June 2026, one formula exceeded the zero-change baseline’s median absolute error by 55.87 ms. The other curve straddles the 25 ms threshold, leaving the joint claim unresolved.
+
 ## Using one planet to calibrate another
 
 [TRAPPIST-1 e and b in two bands](studies/TrappistReference/README.md) · If the reference planet absorbs light in the same band, division weakens the modeled CO₂ signal of planet e. At fixed noise, the reported relative sample size is 2.42× for one hazy reference spectrum and 1.11× for a thin nitrogen model. Both atmospheres are hypothetical.

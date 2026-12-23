@@ -15,6 +15,10 @@
 
 [按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
 
+## 地球自转与计时
+
+[两份地球自转预测](studies/EarthRotation/README.zh-CN.md)　2025 年 7 月至 2026 年 6 月，一条公式的同比绝对误差中位数比零变化基线高 55.87 毫秒。另一条曲线的可行范围跨过 25 毫秒，联合判定未决。
+
 ## 用一颗行星校正另一颗行星的光谱
 
 [TRAPPIST-1 e 和 b 的双波段模拟](studies/TrappistReference/README.zh-CN.md)　如果参照行星 b 恰好在同一波段吸收光，行星 e 的二氧化碳信号会被削弱。在选定的模拟光谱和相同噪声下，高空霾模型所需的相对样本量为 2.42 倍，稀薄氮气模型为 1.11 倍。两种大气均为假设。
