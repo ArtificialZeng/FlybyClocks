@@ -1,0 +1,60 @@
+Selected output from the Gemini report. Uncalibrated significance conversions are omitted.
+
+[2] SVG AFFINE CALIBRATION (FIG. 4A & 4B, PAGE 12 OF ARXIV:2607.14326V1)
+Panel A (74 pt): sx=1.0807875856e-02, cx=10825.80333758 | max |res_x|=3.053e-05 A (0.85 m/s)
+sy=6.7478844242e-05, cy=0.98074179 | max |res_y|=2.541e-07
+Panel B (74 pt): sx=1.0807875856e-02, cx=10819.79651997 | max |res_x|=3.053e-05 A (0.85 m/s)
+sy=6.7478844242e-05, cy=0.98074179 | max |res_y|=2.541e-07
+Panel A vs B   : max |d_lam|=1.018e-04 A (2.82 m/s), max |d_flux|=0.000e+00
+129-grid snap  : max |lam_A - w_air[idx]|=7.633e-05 A (2.11 m/s)
+
+[3] MAIN TEST: y = 1 + 0.01*flux, FULL MATERN-3/2 + DIAG COVARIANCE, FIG 4A LINEAR
+Global minimum : v_best   = +1.616970 km/s, chi2_min = 66.333322 (N=129, dof=128)
+Connected dChi2=1 interval: [+0.449736, +2.770682] km/s
+Interval width : W        = 2.320946 km/s (3.684x reported 0.630 km/s; criterion >= 1.260 km/s)
+Zero velocity  : chi2(0)  = 68.182775, dChi2(0)    = 1.849453
+Published v0   : chi2(2.26)= 66.654077, dChi2(2.26) = 0.320755
+Uniform[-20,20]: q16/q50/q84 = +0.391597 / +1.595273 / +2.778364 km/s (q84-q16 = 2.386767 km/s)
+Fisher local   : 1-sigma = 1.135249 km/s, 2-sigma width = 2.270498 km/s
+Local minima   : [(1.61697, 66.333322), (19.740662, 136.831224)]
+Local maxima   : [(19.248121, 137.018349)]
+
+Velocity Profile Sample Table (Main Test):
+v = -20.000000 km/s | chi2 = 154.603430 | dChi2 =  88.270109
+v = -15.000000 km/s | chi2 = 139.459132 | dChi2 =  73.125810
+v = -10.000000 km/s | chi2 = 115.279607 | dChi2 =  48.946285
+v =  -5.000000 km/s | chi2 =  86.641585 | dChi2 =  20.308263
+v =  -2.000000 km/s | chi2 =  74.222290 | dChi2 =   7.888969
+v =  +0.000000 km/s | chi2 =  68.182775 | dChi2 =   1.849453
+v =  +0.449736 km/s | chi2 =  67.333322 | dChi2 =   1.000000
+v =  +1.616970 km/s | chi2 =  66.333322 | dChi2 =   0.000000
+v =  +2.260000 km/s | chi2 =  66.654077 | dChi2 =   0.320755
+v =  +2.770682 km/s | chi2 =  67.333322 | dChi2 =   1.000000
+v =  +5.000000 km/s | chi2 =  74.062286 | dChi2 =   7.728964
+v = +10.000000 km/s | chi2 =  98.763014 | dChi2 =  32.429692
+v = +15.000000 km/s | chi2 = 124.304027 | dChi2 =  57.970706
+v = +20.000000 km/s | chi2 = 136.883416 | dChi2 =  70.550094
+
+[4] SENSITIVITY ANALYSIS (VERDICT STABILITY ACROSS CURVE/INTERP/KERNEL/BOUNDARY)
+Variant | v_best | chi2_min | [v_lo, v_hi] | Width | dChi2(0) | Pass
+Main (4A linear, exact Matern32) | +1.6170 | 66.3333 | [+0.4497, +2.7707] | 2.3209 | 1.8495 | True
+Panel 4B BEST linear | +1.6207 | 66.3360 | [+0.4506, +2.7744] | 2.3238 | 1.8505 | True
+Panel 4A PCHIP | +1.6421 | 66.3252 | [+0.4583, +2.7621] | 2.3038 | 1.9289 | True
+Panel 4A Natural Cubic Spline | +1.6116 | 66.2976 | [+0.4533, +2.7589] | 2.3056 | 1.8875 | True
+Linearized Doppler (v0-v)/c | +1.6170 | 66.3333 | [+0.4497, +2.7707] | 2.3209 | 1.8495 | True
+Vacuum-frame Doppler shift | +1.6170 | 66.3333 | [+0.4497, +2.7707] | 2.3209 | 1.8495 | True
+celerite oscillatory (eps=0.01) | +1.6170 | 66.3333 | [+0.4497, +2.7707] | 2.3209 | 1.8495 | True
+celerite hyperbolic (eps=0.01) | +1.6170 | 66.3369 | [+0.4497, +2.7707] | 2.3210 | 1.8495 | True
+Inverse-OLS tick calibration | +1.6170 | 66.3333 | [+0.4497, +2.7707] | 2.3209 | 1.8495 | True
+Two-endpoint tick calibration | +1.6164 | 66.3336 | [+0.4492, +2.7702] | 2.3210 | 1.8483 | True
+Tick +max_res_x (+3.05e-5 A) | +1.6161 | 66.3333 | [+0.4489, +2.7698] | 2.3209 | 1.8477 | True
+Tick -max_res_x (-3.05e-5 A) | +1.6178 | 66.3333 | [+0.4506, +2.7715] | 2.3209 | 1.8512 | True
+Snapped 129-pt uncompressed grid | +1.6193 | 66.3360 | [+0.4502, +2.7735] | 2.3233 | 1.8497 | True
+Boundary edge-value clamping | +1.6170 | 66.3333 | [+0.4497, +2.7707] | 2.3209 | 1.8495 | True
+Interior-only subset (88 pts) | +1.6229 | 44.1384 | [+0.4628, +2.7665] | 2.3037 | 1.8822 | True
+
+[5] CONTROL EXPERIMENTS, RESIDUAL DIAGNOSTICS, & ZERO-VELOCITY COUNTEREXAMPLE
+Main: 1+0.01flux, Full C | v_best=+1.616970 | chi2_min=  66.3333 | W_dChi2=1=2.320946 [+0.4497,+2.7707] | q16/50/84=+0.3916/+1.5953/+2.7784 (W68=2.3868) | dChi2(0)=1.8495
+Ctrl (i): 1+0.01(flux+GP), Diag | v_best=+2.049828 | chi2_min= 211.7184 | W_dChi2=1=0.818351 [+1.8268,+2.6452] | q16/50/84=+1.8980/+2.2184/+2.5791 (W68=0.6812) | dChi2(0)=59.8231
+Ctrl (ii): 1+0.01flux, Diag | v_best=+1.486441 | chi2_min= 513.0895 | W_dChi2=1=0.446043 [+1.2634,+1.7095] | q16/50/84=+1.1958/+1.4632/+1.6964 (W68=0.5006) | dChi2(0)=34.1199
+Goodness-of-fit: chi2_min/dof = 0.5182; whitened z mean=-0.0463, std=0.7184

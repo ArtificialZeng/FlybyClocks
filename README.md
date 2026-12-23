@@ -19,6 +19,10 @@ These four studies use modeled horizons and fixed population maps where relevant
 
 [Two Earth rotation projections](studies/EarthRotation/README.md) · From July 2025 through June 2026, one formula exceeded the zero-change baseline’s median absolute error by 55.87 ms. The other curve straddles the 25 ms threshold, leaving the joint claim unresolved.
 
+## Helium spectroscopy of LHS 1140 b
+
+[How precisely can the wind shift be measured?](studies/HeliumVelocity/README.md) At fixed line shape with correlated noise, the interval spans 2.32 km/s. Both zero bulk shift and the published central value pass the separate compatibility test.
+
 ## Using one planet to calibrate another
 
 [TRAPPIST-1 e and b in two bands](studies/TrappistReference/README.md) · If the reference planet absorbs light in the same band, division weakens the modeled CO₂ signal of planet e. At fixed noise, the reported relative sample size is 2.42× for one hazy reference spectrum and 1.11× for a thin nitrogen model. Both atmospheres are hypothetical.
