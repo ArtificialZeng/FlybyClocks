@@ -15,6 +15,10 @@
 
 [按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
 
+## 星际彗星 3I/ATLAS
+
+[水和二氧化碳能提供多少反冲？](studies/AtlasRecoil/README.zh-CN.md) 固定密度和气速，半径取 1.30 千米时，两套轨道解在四天都出现缺口。换成 1.10 千米后，八组比较均无缺口。实际推力仍未知。[模型与输入](studies/AtlasRecoil/verify_3i_atlas_recoil.py) · [报告输出](studies/AtlasRecoil/reported-output.txt)
+
 ## 火流星、小行星飞掠与系外行星
 
 一份天文记录从仪器测量到公开发布，哪些信息会改变？这里有两种可以亲手核对的例子。一种追踪同一个数字怎样从正数变成负数，另一种追踪同一颗小行星从首次成像到公报发布的时间差。
