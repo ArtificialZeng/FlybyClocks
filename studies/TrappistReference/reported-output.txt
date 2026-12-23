@@ -1,0 +1,59 @@
+=== [1] PAYLOAD & TRANSCRIPTION INTEGRITY ===
+Input file: tr01_raw.txt | Non-empty payload lines: 92 | END_TR01 present: True
+Canonical SHA256: c1ced5ff2737caab034af7121910da925ef78b1e9941f52c7263cc71b750e58b (VERIFIED)
+Header PDF hashes: 2509.05407.pdf 1b7bb62b82aca6f64d204e237dcbbe946a83016f34991653c7fc1e9df5a2437b | 2509.02128.pdf ab2bee317789d2428c345298ebfe6a1bd53517add9636882494a91b3e718cf33
+=== [2] COORDINATE CALIBRATION & RASTER EXTRACTION ===
+E SVG x-fit: wl = 0.011865035230xp + (-0.749490173215), max tick res = 4.441e-15 um
+E SVG y-fit: ppm = -3.561532665890yp + (736.293548327177), max tick res = 0.008116 ppm
+E polyline vertices: 323, range = [0.603356, 5.297460] um
+B PNG x-fit (3..6 um at [529.0, 671.0, 813.0, 955.0]): wl = 0.007042253521x + (-0.725352112676), max res = 1.776e-15 um
+B PNG y-fit (800..-400 ppm at [57.0, 120.0, 182.0, 245.0, 308.0, 371.0, 434.0]): ppm = -3.183611626789y + (980.894451885139), max res = 1.477136 ppm
+B +-0.5px grid-snap slope polytope m_by: [-3.18725100, -3.17460317] ppm/px
+B two-curve overlap pixels (R,G,B all distinct): 0 | min vertical row gap: 1 px
+B 8-bit RGB rounding + 1-row omitted fringe max shift: magenta=0.01806 px, yellow-green=0.01631 px
+B sRGB gamma=2.2 vs linear RGB max shift: magenta=0.15025 px, yellow-green=0.17378 px
+Sample extracted coordinates at band landmarks:
+wl=3.70 um (B x=628.40 px): E_raw=3.4173 ppm, B_haze_raw=14.7647 ppm, B_thin_raw=1.6967 ppm
+wl=3.90 um (B x=656.80 px): E_raw=1.2776 ppm, B_haze_raw=13.2701 ppm, B_thin_raw=1.6619 ppm
+wl=4.00 um (B x=671.00 px): E_raw=0.7818 ppm, B_haze_raw=12.7893 ppm, B_thin_raw=1.6412 ppm
+wl=4.10 um (B x=685.20 px): E_raw=8.2961 ppm, B_haze_raw=12.5972 ppm, B_thin_raw=1.6139 ppm
+wl=4.20 um (B x=699.40 px): E_raw=44.4760 ppm, B_haze_raw=26.7165 ppm, B_thin_raw=4.0914 ppm
+wl=4.30 um (B x=713.60 px): E_raw=70.0463 ppm, B_haze_raw=49.9011 ppm, B_thin_raw=7.0834 ppm
+wl=4.40 um (B x=727.80 px): E_raw=44.4439 ppm, B_haze_raw=43.3593 ppm, B_thin_raw=2.8445 ppm
+=== [3] PRIMARY LOCKED TWO-BAND TEST (NOMINAL) ===
+Band means (C=[3.7,4.1], I=[4.2,4.4]): E=(2.349713, 62.424574, diff=60.074861 ppm)
+Band means: B_haze=(13.436749, 44.885495, diff=31.448746 ppm)
+Band means: B_thin=(1.660016, 6.095370, diff=4.435354 ppm)
+A_flat = 60.074861 ppm (cost = 1.000000)
+A_haze = 38.643980 ppm (cost = 2.416695)
+A_thin = 57.038914 ppm (cost = 1.109285)
+=== [4] GUARANTEED DETERMINISTIC ENVELOPES & SENSITIVITY SCANS ===
+Tier 1 Locked Primary Guaranteed Outer Envelope (dx_b=+-0.5px, dy_b=+-0.5px, dy_e=+-0.5ppm):
+A_flat in [59.074861, 61.074861] ppm
+Haze high: A_haze in [35.124490, 42.192533] ppm | Cost Outer=[2.095337, 2.828690] | Feasible Witness=[2.095367, 2.828322]
+Thin N2  : A_thin in [53.757213, 60.328624] ppm | Cost Outer=[1.024892, 1.207625] | Feasible Witness=[1.024912, 1.207537]
+Tier 2A Expanded Guaranteed Deterministic Outer Envelope (Tier 1 + 8-bit RGB & omitted fringe + B P_x*P_y grid-snap [256 cells] + E tick/SVG bounds, de=0.508121 ppm):
+Haze high Cost Outer=[2.044593, 2.893114] | Thin N2 Cost Outer=[1.021541, 1.211985]
+Tier 2B Conservative Uncoupled Per-Vertex dx_b=+-1.0px under Admissible Domain F_b + y-grid + 8-bit color + E-tick:
+Haze high Cost Outer=[2.040649, 2.902726] | Thin N2 Cost Outer=[1.019100, 1.214543]
+Tier 3a Sensitivity Scan (Tier 2A + sRGB gamma=2.2 vs linear RGB anti-aliasing difference):
+Haze high Cost Scan=[2.030063, 2.928753] | Thin N2 Cost Scan=[1.018479, 1.226118]
+Tier 3b Breakdown Margin (critical dy_b at dx_b=+-0.5px, dy_e=+-0.5ppm where Cost_haze lower bound hits 2.0): dy_b_crit = 0.72965 px (2.3229 ppm)
+PRIMARY LOCKED DECISION VERDICT: PASS
+=== [5] INDEPENDENT ADDITIONAL CHECKS & FALSIFIABLE THRESHOLDS ===
+Check 5.1 Band-average-then-divide: A_haze=38.642574 (cost=2.416871), A_thin=57.040679 (cost=1.109216)
+Check 5.2 Continuum anchor scan (e0 in [4500,5200], b0 in [6900,7300] ppm): Haze cost range=[2.19861, 2.75234], Thin cost range=[1.09904, 1.12282]
+Check 5.3 Coarse binning dw=0.01 um (R~430): Haze cost=2.41669, Thin cost=1.10928
+Check 5.3 Coarse binning dw=0.02 um (R~215): Haze cost=2.41667, Thin cost=1.10928
+Check 5.3 Coarse binning dw=0.05 um (R~86): Haze cost=2.41658, Thin cost=1.10927
+Check 5.3 Coarse binning dw=0.10 um (R~43): Haze cost=2.41653, Thin cost=1.10925
+Check 5.4 Noise propagation (sigma_b=sigma_e): Var(A_flat)/Var(e_only)=1.46473, Cost_haze_NP=2.39799, Cost_thin_NP=1.10806
+Check 5.4 Noise propagation (duration-scaled sigma_b^2/sigma_e^2=1.5865): Var(A_flat)/Var(e_only)=1.73730, Cost_haze_NP=2.39646, Cost_thin_NP=1.10796
+Falsifiable b threshold: top-hat dDb_crit=25.79839 ppm | Haze-shape dDb_crit=25.79948 ppm | Haze actual mean=31.44875 ppm vs peak=36.78988 ppm (peak/mean=1.1698)
+Target e shape constants for Cauchy-Schwarz bound: sigma_e_I=9.29280 ppm, sigma_e_C=2.58508 ppm, De_I_max=4870.97010 ppm, De_C_max=4805.41563 ppm
+Pre-fixed 3-band slope-free diagnostic Gamma_b (w_R=4/7, C_R=[4.5,4.7] um): Haze=29.68556 ppm, Thin N2=4.32921 ppm
+=== [6] INDEPENDENT SELF-CHECK ===
+Independent raw pixel re-parser max diff: 0.000e+00 px
+Independent 200k midpoint Riemann quadrature max diff: 9.404e-10 ppm
+Envelope continuity max breakpoint jump: 3.197e-13 ppm
+Monte Carlo 2000-trial coverage violations: envelope=0, cost_outer_bounds=0
