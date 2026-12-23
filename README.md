@@ -15,6 +15,10 @@ These four studies use modeled horizons and fixed population maps where relevant
 
 [Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
 
+## Using one planet to calibrate another
+
+[TRAPPIST-1 e and b in two bands](studies/TrappistReference/README.md) · If the reference planet absorbs light in the same band, division weakens the modeled CO₂ signal of planet e. At fixed noise, the reported relative sample size is 2.42× for one hazy reference spectrum and 1.11× for a thin nitrogen model. Both atmospheres are hypothetical.
+
 ## Interstellar comet 3I/ATLAS
 
 [How much recoil can water and CO₂ supply?](studies/AtlasRecoil/README.md) At fixed density and gas speed, the idealized supply falls short on all four dates for both fits at a radius of 1.30 km. At 1.10 km, none of the eight comparisons shows a shortfall. Actual thrust remains uncertain. [Model and inputs](studies/AtlasRecoil/verify_3i_atlas_recoil.py) · [Reported output](studies/AtlasRecoil/reported-output.txt)

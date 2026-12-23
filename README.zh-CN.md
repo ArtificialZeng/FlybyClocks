@@ -15,6 +15,10 @@
 
 [按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
 
+## 用一颗行星校正另一颗行星的光谱
+
+[TRAPPIST-1 e 和 b 的双波段模拟](studies/TrappistReference/README.zh-CN.md)　如果参照行星 b 恰好在同一波段吸收光，行星 e 的二氧化碳信号会被削弱。在选定的模拟光谱和相同噪声下，高空霾模型所需的相对样本量为 2.42 倍，稀薄氮气模型为 1.11 倍。两种大气均为假设。
+
 ## 星际彗星 3I/ATLAS
 
 [水和二氧化碳能提供多少反冲？](studies/AtlasRecoil/README.zh-CN.md) 固定密度和气速，半径取 1.30 千米时，两套轨道解在四天都出现缺口。换成 1.10 千米后，八组比较均无缺口。实际推力仍未知。[模型与输入](studies/AtlasRecoil/verify_3i_atlas_recoil.py) · [报告输出](studies/AtlasRecoil/reported-output.txt)
