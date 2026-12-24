@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 逃逸边界附近的宽双星
+
+[十对高速候选](studies/BinaryEscape/README.zh-CN.md) · 在 1.5 倍引力和一个表列误差下，53 号、3 号仍需额外修正超过每秒 50 米。误差范围加倍后均不超线。
+
 ## 重复快速射电暴
 
 [2027 年的 FRB 20240209A](studies/BurstClock/README.zh-CN.md) · 两种模型在 4 月下旬至 7 月初出现分歧，按十五天合并后优势消失。待独立观测。
