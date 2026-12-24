@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 重复快速射电暴
+
+[2027 年的 FRB 20240209A](studies/BurstClock/README.zh-CN.md) · 两种模型在 4 月下旬至 7 月初出现分歧，按十五天合并后优势消失。待独立观测。
+
 ## 星际彗星 3I/ATLAS 的双氘水
 
 [由水与甲烷光谱提出的预测](studies/InterstellarWater/README.zh-CN.md) · 共用冰层模型给出的双氘水与单氘水之比下界约为 3.21%。两项观测孔径不同，预测待验证。
