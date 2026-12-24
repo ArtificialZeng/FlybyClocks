@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Repeating fast radio bursts
+
+[FRB 20240209A in 2027](studies/BurstClock/README.md) · Two activity models disagree in late April to early July. The drift fails a longer grouping test. Independent observations pending.
+
 ## Doubly deuterated water in 3I/ATLAS
 
 [A prediction from the water and methane spectra](studies/InterstellarWater/README.md) · One ice-layer model gives a lower bound near 3.21% for D₂O/HDO. Different apertures limit the interpretation. Verification pending.
