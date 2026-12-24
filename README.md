@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Doubly deuterated water in 3I/ATLAS
+
+[A prediction from the water and methane spectra](studies/InterstellarWater/README.md) · One ice-layer model gives a lower bound near 3.21% for D₂O/HDO. Different apertures limit the interpretation. Verification pending.
+
 ## Two emission lines in Hebe
 
 [Could a thin disk supply half the Hγ flux?](studies/HebeDisk/README.md) Even with the full helium budget, the model gives an estimated ceiling of 19.21% in a stress test. Independent replication is pending.

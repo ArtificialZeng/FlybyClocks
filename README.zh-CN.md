@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 星际彗星 3I/ATLAS 的双氘水
+
+[由水与甲烷光谱提出的预测](studies/InterstellarWater/README.zh-CN.md) · 共用冰层模型给出的双氘水与单氘水之比下界约为 3.21%。两项观测孔径不同，预测待验证。
+
 ## Hebe 的两条发射线
 
 [黑洞薄盘能解释一半的氢伽马线吗？](studies/HebeDisk/README.zh-CN.md) 给薄盘全部氦线通量，指定模型在压力测试中给出的氢线贡献上界仍约为 19.21%。数值待独立复现。
