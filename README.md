@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Cosmic expansion history
+
+[Which distance point clears both expansion-speed thresholds?](studies/ExpansionSpeedBounds/README.md) · The joint table passes at z = 0.706. Both six-point controls fail the same thresholds.
+
 ## Wide binaries near the escape boundary
 
 [Ten high-speed pairs](studies/BinaryEscape/README.md) · Pairs 53 and 3 need over 50 m/s of extra radial correction in a one-error test with 1.5 times gravity. Doubling the error range removes both flags.
