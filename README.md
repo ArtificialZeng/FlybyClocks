@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Two emission lines in Hebe
+
+[Could a thin disk supply half the Hγ flux?](studies/HebeDisk/README.md) Even with the full helium budget, the model gives an estimated ceiling of 19.21% in a stress test. Independent replication is pending.
+
 ## Supernova calibration
 
 [Three light-curve fits on the same sample](studies/SupernovaCalibration/README.md) give six reported estimates above the cutoff. Removing a second supernova puts two fits below it. The source digest differs and reproduction is pending.

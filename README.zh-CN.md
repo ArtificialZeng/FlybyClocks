@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## Hebe 的两条发射线
+
+[黑洞薄盘能解释一半的氢伽马线吗？](studies/HebeDisk/README.zh-CN.md) 给薄盘全部氦线通量，指定模型在压力测试中给出的氢线贡献上界仍约为 19.21%。数值待独立复现。
+
 ## 超新星标定
 
 [三种测光处理的同样本对照](studies/SupernovaCalibration/README.zh-CN.md)中，六个点估计均超过预设门槛。再删除一颗超新星后，两种方法低于门槛。源码校验值有差异，待复现。
