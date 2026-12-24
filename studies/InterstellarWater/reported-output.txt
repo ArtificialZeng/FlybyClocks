@@ -1,0 +1,66 @@
+=== IS02/01 OFFLINE VERIFICATION LOG (PURE PYTHON STDLIB) ===
+
+--- SECTION 1: RAW JWST DATA & INTERVAL AUDIT ---
+2603.06911v1 HDO/(2*H2O) from Table 1 Qt: 0.009467 (reported 0.0095 +- 0.0006)
+Primary water 2-sigma union interval: [0.0083, 0.0110]
+Primary methane 2-sigma interval:     [0.0271, 0.0395]
+Aperture mismatch selectivity ratios: kappa_CH4_H2O=1.4558, kappa_Qt_Q1p5=1.7210
+
+--- SECTION 2: PRIORITY COUNTEREXAMPLE SEARCH ---
+Uniform 1-layer check: y_W == y_M == p/(1-p); disjoint intervals => INFEASIBLE.
+Uniform water-only baseline D2O/HDO = 0.5*y_W in [0.00415, 0.00550] (< 0.01)
+Boundary+random multi-layer trials=30000: feasible=3641, counterexamples_le_0.01=0, min_sampled_z=0.032119080162
+
+--- SECTION 3: PRIMARY 2-LAYER EXACT RATIONAL WITNESS ---
+Exact cubic root p* = 0.060359701039777, algebraic infimum z* = 0.032118514449928
+Witness Layer 1: w=0.810358706466735 (667673930747667655831/823923930747667655831), p=0.000000000000000 (0), r=1
+Witness Layer 2: w=0.189641293533265 (156250000000000000000/823923930747667655831), p=0.060359701040000 (754496263/12500000000), r=4
+Totals: H2O=0.977797535329, HDO=0.021511545777, D2O=0.000690918894, CH4=1.401701675888, CH3D=0.151944461666
+Exact ratios: y_W=0.011000000000, y_M=0.027100000000, D2O/HDO=0.032118514450054 (754496263/23491007474)
+
+--- SECTION 4: CONTINUOUS LOWER-BOUND DUAL CERTIFICATES ---
+Elementary 2-subinterval Bernstein proof for D2O/HDO >= 0.025 > 0.01 (split p=3/50):
+P1[0,3/50]:   [0.0001115, 0.00058031, 0.00171147, 0.00349407, 0.00591807]
+P1[3/50,1/5]: [0.00591807, 0.01157407, 0.02072211, 0.03323457, 0.04900951]
+P4[0,3/50]:   [0.005396, 0.00262274, 0.00088186, 0.0001297, 0.00032611]
+P4[3/50,1/5]: [0.00032611, 0.00078438, 0.00640699, 0.0166835, 0.03120604]
+Tight continuous dual proof: D2O/HDO >= 0.032118514 (16059257/500000000) on [0, 1/5] x [1, 4]
+Dual multipliers: lam1=96312515757/500000000000, lam4=211887534665671/2710000000000000
+Sturm roots=(0, 0), Bernstein subintervals=(1, 15), min_Bernstein=2.710e-15 > 0
+
+--- SECTION 5: SECONDARY SENSITIVITY SUITE ---
+r_max=1: MODEL INCOMPATIBLE (Farkas continuous infeasibility certified, sub=(1,1), min_B=1.195e-03)
+r_max=2: MODEL INCOMPATIBLE (Farkas continuous infeasibility certified, sub=(1,1), min_B=1.195e-03)
+r_max=3: MODEL INCOMPATIBLE (Farkas continuous infeasibility certified, sub=(1,2), min_B=1.195e-03)
+r_max=6: z*=0.018345614, certified >= 0.01834561, witness=0.018345614, sub=(15,13)
+r_max=10: z*=0.011895892, certified >= 0.01189589, witness=0.011895892, sub=(15,12)
+p_max=0.10 (r_max=4): certified >= 0.032118514, witness=0.032118514, sub=(1,14)
+p_max=0.50 (r_max=4): certified >= 0.032118514, witness=0.032118514, sub=(1,16)
+Water_v1_only [0.0083,0.0107]: z*=0.035226832, certified >= 0.035226832, witness=0.035226832, sub=(1,15)
+Water_v2_only [0.0086,0.0110]: z*=0.032118514, certified >= 0.032118514, witness=0.032118514, sub=(1,15)
+Methane_NatAstr [0.0258,0.0378]: z*=0.026679724, certified >= 0.026679723, witness=0.026679724, sub=(1,14)
+Aperture_bias kappa=1.456 (r_eff_max=5.824): z*=0.018934861, certified >= 0.01893486, witness=0.018934861
+Aperture_bias kappa=1.721 (r_eff_max=6.884): z*=0.016018550, certified >= 0.01601855, witness=0.016018550
+Unbounded upward water bias (w_U->inf, r_max=4): z*=0.012111923, certified >= 0.01211192 (attained at y_W=0.021994)
+
+--- SECTION 6: CRITICAL FAILURE CONDITIONS & COUNTEREXAMPLE WITNESSES ---
+
+1. Lower feasibility threshold r_crit,feas = 3.623801216934 (certified infeasible at 3.62380, feasible at 3.62381)
+
+2. Upper failure threshold r_crit,fail     = 13.326694252704 (certified z>0.01 at 13.3266; exact counterexample z=0.009999958<0.01 at 13.3268)
+Counterexample at r_max=13.3268: L1(w=0.915204126, p=0.008013329, r=1), L2(w=0.084795874, p=0.042953484, r=13.3268)
+
+3. Critical aperture selectivity kappa_crit = 3.331673563176
+
+4. Critical p_max threshold p_crit,feas    = 0.060359701040 (infeasible at 0.060359; z>=0.032118514 for all p_max up to 0.999)
+
+5. Critical methane lower bound m_L,crit   = 0.018166842788 (factor 0.67036320x; certified z>0.01 at 0.018167, counterexample z=0.009998898<0.01 at 0.018166)
+Counterexample at m_L=0.018166: L1(w=0.776668236, p=0.005757205, r=1), L2(w=0.223331764, p=0.029125499, r=4)
+
+6. Lower water feasibility w_U,feas        = 0.010055685982 (infeasible at 0.010055, feasible at 0.010056)
+
+--- SECTION 7: COMET 67P BENCHMARK COMPARISON ---
+Comet 67P (r_max=4): min D2O/HDO = 0.003384083 (certified >= 0.003384082, witness=0.003384083)
+Comet 67P uniform water-only baseline: 0.0002505; Rosetta measured D2O/HDO = 0.0180 +- 0.0090 (Altwegg et al. 2017)
+
+ALL EXACT RATIONAL PROOFS AND WITNESS CHECKS PASSED.
