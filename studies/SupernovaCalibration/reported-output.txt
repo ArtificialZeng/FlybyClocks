@@ -1,0 +1,64 @@
+=== HB01 DETERMINISTIC VERIFICATION LOG ===
+Python: 3.11.8 | NumPy: 2.1.3
+Li Table 3 SNe: 35 | Dhawan Fig 9 labels: 27 | Extra in Dhawan Fig 9: ['SN1991T', 'SN2020nlb']
+Partition: Selected = 25, Unselected = 10 | SN 2007af host = N5584, group = Unselected
+Row-index coincidence across Li/PP/SALT3/CSP: 1/35 (row-index pairing strictly forbidden)
+Multi-SN hosts retained (4): {'N1316': [('1980N', 'S'), ('2006dd', 'S'), ('1981D', 'S')], 'N1404': [('2011iv', 'S'), ('2007on', 'U')], 'N1448': [('2001el', 'S'), ('2021pit', 'S')], 'N5643': [('2013aa', 'S'), ('2017cbv', 'S')]}
+Audit: max |sigma_SALT3 - sigma_PP| across all 55 H0DN rows = 0.000000
+Audit: SALT3 constant-offset backfilled rows in Li35 (5): ['2021pit', '2021J', '2020nvb', 'ASASSN-14lp', '2021rhu']
+Audit: BayeSN missing rows in Li35 (5): ['1992A', '2021J', '2020nvb', 'ASASSN-14lp', '2021rhu']
+Audit: BayeSN (N=30) mean(BayeSN - PP) = +19.292030 mag, mean(BayeSN - mu_TRGB) = -0.020970 mag
+
+[Individual rows omitted. Use verify.py to produce the match table.]
+
+--- TABLE 2: SIX PRIMARY FROZEN-PROTOCOL GLS CONTRASTS (THRESHOLD = +0.075 MAG) ---
+PP | All_35 (10v25) | M_U=-19.182572+/-0.042719 | M_S=-19.333581+/-0.025890 | cross=0.00000828 | dM=+0.151009+/-0.049787 (dH0=+7.20%) | joint=+0.153407+/-0.049755 | PASS=True
+PP | No_2007af (9v25) | M_U=-19.217161+/-0.046717 | M_S=-19.333581+/-0.025890 | cross=0.00000990 | dM=+0.116420+/-0.053225 (dH0=+5.51%) | joint=+0.119222+/-0.053187 | PASS=True
+SALT3 | All_35 (10v25) | M_U=-19.238533+/-0.042719 | M_S=-19.369247+/-0.025890 | cross=0.00000828 | dM=+0.130715+/-0.049787 (dH0=+6.20%) | joint=+0.132735+/-0.049755 | PASS=True
+SALT3 | No_2007af (9v25) | M_U=-19.260969+/-0.046717 | M_S=-19.369247+/-0.025890 | cross=0.00000990 | dM=+0.108278+/-0.053225 (dH0=+5.11%) | joint=+0.110654+/-0.053187 | PASS=True
+CSP | All_35 (10v25) | M_U=-19.037366+/-0.042719 | M_S=-19.171439+/-0.025890 | cross=0.00000828 | dM=+0.134073+/-0.049787 (dH0=+6.37%) | joint=+0.136272+/-0.049755 | PASS=True
+CSP | No_2007af (9v25) | M_U=-19.066880+/-0.046717 | M_S=-19.171439+/-0.025890 | cross=0.00000990 | dM=+0.104559+/-0.053225 (dH0=+4.93%) | joint=+0.107247+/-0.053187 | PASS=True
+PRIMARY VERDICT: SUPPORTED (6/6 >= +0.075 mag)
+WEAKEST PRIMARY CONTRAST: CSP | No_2007af (9v25) | dM=+0.104559+/-0.053225 mag (margin=+0.029559 mag)
+
+--- TABLE 3: SECONDARY, TRANSFERABILITY, WEIGHTING & BACKFILL CONTROLS ---
+Li_raw_m_Li (Li_err) | Full (10v25): +0.155033+/-0.049787 (+7.40%) | No_2007af ( 9v25): +0.120391+/-0.053225 (+5.70%)
+PP (own_err+host_cov) | Full (10v25): +0.140770+/-0.049634 (+6.70%) | No_2007af ( 9v25): +0.106383+/-0.052959 (+5.02%)
+SALT3 (own_err+host_cov) | Full (10v25): +0.119769+/-0.049634 (+5.67%) | No_2007af ( 9v25): +0.097229+/-0.052959 (+4.58%)
+CSP (own_err+host_cov) | Full (10v25): +0.145863+/-0.065442 (+6.95%) | No_2007af ( 9v25): +0.128327+/-0.068249 (+6.09%)
+BayeSN_30 (Li_err+host_cov) | Full ( 9v21): +0.134135+/-0.052066 (+6.37%) | No_2007af ( 8v21): +0.123011+/-0.055992 (+5.83%)
+BayeSN_30 (own_err+host_cov) | Full ( 9v21): +0.107294+/-0.047066 (+5.07%) | No_2007af ( 8v21): +0.096219+/-0.049048 (+4.53%)
+PP_on_BayeSN_30 (Li_err) | Full ( 9v21): +0.179726+/-0.052066 (+8.63%) | No_2007af ( 8v21): +0.143746+/-0.055992 (+6.84%)
+SALT3_on_BayeSN_30 (Li_err) | Full ( 9v21): +0.153878+/-0.052066 (+7.34%) | No_2007af ( 8v21): +0.130593+/-0.055992 (+6.20%)
+CSP_on_BayeSN_30 (Li_err) | Full ( 9v21): +0.133776+/-0.052066 (+6.35%) | No_2007af ( 8v21): +0.101886+/-0.055992 (+4.80%)
+EqualHost_EqSib_Li_m | Full (10v21 hosts): +0.133325+/-0.053995 | No_2007af ( 9v21 hosts): +0.113337+/-0.057096
+EqualHost_EqSib_PP | Full (10v21 hosts): +0.129352+/-0.053995 | No_2007af ( 9v21 hosts): +0.109397+/-0.057096
+EqualHost_EqSib_SALT3 | Full (10v21 hosts): +0.108883+/-0.053995 | No_2007af ( 9v21 hosts): +0.095611+/-0.057096
+EqualHost_EqSib_CSP | Full (10v21 hosts): +0.125284+/-0.053995 | No_2007af ( 9v21 hosts): +0.108165+/-0.057096
+EqualHost_EqSib_BayeSN | Full ( 9v17 hosts): +0.117083+/-0.056613 | No_2007af ( 8v17 hosts): +0.108985+/-0.060236
+EqualHost_InvVarSib_Li_m | Full (10v21 hosts): +0.124598+/-0.053881 | No_2007af ( 9v21 hosts): +0.104609+/-0.056988
+EqualHost_InvVarSib_PP | Full (10v21 hosts): +0.120641+/-0.053881 | No_2007af ( 9v21 hosts): +0.100686+/-0.056988
+EqualHost_InvVarSib_SALT3 | Full (10v21 hosts): +0.101337+/-0.053881 | No_2007af ( 9v21 hosts): +0.088065+/-0.056988
+EqualHost_InvVarSib_CSP | Full (10v21 hosts): +0.118729+/-0.053881 | No_2007af ( 9v21 hosts): +0.101610+/-0.056988
+EqualHost_InvVarSib_BayeSN | Full ( 9v17 hosts): +0.115032+/-0.056446 | No_2007af ( 8v17 hosts): +0.106933+/-0.060079
+Drop5_SALT3_backfill PP | Full (10v20): +0.165108+/-0.050659 | No_2007af ( 9v20): +0.130519+/-0.054038
+Drop5_SALT3_backfill SALT3 | Full (10v20): +0.142332+/-0.050659 | No_2007af ( 9v20): +0.119896+/-0.054038
+Drop5_SALT3_backfill CSP | Full (10v20): +0.128105+/-0.050659 | No_2007af ( 9v20): +0.098590+/-0.054038
+Drop6_Union_backfill PP | Full ( 9v20): +0.175340+/-0.052164 | No_2007af ( 8v20): +0.139360+/-0.056082
+Drop6_Union_backfill SALT3 | Full ( 9v20): +0.149218+/-0.052164 | No_2007af ( 8v20): +0.125933+/-0.056082
+Drop6_Union_backfill CSP | Full ( 9v20): +0.131338+/-0.052164 | No_2007af ( 8v20): +0.099447+/-0.056082
+Drop2_CSP_6dec       PP | Full (10v23): +0.161924+/-0.050197 | No_2007af ( 9v23): +0.127335+/-0.053607
+Drop2_CSP_6dec       SALT3 | Full (10v23): +0.140375+/-0.050197 | No_2007af ( 9v23): +0.117939+/-0.053607
+Drop2_CSP_6dec       CSP | Full (10v23): +0.133686+/-0.050197 | No_2007af ( 9v23): +0.104172+/-0.053607
+R22_42cal_overlap22  PP | Full ( 6v16): +0.147166+/-0.059116 | No_2007af ( 5v16): +0.099723+/-0.065058
+R22_42cal_overlap22  SALT3 | Full ( 6v16): +0.118658+/-0.059116 | No_2007af ( 5v16): +0.088163+/-0.065058
+R22_42cal_overlap22  CSP | Full ( 6v16): +0.114883+/-0.059116 | No_2007af ( 5v16): +0.072953+/-0.065058
+
+--- TABLE 4: LEAVE-ONE-OUT SINGLE-SN CONTRIBUTIONS & TWO-SN COUNTEREXAMPLE ---
+PP    (base=+0.151009) | Max|LOO|=2007af(U,+0.034589) | Top gap-drivers: 2007af(U,+0.034589->rem +0.116420), 2018gv(U,+0.015619->rem +0.135391), 2007on(U,+0.013615->rem +0.137394) | Top suppressors: 2015F(U,-0.026175->rem +0.177184), 2007sr(U,-0.012053->rem +0.163062)
+Counterexample Drop(2007af + 2018gv) [8v25]: dM=+0.090530+/-0.056984
+SALT3 (base=+0.130715) | Max|LOO|=2018gv(U,+0.029574) | Top gap-drivers: 2018gv(U,+0.029574->rem +0.101140), 2007af(U,+0.022436->rem +0.108278), 2007on(U,+0.008193->rem +0.122522) | Top suppressors: 2015F(U,-0.028186->rem +0.158901), 2007sr(U,-0.014917->rem +0.145632)
+Counterexample Drop(2007af + 2018gv) [8v25]: dM=+0.067503+/-0.056984
+CSP   (base=+0.134073) | Max|LOO|=2007sr(U,-0.046047) | Top gap-drivers: 2007af(U,+0.029514->rem +0.104559), 2018gv(U,+0.025371->rem +0.108702), 2012fr(S,+0.011874->rem +0.122199) | Top suppressors: 2007sr(U,-0.046047->rem +0.180120), 2015F(U,-0.013314->rem +0.147387)
+Counterexample Drop(2007af + 2018gv) [8v25]: dM=+0.067612+/-0.056984
+ALL SELF-CHECKS PASSED.

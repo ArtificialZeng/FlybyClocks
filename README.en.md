@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Supernova calibration
+
+[Three light-curve fits on the same sample](studies/SupernovaCalibration/README.md) give six reported estimates above the cutoff. Removing a second supernova puts two fits below it. The source digest differs and reproduction is pending.
+
 ## The Sun and Moon from Earth
 
 These four studies use modeled horizons and fixed population maps where relevant. They describe possible geometry and residential coverage. Actual observing conditions vary.
