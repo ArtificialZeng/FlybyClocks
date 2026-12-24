@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Wide binaries near the escape boundary
+
+[Ten high-speed pairs](studies/BinaryEscape/README.md) · Pairs 53 and 3 need over 50 m/s of extra radial correction in a one-error test with 1.5 times gravity. Doubling the error range removes both flags.
+
 ## Repeating fast radio bursts
 
 [FRB 20240209A in 2027](studies/BurstClock/README.md) · Two activity models disagree in late April to early July. The drift fails a longer grouping test. Independent observations pending.
