@@ -33,6 +33,8 @@
 
 ## 用一颗行星校正另一颗行星的光谱
 
+[TRAPPIST-1 b 与 h 的同步凌日](studies/TrappistChannel/README.zh-CN.md) · 在独立误差模型下，逐个删除通道，只有去掉 1.62 微米会改变平坦光谱检验的判断。源码摘要不符，待独立复现。
+
 [TRAPPIST-1 e 和 b 的双波段模拟](studies/TrappistReference/README.zh-CN.md)　如果参照行星 b 恰好在同一波段吸收光，行星 e 的二氧化碳信号会被削弱。在选定的模拟光谱和相同噪声下，高空霾模型所需的相对样本量为 2.42 倍，稀薄氮气模型为 1.11 倍。两种大气均为假设。
 
 ## 星际彗星 3I/ATLAS

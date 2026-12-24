@@ -33,6 +33,8 @@ These four studies use modeled horizons and fixed population maps where relevant
 
 ## Using one planet to calibrate another
 
+[TRAPPIST-1 b during the transit of h](studies/TrappistChannel/README.md) · Only omitting 1.62 µm changes the flat-spectrum decision under independent errors. Code digest mismatch, replication pending.
+
 [TRAPPIST-1 e and b in two bands](studies/TrappistReference/README.md) · If the reference planet absorbs light in the same band, division weakens the modeled CO₂ signal of planet e. At fixed noise, the reported relative sample size is 2.42× for one hazy reference spectrum and 1.11× for a thin nitrogen model. Both atmospheres are hypothetical.
 
 ## Interstellar comet 3I/ATLAS
