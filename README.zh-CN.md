@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 超新星标定
+
+[三种测光处理的同样本对照](studies/SupernovaCalibration/README.zh-CN.md)中，六个点估计均超过预设门槛。再删除一颗超新星后，两种方法低于门槛。源码校验值有差异，待复现。
+
 ## 从地球看太阳与月亮
 
 以下四项研究按理想地平线推算几何位置，涉及人口时使用固定地图。实际观测还受天气和地形影响。
