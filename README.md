@@ -2,6 +2,14 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Radio observations of GJ 725A
+
+[How 366 observing sessions could miss a repeating radio window](studies/GJ725Timing/README.md) · Four candidate orbits can take almost exactly 45 sidereal days. A fixed hour at transit can miss every full hour of emission in a 2027 timing model.
+
+## Gaia alert forecasts
+
+[Did a pre-release list pick out measurable microlensing events?](studies/GaiaAlertForecast/README.md) · Gemini reports 8 of 17 versus 2 of 39 in Gaia DR4. The exported script has a digest mismatch.
+
 ## Cosmic expansion history
 
 [Which distance point clears both expansion-speed thresholds?](studies/ExpansionSpeedBounds/README.md) · The joint table passes at z = 0.706. Both six-point controls fail the same thresholds.

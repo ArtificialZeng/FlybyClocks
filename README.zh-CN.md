@@ -2,6 +2,14 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## GJ 725A 射电观测
+
+[为什么观测 366 次也可能错过每个完整窗口？](studies/GJ725Timing/README.zh-CN.md) · 候选行星四个轨道周期可接近 45 个恒星日。在 2027 年时序模型中，固定上中天时段可能全年没有一次完整的一小时覆盖。
+
+## 盖亚事前预报
+
+[提前点名的微引力透镜事件，实测命中率更高吗？](studies/GaiaAlertForecast/README.zh-CN.md) · Gemini 报告点名组命中 8/17，其余组命中 2/39。导出脚本校验值有差异，待复核。
+
 ## 宇宙膨胀史
 
 [哪个距离点能同时保证膨胀速度先降后升？](studies/ExpansionSpeedBounds/README.zh-CN.md) · 联合表仅 z = 0.706 通过。两组六点对照都没有通过相同门槛。
