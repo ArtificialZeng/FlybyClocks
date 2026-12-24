@@ -1,0 +1,43 @@
+=== HEBE THIN-DISK H-GAMMA CONTRIBUTION BOUND VERIFICATION ===
+
+1. Raw & Aligned JWST/NIRSpec Fluxes (unit: 1e-20 erg s^-1 cm^-2, common mu=1.42):
+Maiolino+26 Table 1 total HeII 1640 (ap-corr, lensed): 11.10 +- 1.70
+Ubler+26 Table 1 H-gamma 4342 small-ap (ref only):     4.10 +- 0.70
+Ubler+26 Table 1 H-gamma 4342 right-col (de-lensed):   16.00 +- 2.70
+Aligned de-lensed HeII 1640: 7.81690141 +- 1.19718310 ; +-3s: (4.22535211, 11.40845070)
+Aligned de-lensed H-gamma:   16.00000000 +- 2.70000000 ; +-3s: (7.90000000, 24.10000000)
+Observed F1640/Fgamma: nominal = 0.48855634 ; +-3s max = 1.44410768
+Jeon+26 Eq.(12)-(13) conversion factor (L1640/Lgamma)/(QHe/QH) = 24.80575968
+
+2. Quadrature & Tail Truncation Error Audit:
+Global min E/(k_B T) = 0.138721 ; Bose tail rel remainder <= 7.716e-21 ; Bern gap = 1.601e-11
+Outer edge r = 1e5 R (hottest disk): T = 414.36 K, E_H/(k_B T) = 380.88 (exp(-u) < 1e-160)
+
+3. Certified 1D Continuous Interval Enclosure (N_sub=1200, s in (3.0e-7, 3.0e-5) M_sun^-1):
+Coldest endpoint s=3.0e-7 QHe/QH in (0.30411765, 0.30634280)
+Hottest endpoint s=3.0e-5 QHe/QH in (0.58330797, 0.58952894)
+Global certified QHe/QH enclosure:      (0.30310013, 0.59137008) at subinterval #0
+Global certified L1640/Lgamma enclosure: (7.51862886, 14.66938405)
+Global certified BH H-gamma upper bound (nominal fluxes): <= 0.06497945
+Global certified BH H-gamma upper bound (+-3sigma box):   <= 0.19207062
+
+4. Unreduced 2D Physical Integral Cross-Checks & Multi-Disk Mixture Verification:
+Corner-Coldest      M=100000.0 m=0.0300 | QH=6.3883e+51 s^-1 | QHe/QH=0.305229 | L1640/Lg= 7.5714 | f_nom=0.06453 | f_3s=0.19073
+Interior-Cool       M= 75000.0 m=0.0450 | QH=6.5518e+51 s^-1 | QHe/QH=0.354584 | L1640/Lg= 8.7957 | f_nom=0.05554 | f_3s=0.16418
+Corner-HighM-Highm  M=100000.0 m=0.3000 | QH=4.5582e+52 s^-1 | QHe/QH=0.460961 | L1640/Lg=11.4345 | f_nom=0.04273 | f_3s=0.12629
+Corner-LowM-Lowm    M= 10000.0 m=0.0300 | QH=4.5582e+50 s^-1 | QHe/QH=0.460961 | L1640/Lg=11.4345 | f_nom=0.04273 | f_3s=0.12629
+Interior-GeomCenter M= 31622.8 m=0.0949 | QH=4.5582e+51 s^-1 | QHe/QH=0.460961 | L1640/Lg=11.4345 | f_nom=0.04273 | f_3s=0.12629
+Interior-Hot        M= 20000.0 m=0.2400 | QH=5.7504e+51 s^-1 | QHe/QH=0.540406 | L1640/Lg=13.4052 | f_nom=0.03645 | f_3s=0.10773
+Interior-JeonFid    M= 10000.0 m=0.2500 | QH=2.6202e+51 s^-1 | QHe/QH=0.577679 | L1640/Lg=14.3298 | f_nom=0.03409 | f_3s=0.10078
+Corner-Hottest      M= 10000.0 m=0.3000 | QH=3.0393e+51 s^-1 | QHe/QH=0.586440 | L1640/Lg=14.5471 | f_nom=0.03358 | f_3s=0.09927
+m/M scaling invariance check across s=3.0e-6 triple: max |d(QHe/QH)| = 5.551e-17
+Multi-disk non-negative convex mixtures verified: all satisfy R_mix >= 7.518629 and f_3s <= 0.192071
+Constants/wavelength sensitivity worst-case (4-fig CGS + 4861.0/1640.5 A): f_3s <= 0.19214354
+
+5. Strongest Admissible Extremum, Required HeII Attenuation & Out-of-Domain Counterexamples:
+Strongest admissible combination (M=1e5 M_sun, m=0.03, +3s HeII, -3s Hgamma): f_BH = 0.190731
+Certified min relative HeII attenuation to reach f_BH=0.50 (+-3s): eta_He >= 0.615859 (point: 0.618538)
+Relative HeII attenuation to reach f_BH=0.50 (nominal, coldest):   eta_He >= 0.870947
+Out-of-domain thin disk for f_BH=0.50 (+-3s): s_crit = 1.944306e-08 M_sun^-1 (T_max = 181524.8 K; M=1.543e+06 M_sun at m=0.03)
+Out-of-domain thin disk for f_BH=0.50 (nom):  s_crit = 3.689084e-09 M_sun^-1 (T_max = 119804.9 K; M=8.132e+06 M_sun at m=0.03)
+HYPOTHESIS_VERDICT: SUPPORTED (certified global supremum 0.19207062 < 0.50000000)
