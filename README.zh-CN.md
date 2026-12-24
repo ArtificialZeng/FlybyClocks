@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 宇宙膨胀史
+
+[哪个距离点能同时保证膨胀速度先降后升？](studies/ExpansionSpeedBounds/README.zh-CN.md) · 联合表仅 z = 0.706 通过。两组六点对照都没有通过相同门槛。
+
 ## 逃逸边界附近的宽双星
 
 [十对高速候选](studies/BinaryEscape/README.zh-CN.md) · 在 1.5 倍引力和一个表列误差下，53 号、3 号仍需额外修正超过每秒 50 米。误差范围加倍后均不超线。

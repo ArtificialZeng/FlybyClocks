@@ -1,0 +1,266 @@
+=== 1. FROZEN DATA INTEGRITY CHECK ===
+Bytes  : 215 (expected 215)
+SHA256 : caa986d443842741643079ce96dc72acdffe83b913a39523415d4f87f600579f
+Status : PASS
+
+=== 2. JOINT 7-POINT TABLE (DR2alpha+Unite, L=0.295, E=2.330) ===
+Endpoints: z_L=0.295, z_E=2.330, box=+-2.0 sigma
+z=0.295: DH/rd=25.339+-0.123 | u_nom=0.030474793 | u_box=(0.030181777, 0.030773553)
+z=0.510: DH/rd=22.438+-0.075 | u_nom=0.029514736 | u_box=(0.029318738, 0.029713373)
+z=0.706: DH/rd=20.025+-0.085 | u_nom=0.029271734 | u_box=(0.029025327, 0.029522361)
+z=0.934: DH/rd=17.529+-0.093 | u_nom=0.029497580 | u_box=(0.029187868, 0.029813935)
+z=1.321: DH/rd=14.078+-0.076 | u_nom=0.030604402 | u_box=(0.030277496, 0.030938444)
+z=1.484: DH/rd=12.894+-0.079 | u_nom=0.031222002 | u_box=(0.030844046, 0.031609335)
+z=2.330: DH/rd=8.603+-0.062 | u_nom=0.034906463 | u_box=(0.034410485, 0.035416948)
+Interior z_i=0.510 -> FAIL (2^7 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=15.446213%, tight_bounds=(13.650234%, 17.218338%)
+Rise u_L/u_i-1 : nom=3.252803%, tight_bounds=(1.576409%, 4.962066%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 22.288, 25.585)
+k_max(>10,>2)  : min(5.983598, 1.490983) = 1.490983 (exact 4110949/2757207) | k_max(>0,>0)=3.916469
+Critical @k_max: (d_E, d_i, d_L)=(8.695441, 22.326176, 25.522391)
+Interior z_i=0.706 -> PASS (2^7 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=16.142366%, tight_bounds=(14.205333%, 18.046787%)
+Rise u_L/u_i-1 : nom=4.109968%, tight_bounds=(2.233618%, 6.023108%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 19.855, 25.585)
+k_max(>10,>2)  : min(6.227264, 2.251734) = 2.251734 (exact 6923649/3074807) | k_max(>0,>0)=4.432031
+Critical @k_max: (d_E, d_i, d_L)=(8.742608, 19.833603, 25.615963)
+Interior z_i=0.934 -> FAIL (2^7 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=15.495362%, tight_bounds=(13.357991%, 17.587850%)
+Rise u_L/u_i-1 : nom=3.312857%, tight_bounds=(1.233792%, 5.432686%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 17.343, 25.585)
+k_max(>10,>2)  : min(5.057850, 1.258428) = 1.258428 (exact 1436003/1141109) | k_max(>0,>0)=3.205339
+Critical @k_max: (d_E, d_i, d_L)=(8.681023, 17.411966, 25.493787)
+Interior z_i=1.321 -> FAIL (2^7 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=12.324540%, tight_bounds=(10.090066%, 14.511277%)
+Rise u_L/u_i-1 : nom=-0.423499%, tight_bounds=(-2.445717%, 1.638369%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 13.926, 25.585)
+k_max(>10,>2)  : min(2.079710, -2.346784) = -2.346784 (exact -7952471/3388667) | k_max(>0,>0)=-0.413985
+Critical @k_max: (d_E, d_i, d_L)=(8.457499, 14.256356, 25.050346)
+Interior z_i=1.484 -> FAIL (2^7 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=10.555241%, tight_bounds=(8.140396%, 12.911620%)
+Rise u_L/u_i-1 : nom=-2.393213%, tight_bounds=(-4.516253%, -0.228546%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 12.736, 25.585)
+k_max(>10,>2)  : min(0.464237, -4.018852) = -4.018852 (exact -4805297/1195689) | k_max(>0,>0)=-2.208896
+Critical @k_max: (d_E, d_i, d_L)=(8.353831, 13.211489, 24.844681)
+Passing fixed interior points: 0.706
+
+=== HALF-ULP (+-0.0005) STRESS TEST: JOINT 7-POINT TABLE ===
+Pure_ULP_D(k=0,ud=0.0005,us=0) -> PASS: 0.510, 0.706, 0.934
+z=0.510:drop_min=15.439414%,rise_min=3.248465%,k_max=1.485849
+z=0.706:drop_min=16.135398%,rise_min=4.105314%,k_max=2.246812
+z=0.934:drop_min=15.488040%,rise_min=3.307871%,k_max=1.253674
+z=1.321:drop_min=12.316330%,rise_min=-0.429000%,k_max=-2.352158
+z=1.484:drop_min=10.546574%,rise_min=-2.398924%,k_max=-4.024156
+Stacked_2sig_ULP_D(k=2,ud=0.0005,us=0) -> PASS: 0.706
+z=0.510:drop_min=13.643350%,rise_min=1.572146%,k_max=1.485849
+z=0.706:drop_min=14.198257%,rise_min=2.229045%,k_max=2.246812
+z=0.934:drop_min=13.350529%,rise_min=1.228895%,k_max=1.253674
+z=1.321:drop_min=10.081686%,rise_min=-2.451126%,k_max=-2.352158
+z=1.484:drop_min=8.131527%,rise_min=-4.521868%,k_max=-4.024156
+Stacked_2sig_ULP_D_sig_adv(k=2,ud=0.0005,us=0.0005) -> PASS: 0.706
+z=0.510:drop_min=13.629580%,rise_min=1.563619%,k_max=1.478261
+z=0.706:drop_min=14.184104%,rise_min=2.219901%,k_max=2.235808
+z=0.934:drop_min=13.335603%,rise_min=1.219102%,k_max=1.247742
+z=1.321:drop_min=10.064925%,rise_min=-2.461943%,k_max=-2.339586
+z=1.484:drop_min=8.113785%,rise_min=-4.533096%,k_max=-4.002925
+Stacked_2sig_ULP_D_sig_fav(k=2,ud=-0.0005,us=-0.0005) -> PASS: 0.706
+z=0.510:drop_min=13.670886%,rise_min=1.589201%,k_max=1.503837
+z=0.706:drop_min=14.226560%,rise_min=2.247336%,k_max=2.267819
+z=0.934:drop_min=13.380374%,rise_min=1.248484%,k_max=1.269215
+z=1.321:drop_min=10.115202%,rise_min=-2.429489%,k_max=-2.354061
+z=1.484:drop_min=8.167001%,rise_min=-4.499409%,k_max=-4.034948
+
+=== MINIMUM-SPEED SWAP AUDIT: JOINT 7-PT ALL POINTS (k=2.0, ud=0.0000) ===
+Nominal u order (min to max): 0.706, 0.934, 0.510, 0.295, 1.321, 1.484, 2.330
+z=0.295: can_be_global_min=False | threshold k > 4.432031 (vs z=0.706)
+z=0.510: can_be_global_min=True | threshold k > 1.089096 (vs z=0.706)
+z=0.706: can_be_global_min=True | threshold k > 0.000000 (vs z=none)
+z=0.934: can_be_global_min=True | threshold k > 0.805129 (vs z=0.706)
+z=1.321: can_be_global_min=False | threshold k > 4.628451 (vs z=0.706)
+z=1.484: can_be_global_min=False | threshold k > 6.253418 (vs z=0.706)
+z=2.330: can_be_global_min=False | threshold k > 16.369178 (vs z=0.510)
+Global-minimum-capable points: 0.510, 0.706, 0.934
+Pairs swapping #1 minimum rank: (0.510, 0.706; k_eq=1.089096), (0.510, 0.934; k_eq=0.067230), (0.706, 0.934; k_eq=0.805129)
+
+=== MINIMUM-SPEED SWAP AUDIT: JOINT 7-PT 1-SIGMA REF (k=1.0, ud=0.0000) ===
+Nominal u order (min to max): 0.706, 0.934, 0.510, 0.295, 1.321, 1.484, 2.330
+z=0.295: can_be_global_min=False | threshold k > 4.432031 (vs z=0.706)
+z=0.510: can_be_global_min=False | threshold k > 1.089096 (vs z=0.706)
+z=0.706: can_be_global_min=True | threshold k > 0.000000 (vs z=none)
+z=0.934: can_be_global_min=True | threshold k > 0.805129 (vs z=0.706)
+z=1.321: can_be_global_min=False | threshold k > 4.628451 (vs z=0.706)
+z=1.484: can_be_global_min=False | threshold k > 6.253418 (vs z=0.706)
+z=2.330: can_be_global_min=False | threshold k > 16.369178 (vs z=0.510)
+Global-minimum-capable points: 0.706, 0.934
+Pairs swapping #1 minimum rank: (0.706, 0.934; k_eq=0.805129)
+
+=== MINIMUM-SPEED SWAP AUDIT: JOINT 7-PT PURE HALF-ULP (k=0.0, ud=0.0005) ===
+Nominal u order (min to max): 0.706, 0.934, 0.510, 0.295, 1.321, 1.484, 2.330
+z=0.295: can_be_global_min=False | threshold k > 4.432031 (vs z=0.706)
+z=0.510: can_be_global_min=False | threshold k > 1.089096 (vs z=0.706)
+z=0.706: can_be_global_min=True | threshold k > 0.000000 (vs z=none)
+z=0.934: can_be_global_min=False | threshold k > 0.805129 (vs z=0.706)
+z=1.321: can_be_global_min=False | threshold k > 4.628451 (vs z=0.706)
+z=1.484: can_be_global_min=False | threshold k > 6.253418 (vs z=0.706)
+z=2.330: can_be_global_min=False | threshold k > 16.369178 (vs z=0.510)
+Global-minimum-capable points: 0.706
+Pairs swapping #1 minimum rank: NONE
+
+=== 3. RAW DESI DR2 6-POINT CONTROL (NO SN, L=0.510, E=2.330) ===
+Endpoints: z_L=0.510, z_E=2.330, box=+-2.0 sigma
+z=0.510: DH/rd=21.863+-0.425 | u_nom=0.030290978 | u_box=(0.029157384, 0.031516283)
+z=0.706: DH/rd=19.455+-0.330 | u_nom=0.030129348 | u_box=(0.029140764, 0.031187362)
+z=0.934: DH/rd=17.641+-0.193 | u_nom=0.029310305 | u_box=(0.028682703, 0.029965986)
+z=1.321: DH/rd=14.176+-0.221 | u_nom=0.030392831 | u_box=(0.029473852, 0.031370961)
+z=1.484: DH/rd=12.817+-0.516 | u_nom=0.031409572 | u_box=(0.029068993, 0.034160075)
+z=2.330: DH/rd=8.632+-0.101 | u_nom=0.034789191 | u_box=(0.033993695, 0.035622811)
+Interior z_i=0.706 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=13.394514%, tight_bounds=(8.255451%, 18.196338%)
+Rise u_L/u_i-1 : nom=0.536453%, tight_bounds=(-6.508978%, 8.151876%)
+Endpoint worst : (d_E, d_i, d_L)=(8.834, 18.795, 22.713)
+k_max(>10,>2)  : min(1.336454, -0.396827) = -0.396827 (exact -805271/2029275) | k_max(>0,>0)=0.147004
+Critical @k_max: (d_E, d_i, d_L)=(8.591920, 19.585953, 21.694349)
+Interior z_i=0.934 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=15.748819%, tight_bounds=(11.848401%, 19.482204%)
+Rise u_L/u_i-1 : nom=3.345832%, tight_bounds=(-2.698399%, 9.879056%)
+Endpoint worst : (d_E, d_i, d_L)=(8.834, 17.255, 22.713)
+k_max(>10,>2)  : min(2.917543, 0.432264) = 0.432264 (exact 2221507/5139235) | k_max(>0,>0)=1.088228
+Critical @k_max: (d_E, d_i, d_L)=(8.675659, 17.557573, 22.046712)
+Interior z_i=1.321 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=12.637145%, tight_bounds=(7.715355%, 17.261297%)
+Rise u_L/u_i-1 : nom=-0.335121%, tight_bounds=(-7.056134%, 6.929636%)
+Endpoint worst : (d_E, d_i, d_L)=(8.834, 13.734, 22.713)
+k_max(>10,>2)  : min(1.087358, -0.660282) = -0.660282 (exact -3854483/5837630) | k_max(>0,>0)=-0.095813
+Critical @k_max: (d_E, d_i, d_L)=(8.565312, 14.321922, 21.582380)
+Interior z_i=1.484 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=9.714566%, tight_bounds=(-0.489446%, 18.397812%)
+Rise u_L/u_i-1 : nom=-3.561316%, tight_bounds=(-14.644850%, 8.418901%)
+Endpoint worst : (d_E, d_i, d_L)=(8.834, 11.785, 22.713)
+k_max(>10,>2)  : min(-0.060994, -0.948168) = -0.948168 (exact -3059941/3227215) | k_max(>0,>0)=-0.611232
+Critical @k_max: (d_E, d_i, d_L)=(8.536235, 13.306255, 21.460029)
+Passing fixed interior points: NONE
+
+=== HALF-ULP (+-0.0005) STRESS TEST: RAW DESI DR2 6-POINT CONTROL ===
+Pure_ULP_D(k=0,ud=0.0005,us=0) -> PASS: 0.934
+z=0.706:drop_min=13.387271%,rise_min=0.531570%,k_max=-0.398160
+z=0.934:drop_min=15.741551%,rise_min=3.340540%,k_max=0.430574
+z=1.321:drop_min=12.629003%,rise_min=-0.340916%,k_max=-0.661936
+z=1.484:drop_min=9.705814%,rise_min=-3.567284%,k_max=-0.949207
+Stacked_2sig_ULP_D(k=2,ud=0.0005,us=0) -> PASS: NONE
+z=0.706:drop_min=8.247817%,rise_min=-6.513523%,k_max=-0.398160
+z=0.934:drop_min=11.840857%,rise_min=-2.703361%,k_max=0.430574
+z=1.321:drop_min=7.706772%,rise_min=-7.061563%,k_max=-0.661936
+z=1.484:drop_min=-0.499397%,rise_min=-14.650350%,k_max=-0.949207
+Stacked_2sig_ULP_D_sig_adv(k=2,ud=0.0005,us=0.0005) -> PASS: NONE
+z=0.706:drop_min=8.232549%,rise_min=-6.522612%,k_max=-0.397630
+z=0.934:drop_min=11.825768%,rise_min=-2.713283%,k_max=0.429848
+z=1.321:drop_min=7.689603%,rise_min=-7.072422%,k_max=-0.660843
+z=1.484:drop_min=-0.519303%,rise_min=-14.661350%,k_max=-0.948221
+Stacked_2sig_ULP_D_sig_fav(k=2,ud=-0.0005,us=-0.0005) -> PASS: NONE
+z=0.706:drop_min=8.278349%,rise_min=-6.495341%,k_max=-0.396022
+z=0.934:drop_min=11.871030%,rise_min=-2.683514%,k_max=0.434689
+z=1.321:drop_min=7.741101%,rise_min=-7.039843%,k_max=-0.659719
+z=1.484:drop_min=-0.459596%,rise_min=-14.628348%,k_max=-0.948114
+
+=== MINIMUM-SPEED SWAP AUDIT: RAW 6-PT ALL POINTS (k=2.0, ud=0.0000) ===
+Nominal u order (min to max): 0.934, 0.706, 0.510, 1.321, 1.484, 2.330
+z=0.510: can_be_global_min=True | threshold k > 1.088228 (vs z=0.934)
+z=0.706: can_be_global_min=True | threshold k > 0.990624 (vs z=0.934)
+z=0.934: can_be_global_min=True | threshold k > 0.000000 (vs z=none)
+z=1.321: can_be_global_min=True | threshold k > 1.371241 (vs z=0.934)
+z=1.484: can_be_global_min=True | threshold k > 1.377799 (vs z=0.934)
+z=2.330: can_be_global_min=False | threshold k > 7.572146 (vs z=0.934)
+Global-minimum-capable points: 0.510, 0.706, 0.934, 1.321, 1.484
+Pairs swapping #1 minimum rank: (0.510, 0.706; k_eq=0.147004), (0.510, 0.934; k_eq=1.088228), (0.510, 1.321; k_eq=0.095813), (0.510, 1.484; k_eq=0.611232), (0.706, 0.934; k_eq=0.990624), (0.706, 1.321; k_eq=0.267430), (0.706, 1.484; k_eq=0.733336), (0.934, 1.321; k_eq=1.371241), (0.934, 1.484; k_eq=1.377799), (1.321, 1.484; k_eq=0.593457)
+
+=== MINIMUM-SPEED SWAP AUDIT: RAW 6-PT 1-SIGMA REF (k=1.0, ud=0.0000) ===
+Nominal u order (min to max): 0.934, 0.706, 0.510, 1.321, 1.484, 2.330
+z=0.510: can_be_global_min=False | threshold k > 1.088228 (vs z=0.934)
+z=0.706: can_be_global_min=True | threshold k > 0.990624 (vs z=0.934)
+z=0.934: can_be_global_min=True | threshold k > 0.000000 (vs z=none)
+z=1.321: can_be_global_min=False | threshold k > 1.371241 (vs z=0.934)
+z=1.484: can_be_global_min=False | threshold k > 1.377799 (vs z=0.934)
+z=2.330: can_be_global_min=False | threshold k > 7.572146 (vs z=0.934)
+Global-minimum-capable points: 0.706, 0.934
+Pairs swapping #1 minimum rank: (0.706, 0.934; k_eq=0.990624)
+
+=== 4. TRUNCATED JOINT 6-POINT CONTROL (DROP 0.295, L=0.510, E=2.330) ===
+Endpoints: z_L=0.510, z_E=2.330, box=+-2.0 sigma
+z=0.510: DH/rd=22.438+-0.075 | u_nom=0.029514736 | u_box=(0.029318738, 0.029713373)
+z=0.706: DH/rd=20.025+-0.085 | u_nom=0.029271734 | u_box=(0.029025327, 0.029522361)
+z=0.934: DH/rd=17.529+-0.093 | u_nom=0.029497580 | u_box=(0.029187868, 0.029813935)
+z=1.321: DH/rd=14.078+-0.076 | u_nom=0.030604402 | u_box=(0.030277496, 0.030938444)
+z=1.484: DH/rd=12.894+-0.079 | u_nom=0.031222002 | u_box=(0.030844046, 0.031609335)
+z=2.330: DH/rd=8.603+-0.062 | u_nom=0.034906463 | u_box=(0.034410485, 0.035416948)
+Interior z_i=0.706 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=16.142366%, tight_bounds=(14.205333%, 18.046787%)
+Rise u_L/u_i-1 : nom=0.830161%, tight_bounds=(-0.689723%, 2.370503%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 19.855, 22.588)
+k_max(>10,>2)  : min(6.227264, -1.521380) = -1.521380 (exact -1981788/1302625) | k_max(>0,>0)=1.089096
+Critical @k_max: (d_E, d_i, d_L)=(8.508674, 20.154317, 22.323896)
+Interior z_i=0.934 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=15.495362%, tight_bounds=(13.357991%, 17.587850%)
+Rise u_L/u_i-1 : nom=0.058162%, tight_bounds=(-1.660959%, 1.800422%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 17.343, 22.588)
+k_max(>10,>2)  : min(5.057850, -2.227396) = -2.227396 (exact -1096536/492295) | k_max(>0,>0)=0.067230
+Critical @k_max: (d_E, d_i, d_L)=(8.464901, 17.736148, 22.270945)
+Interior z_i=1.321 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=12.324540%, tight_bounds=(10.090066%, 14.511277%)
+Rise u_L/u_i-1 : nom=-3.560487%, tight_bounds=(-5.235254%, -1.863177%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 13.926, 22.588)
+k_max(>10,>2)  : min(2.079710, -6.453918) = -6.453918 (exact -9419848/1459555) | k_max(>0,>0)=-4.164884
+Critical @k_max: (d_E, d_i, d_L)=(8.202857, 14.568498, 21.953956)
+Interior z_i=1.484 -> FAIL (2^6 vertex check=EXACT)
+Drop 1-u_i/u_E : nom=10.555241%, tight_bounds=(8.140396%, 12.911620%)
+Rise u_L/u_i-1 : nom=-5.468148%, tight_bounds=(-7.246583%, -3.665774%)
+Endpoint worst : (d_E, d_i, d_L)=(8.727, 12.736, 22.588)
+k_max(>10,>2)  : min(0.464237, -8.116451) = -8.116451 (exact -4217186/519585) | k_max(>0,>0)=-5.986326
+Critical @k_max: (d_E, d_i, d_L)=(8.099780, 13.535200, 21.829266)
+Passing fixed interior points: NONE
+
+=== HALF-ULP (+-0.0005) STRESS TEST: TRUNCATED JOINT 6-POINT CONTROL ===
+Pure_ULP_D(k=0,ud=0.0005,us=0) -> PASS: NONE
+z=0.706:drop_min=16.135398%,rise_min=0.825397%,k_max=-1.527610
+z=0.934:drop_min=15.488040%,rise_min=0.053078%,k_max=-2.233277
+z=1.321:drop_min=12.316330%,rise_min=-3.566061%,k_max=-6.460531
+z=1.484:drop_min=10.546574%,rise_min=-5.473920%,k_max=-8.122905
+Stacked_2sig_ULP_D(k=2,ud=0.0005,us=0) -> PASS: NONE
+z=0.706:drop_min=14.198257%,rise_min=-0.694422%,k_max=-1.527610
+z=0.934:drop_min=13.350529%,rise_min=-1.665971%,k_max=-2.233277
+z=1.321:drop_min=10.081686%,rise_min=-5.240754%,k_max=-6.460531
+z=1.484:drop_min=8.131527%,rise_min=-7.252278%,k_max=-8.122905
+Stacked_2sig_ULP_D_sig_adv(k=2,ud=0.0005,us=0.0005) -> PASS: NONE
+z=0.706:drop_min=14.184104%,rise_min=-0.703820%,k_max=-1.518152
+z=0.934:drop_min=13.335603%,rise_min=-1.675994%,k_max=-2.220220
+z=1.321:drop_min=10.064925%,rise_min=-5.251753%,k_max=-6.418084
+z=1.484:drop_min=8.113785%,rise_min=-7.263666%,k_max=-8.070814
+Stacked_2sig_ULP_D_sig_fav(k=2,ud=-0.0005,us=-0.0005) -> PASS: NONE
+z=0.706:drop_min=14.226560%,rise_min=-0.675625%,k_max=-1.524649
+z=0.934:drop_min=13.380374%,rise_min=-1.645923%,k_max=-2.234657
+z=1.321:drop_min=10.115202%,rise_min=-5.218752%,k_max=-6.490228
+z=1.484:drop_min=8.167001%,rise_min=-7.229499%,k_max=-8.162680
+
+=== MINIMUM-SPEED SWAP AUDIT: TRUNCATED JOINT 6-PT ALL POINTS (k=2.0, ud=0.0000) ===
+Nominal u order (min to max): 0.706, 0.934, 0.510, 1.321, 1.484, 2.330
+z=0.510: can_be_global_min=True | threshold k > 1.089096 (vs z=0.706)
+z=0.706: can_be_global_min=True | threshold k > 0.000000 (vs z=none)
+z=0.934: can_be_global_min=True | threshold k > 0.805129 (vs z=0.706)
+z=1.321: can_be_global_min=False | threshold k > 4.628451 (vs z=0.706)
+z=1.484: can_be_global_min=False | threshold k > 6.253418 (vs z=0.706)
+z=2.330: can_be_global_min=False | threshold k > 16.369178 (vs z=0.510)
+Global-minimum-capable points: 0.510, 0.706, 0.934
+Pairs swapping #1 minimum rank: (0.510, 0.706; k_eq=1.089096), (0.510, 0.934; k_eq=0.067230), (0.706, 0.934; k_eq=0.805129)
+
+=== MINIMUM-SPEED SWAP AUDIT: TRUNCATED JOINT 6-PT 4 INTERIOR POINTS (k=2.0, ud=0.0000) ===
+Nominal u order (min to max): 0.706, 0.934, 1.321, 1.484
+z=0.706: can_be_global_min=True | threshold k > 0.000000 (vs z=none)
+z=0.934: can_be_global_min=True | threshold k > 0.805129 (vs z=0.706)
+z=1.321: can_be_global_min=False | threshold k > 4.628451 (vs z=0.706)
+z=1.484: can_be_global_min=False | threshold k > 6.253418 (vs z=0.706)
+Global-minimum-capable points: 0.706, 0.934
+Pairs swapping #1 minimum rank: (0.706, 0.934; k_eq=0.805129)
+
+=== 5. CALIBRATION DRIFT SENSITIVITY AT z_i=0.706 (JOINT 7-PT) ===
+Max late-vs-trough relative calibration drift @+-2sig : 0.229037%
+Max late-vs-trough relative calibration drift @nominal: 2.068596%
+Max early-vs-trough relative calibration drift @+-2sig: 4.901626%
