@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## How much material would the strontium require?
+
+[Can the proposed mixture fit into a gram of seafloor spherule?](studies/StrontiumMassBudget/README.md) · The reported minimum masses for two one-gram targets are **6.69 g and 15.45 g** under the measured fraction averages. More concentrated grains could change this result.
+
 ## Strontium in two Pacific seafloor spherules
 
 [How much sorting would let Allende material match two seafloor spherules?](studies/SpheruleStrontium/README.md) · The reported minimum contrasts in retention are 73-fold and 87-fold for this set of 44 fractions. The origin of the spherules remains unknown.
