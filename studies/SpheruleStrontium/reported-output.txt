@@ -1,0 +1,125 @@
+=== 1. ENVIRONMENT AND INPUT INTEGRITY ===
+Python=3.11.8 | NumPy=2.1.3 | SciPy=1.13.1
+Input=SR03.txt | Bytes=5456 | SHA256=aa97b14828566ad65951f36cb0951be84b95b5db8cb20435379e92dc4cb53a5d
+Total rows=46 (includes Bremen remeasurements L3_Jean6, L3_Logan6; L5_Logan exhausted=0)
+Main VUW distinct endmembers=44 across 9 inclusions
+
+=== 2. SEPARATING HYPERPLANE CERTIFICATES AT F=1 AND F=10 ===
+F= 1.0 | slope lambda=1162.802462341973 | max_i Delta_i=-1.023e-12 (<=0 certifies global bound)
+Certified mu84 upper bound: S10 (R<=0.7086) <= 311.162904 ppm (box >=2896.0)
+Certified mu84 upper bound: IS17M-15 (R<=0.7063) <= 308.488458 ppm (box >=2667.0)
+Delta[Charles] = -4.414083e+04
+Delta[Erik   ] = -1.842114e+04
+Delta[Hank   ] = -2.940622e+03
+Delta[Jean   ] = -1.023182e-12
+Delta[Logan  ] = -4.385453e+03
+Delta[Ororo  ] = -9.137063e+04
+Delta[Peter  ] = -9.461449e+03
+Delta[Raven  ] = -1.560367e+04
+Delta[Scott  ] = -3.481930e+04
+F=10.0 | slope lambda=33026.228308362792 | max_i Delta_i=-3.638e-12 (<=0 certifies global bound)
+Certified mu84 upper bound: S10 (R<=0.7086) <= 617.051792 ppm (box >=2896.0)
+Certified mu84 upper bound: IS17M-15 (R<=0.7063) <= 541.091467 ppm (box >=2667.0)
+Delta[Charles] = -4.869633e+05
+Delta[Erik   ] = -1.123461e+05
+Delta[Hank   ] = -3.637979e-12
+Delta[Jean   ] = -5.235362e+03
+Delta[Logan  ] = -9.413262e+04
+Delta[Ororo  ] = -8.197236e+05
+Delta[Peter  ] = -1.002558e+05
+Delta[Raven  ] = -1.657659e+05
+Delta[Scott  ] = -3.256869e+05
+
+=== 3. INDEPENDENT VERDICTS, F_MIN, DUAL CHECKS, COUNTEREXAMPLES, AND FEASIBLE RECIPES ===
+
+--- Target: S10 | mu84 in [2896.0, 4488.0] ppm | R87 in [0.7080, 0.7086] ---
+Feasibility: F=1 -> False | F=10 -> False | F->inf -> True (max mu at F->inf = 81184.6582 ppm)
+Frozen-Model Verdict for S10: SUPPORTED (infeasible at F<=10)
+F_min (LP bisection, +-2SE) = 72.5666152971
+F_min (Exact 2x2 algebraic) = 72.5666152971 | abs diff = 5.281e-11
+F_min (Central endmembers)  = 75.6452445186 | F_min (mu84-only ignoring R87) = 16.5691672158
+Counterexample [F= 1.0, max-mu in R-box]: mu_mix=311.162904 ppm (shortfall=2584.837096), R_mix=0.70860000 | LP dual_ub=311.162904, min_dual_slack=-9.095e-13
+w[L1_Jean   ] = 0.0967033340 (retention=1.000000)
+w[L2_Jean   ] = 0.0437307746 (retention=1.000000)
+w[L3_Jean   ] = 0.0226174193 (retention=1.000000)
+w[L4_Jean   ] = 0.0016972127 (retention=1.000000)
+w[L5_Jean   ] = 0.0004243217 (retention=1.000000)
+w[Background] = 0.8348269378 (mu_bg=300.0, R_bg=0.6990)
+Counterexample [F=10.0, max-mu in R-box]: mu_mix=617.051792 ppm (shortfall=2278.948208), R_mix=0.70860000 | LP dual_ub=617.051792, min_dual_slack=-8.754e-12
+w[L1_Hank   ] = 0.1664733832 (retention=1.000000)
+w[L2_Hank   ] = 0.1751416940 (retention=1.000000)
+w[L3_Hank   ] = 0.2881748375 (retention=1.000000)
+w[L4_Hank   ] = 0.1452138553 (retention=10.000000)
+w[L5_Hank   ] = 0.0044985201 (retention=10.000000)
+w[Background] = 0.2204977100 (mu_bg=300.0, R_bg=0.6990)
+Counterexample [F=10.0, Chebyshev minimax]: z_min=3.827802 (>1 infeasible), mu_mix=645.0693 ppm, R_mix=0.70944834, w_bg=0.15161401
+Boundary Feasible Recipe [F=F_min=72.5666152971, w_bg=0, t_Hank=0.011212113069]:
+w[L1_Hank   ] = 0.163669163190 (retention=1.000000, mu*=400.8, R*=0.754920)
+w[L2_Hank   ] = 0.172191457539 (retention=1.000000, mu*=191.9, R*=0.700061)
+w[L3_Hank   ] = 0.283320574090 (retention=1.000000, mu*=98.8, R*=0.699225)
+w[L4_Hank   ] = 0.348724455184 (retention=24.425997, mu*=352.2, R*=0.699124)
+w[L5_Hank   ] = 0.032094349997 (retention=72.566615, mu*=82461.4, R*=0.703921)
+Check sum(w)=1.000000000000 | mu_mix=2896.000000 ppm | R_mix=0.70860000
+Unconstrained Feasible Recipe [F->inf, central L5_Hank + bg]: w[L5_Hank]=0.0457754424, w_bg=0.9542245576 (mu_bg=0.0, R_bg=0.70849846) -> mu_mix=3692.000000, R_mix=0.70830000
+Unconstrained Feasible Recipe [F->inf, central L4_Jean + bg]: w[L4_Jean]=0.2010017422, w_bg=0.7989982578 (mu_bg=0.0, R_bg=0.71055178) -> mu_mix=3692.000000, R_mix=0.70830000
+
+--- Target: IS17M-15 | mu84 in [2667.0, 3521.0] ppm | R87 in [0.7061, 0.7063] ---
+Feasibility: F=1 -> False | F=10 -> False | F->inf -> True (max mu at F->inf = 81859.4313 ppm)
+Frozen-Model Verdict for IS17M-15: SUPPORTED (infeasible at F<=10)
+F_min (LP bisection, +-2SE) = 86.9622668183
+F_min (Exact 2x2 algebraic) = 86.9622668184 | abs diff = 4.489e-11
+F_min (Central endmembers)  = 90.4651953608 | F_min (mu84-only ignoring R87) = 14.9568342575
+Counterexample [F= 1.0, max-mu in R-box]: mu_mix=308.488458 ppm (shortfall=2358.511542), R_mix=0.70630000 | LP dual_ub=308.488458, min_dual_slack=-9.095e-13
+w[L1_Jean   ] = 0.0735348269 (retention=1.000000)
+w[L2_Jean   ] = 0.0332536098 (retention=1.000000)
+w[L3_Jean   ] = 0.0171986626 (retention=1.000000)
+w[L4_Jean   ] = 0.0012905888 (retention=1.000000)
+w[L5_Jean   ] = 0.0003226613 (retention=1.000000)
+w[Background] = 0.8743996506 (mu_bg=300.0, R_bg=0.6990)
+Counterexample [F=10.0, max-mu in R-box]: mu_mix=541.091467 ppm (shortfall=2125.908533), R_mix=0.70630000 | LP dual_ub=541.091467, min_dual_slack=-8.754e-12
+w[L1_Hank   ] = 0.1265891351 (retention=1.000000)
+w[L2_Hank   ] = 0.1331806631 (retention=1.000000)
+w[L3_Hank   ] = 0.2191329493 (retention=1.000000)
+w[L4_Hank   ] = 0.1104230358 (retention=10.000000)
+w[L5_Hank   ] = 0.0034207496 (retention=10.000000)
+w[Background] = 0.4072534670 (mu_bg=300.0, R_bg=0.6990)
+Counterexample [F=10.0, Chebyshev minimax]: z_min=5.940496 (>1 infeasible), mu_mix=557.4081 ppm, R_mix=0.70679405, w_bg=0.36713755
+Boundary Feasible Recipe [F=F_min=86.9622668184, w_bg=0, t_Hank=0.008463448243]:
+w[L1_Hank   ] = 0.123545444389 (retention=1.000000, mu*=400.8, R*=0.754920)
+w[L2_Hank   ] = 0.129978486643 (retention=1.000000, mu*=191.9, R*=0.700061)
+w[L3_Hank   ] = 0.213864148555 (retention=1.000000, mu*=98.8, R*=0.699225)
+w[L4_Hank   ] = 0.503579553540 (retention=46.728098, mu*=352.2, R*=0.699124)
+w[L5_Hank   ] = 0.029032366873 (retention=86.962267, mu*=82461.4, R*=0.703921)
+Check sum(w)=1.000000000000 | mu_mix=2667.000000 ppm | R_mix=0.70630000
+Unconstrained Feasible Recipe [F->inf, central L5_Hank + bg]: w[L5_Hank]=0.0383611102, w_bg=0.9616388898 (mu_bg=0.0, R_bg=0.70628126) -> mu_mix=3094.000000, R_mix=0.70620000
+Unconstrained Feasible Recipe [F->inf, central L4_Jean + bg]: w[L4_Jean]=0.1684451220, w_bg=0.8315548780 (mu_bg=0.0, R_bg=0.70758778) -> mu_mix=3094.000000, R_mix=0.70620000
+
+=== 4. SENSITIVITY, BLANK, ROUNDING, LEAVE-ONE-OUT, AND NONLINEAR GEOCHEMISTRY ===
+Main VUW (44 components) | S10 F_min=  72.5666 | IS17M-15 F_min=  86.9623
+Bremen L3_Jean6/L3_Logan6 swap | S10 F_min=  72.5666 | IS17M-15 F_min=  86.9623
+Exclude high-blank L5_Hank (24.82%) | S10 F_min=  82.1086 | IS17M-15 F_min=  98.4593
+Favorable +-0.05 ng rounding | S10 F_min=  64.4823 | IS17M-15 F_min=  77.2741
+Unrounded main-text L5_Hank=0.372 ng | S10 F_min=  78.0286 | IS17M-15 F_min=  93.5078
+Blank-subtracted total_ng*(1-fb) | S10 F_min=  86.2191 | IS17M-15 F_min= 103.3871
+Pre-blank total_ng/(1-fb) | S10 F_min=  54.5983 | IS17M-15 F_min=  65.4296
+TPB 55+-13 pg isotopic shift | S10 F_min=  66.7018 | IS17M-15 F_min=  79.7589
+Raw total_ng inventory weight | S10 F_min=  72.8746 | IS17M-15 F_min=  87.3342
+Exact molar 86Sr inventory weight | S10 F_min=  72.6231 | IS17M-15 F_min=  87.0305
+HJL Fig.1 external 2SD target boxes | S10 F_min=  58.0387 | IS17M-15 F_min=  37.2946
+
+Leave-one-inclusion-out and single-inclusion F_min:
+Charles | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10=      inf, IS17=      inf
+Erik | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10=      inf, IS17=      inf
+Hank | Drop -> S10= 82.1086, IS17= 98.4593 | Alone+bg -> S10=  72.5666, IS17=  86.9623
+Jean | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10=  82.1086, IS17=  98.4593
+Logan | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10=      inf, IS17=      inf
+Ororo | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10= 593.8530, IS17= 717.9771
+Peter | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10= 769.6059, IS17= 609.4612
+Raven | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10=      inf, IS17=      inf
+Scott | Drop -> S10= 72.5666, IS17= 86.9623 | Alone+bg -> S10=      inf, IS17=      inf
+
+Exact 4-isotope natural d88 mixing + exponential-law (86Sr/88Sr=0.1194) internal normalization:
+S10 | F=10 BSE(d88=+0.3 permil): mu_NL=617.589419 vs mu_lin=616.954304 (shift=+0.635115 ppm) | Exact nonlinear F_min=72.5823526095 (m4=24.447891)
+IS17M-15 | F=10 BSE(d88=+0.3 permil): mu_NL=541.522234 vs mu_lin=541.022571 (shift=+0.499663 ppm) | Exact nonlinear F_min=86.9758491614 (m4=46.759545)
+
+=== 5. AUTOMATED SELF-CHECK SUMMARY: 37/37 PASSED (ALL_OK=True) ===

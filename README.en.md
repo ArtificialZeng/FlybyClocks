@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Strontium in two Pacific seafloor spherules
+
+[How much sorting would let Allende material match two seafloor spherules?](studies/SpheruleStrontium/README.md) · The reported minimum contrasts in retention are 73-fold and 87-fold for this set of 44 fractions. The origin of the spherules remains unknown.
+
 ## DESI velocity injection across three catalogs
 
 [Can redshift grouping hide an injected velocity even when every object stays in the catalog?](studies/RedshiftShells/README.md) · The reported response is near one for fixed groups and below 0.0012 in magnitude after regrouping, even when every object is retained.

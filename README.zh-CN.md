@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 太平洋海底微球中的锶
+
+[阿连德陨石组分要经过多强的筛选，才能匹配两颗海底微球？](studies/SpheruleStrontium/README.zh-CN.md) · 在 44 种指定组分中，报告的最低留存比例差异分别约为 73 倍和 87 倍。微球来源仍未确定。
+
 ## DESI 三类天体的速度注入检验
 
 [保留所有天体，重新分组还会让注入信号消失吗？](studies/RedshiftShells/README.zh-CN.md) · 固定分组的响应接近 1。重新分组后，即使保留全部天体，响应绝对值也低于 0.0012。
