@@ -4,7 +4,7 @@
 
 ## Primordial helium in AMORE6-B
 
-[How much stellar helium could hide in this oxygen-poor galaxy?](studies/AMORE6Helium/README.md) · Two 35-solar-mass entries in a 62-column grid determine whether a helium increase of 0.005 is allowed. Actual enrichment remains unknown.
+[How much stellar helium could hide in this oxygen-poor galaxy?](studies/AMORE6Helium/README.md) · Two 35-solar-mass entries in a 62-column grid determine whether a helium increase of 0.005 is allowed. The fiducial stellar population excludes both progenitors. Actual enrichment remains unknown.
 
 ## How much material would the strontium require?
 
