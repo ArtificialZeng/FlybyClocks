@@ -2,6 +2,14 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## DESI bright galaxies
+
+[Can a redshift fit recover a known velocity after the bins change?](studies/RedshiftRecovery/README.md) · The reported response changes from 1.0000 to 0.000048 in a controlled injection test. Independent replication is pending.
+
+## LP 890-9 c transit geometry
+
+[A correction to our search for hidden moons in twelve JWST transits](studies/ExomoonGeometry/README.md) · A Hill-radius scaling error in our question leaves the physical conclusion open. The original model and its limitations are archived.
+
 ## Radio observations of GJ 725A
 
 [How 366 observing sessions could miss a repeating radio window](studies/GJ725Timing/README.md) · Four candidate orbits can take almost exactly 45 sidereal days. A fixed hour at transit can miss every full hour of emission in a 2027 timing model.
