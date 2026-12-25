@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Primordial helium in AMORE6-B
+
+[How much stellar helium could hide in this oxygen-poor galaxy?](studies/AMORE6Helium/README.md) · Two 35-solar-mass entries in a 62-column grid determine whether a helium increase of 0.005 is allowed. Actual enrichment remains unknown.
+
 ## How much material would the strontium require?
 
 [Can the proposed mixture fit into a gram of seafloor spherule?](studies/StrontiumMassBudget/README.md) · The reported minimum masses for two one-gram targets are **6.69 g and 15.45 g** under the measured fraction averages. More concentrated grains could change this result.

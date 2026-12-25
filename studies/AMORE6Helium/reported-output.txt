@@ -1,0 +1,117 @@
+=== SECTION 1: INPUT INTEGRITY & CONSISTENCY AUDIT ===
+File: yields.dat | Bytes: 7305 | Single_LF: True
+SHA256: a9e5f72f6026c966041db3502fb3b2774065a1e7bd123477eba29e8449e58bc3
+Rows loaded: 62 | Table column counts: {7: 9, 8: 9, 9: 9, 10: 4, 11: 4, 12: 9, 13: 9, 14: 9}
+Min heavy remainder (sum - 11_isotopes): 1.441137008377e-6 M_sun (> 0)
+=== SECTION 2: PRIMARY HYPOTHESIS TEST (f = 1, ALL 62 COLUMNS) ===
+--- Condition A ([5.28, 6.32] x [-0.55, +0.40]) ---
+Verdict                : REFUTED (dY >= 0.005)
+Primal Y               : 0.393962836596727036076495
+Primal dY_max          : 0.145262836596727036076495
+Basis-Enum dY_max      : 0.145262836596727036076495
+Dual Upper Bound dY    : 0.145262836596727036076495
+Duality Gap (UB - dY)  : 1.403e-62
+Max Primal Linear Viol : 4.800e-64
+Max Primal Dex Viol    : 1.000e-65
+Max Dual Column Viol   : 0.000e+3
+12 + log10(O/H)        : 6.320000000000000000
+log10(C/O)             : 0.400000000000000000
+N/O (linear)           : 0.337197899372535 (log10 = -0.472115139544799)
+nH, nO (per unit mass) : nH=6.059706477858e-1, nO=1.266052129830e-6
+Primordial mass frac   : 0.000000000000000000
+M_init_star / M_gas    : 1.595195801394914
+Dual multipliers (mu_cert, oh_min, oh_max, co_min, co_max):
+mu_cert=0.393962836596727036, oh_min=0.0000000000e-49, oh_max=1.2570181636e+2, co_min=0.0000000000e-49, co_max=4.6612427753e+1
+Active mixture components (x_j, mass_fraction):
+T7_M75    : x=2.481679113930015240e-6, mass_frac=0.000119182186457935
+T12_M35   : x=4.551502293749436124e-2, mass_frac=0.998603798390778384
+T14_M75   : x=2.645163532088756577e-5, mass_frac=0.001277019422763681
+--- Condition B ([6.22, 6.46] x [-0.55, +0.40]) ---
+Verdict                : REFUTED (dY >= 0.005)
+Primal Y               : 0.394023364303966904622940
+Primal dY_max          : 0.145323364303966904622940
+Basis-Enum dY_max      : 0.145323364303966904622940
+Dual Upper Bound dY    : 0.145323364303966904622940
+Duality Gap (UB - dY)  : 9.150e-62
+Max Primal Linear Viol : 1.000e-65
+Max Primal Dex Viol    : 1.120e-63
+Max Dual Column Viol   : 0.000e+3
+12 + log10(O/H)        : 6.460000000000000000
+log10(C/O)             : 0.400000000000000000
+N/O (linear)           : 0.337165606872017 (log10 = -0.472156732705350)
+nH, nO (per unit mass) : nH=6.058848972022e-1, nO=1.747391130800e-6
+Primordial mass frac   : 0.000000000000000000
+M_init_star / M_gas    : 1.595174017890361
+Dual multipliers (mu_cert, oh_min, oh_max, co_min, co_max):
+mu_cert=0.394023364303966905, oh_min=0.0000000000e-49, oh_max=1.2568402837e+2, co_min=0.0000000000e-49, co_max=4.6606506477e+1
+Active mixture components (x_j, mass_fraction):
+T7_M75    : x=3.425180744669309272e-6, mass_frac=0.000164493680053923
+T12_M35   : x=4.549082878875345787e-2, mass_frac=0.998072976537416321
+T14_M75   : x=3.650828970853326296e-5, mass_frac=0.001762529782529757
+--- Strict Interior-Point Counterexample Witnesses (f = 1) ---
+Condition A Interior: dY=0.143673778529678099, 12+log10(O/H)=5.800000000000, log10(C/O)=0.000000000000, log10(N/O)=-0.791705751448, |M-1|=2.00e-65
+Primordial: x=1.000000000000000e-2, mass_frac=0.010000000000000
+T12_M35   : x=4.511354431872891e-2, mass_frac=0.989795320490582
+T14_M75   : x=1.668712578176984e-6, mass_frac=0.000080561309253
+T7_M75    : x=2.584459592177414e-6, mass_frac=0.000124118200165
+Condition B Interior: dY=0.143726033553861014, 12+log10(O/H)=6.340000000000, log10(C/O)=0.000000000000, log10(N/O)=-0.792439533233, |M-1|=1.00e-65
+Primordial: x=1.000000000000000e-2, mass_frac=0.010000000000000
+T12_M35   : x=4.509053022164169e-2, mass_frac=0.989290389079268
+T14_M75   : x=5.785472741842144e-6, mass_frac=0.000279308291211
+T7_M75    : x=8.960005518363158e-6, mass_frac=0.000430302629522
+=== SECTION 3: SENSITIVITY & ROBUSTNESS TESTS (f = 1) ===
+Center O/H A (6.08, with C/O) : dY_max=0.145195259288421935 (gap=1.01e-62)
+Center O/H B (6.34, with C/O) : dY_max=0.145270336740456992 (gap=1.00e-62)
+No C/O A ([5.28, 6.32])       : dY_max=0.145299413479014333 (gap=1.00e-62)
+No C/O B ([6.22, 6.46])       : dY_max=0.145373839347854326 (gap=9.99e-63)
+4-Isotope Primordial (sum=1.000064, Y0=0.248705082874696, nH0=0.751273418501216):
+All-62 A dY_max=0.145257753722031017 (shift=-5.083e-6)
+All-62 B dY_max=0.145318281429270885 (shift=-5.083e-6)
+Worst single-column drop A    : drop T12_M35 -> dY_max=0.141204885627177
+Drop T12_M35 in B             : dY_max=0.141267989909154
+Drop Table  7                 : A dY_max=0.145262374804333, B dY_max=0.145322727006142
+Drop Table  8                 : A dY_max=0.145262836596727, B dY_max=0.145323364303967
+Drop Table  9                 : A dY_max=0.145262836596727, B dY_max=0.145323364303967
+Drop Table 10                 : A dY_max=0.145262836596727, B dY_max=0.145323364303967
+Drop Table 11                 : A dY_max=0.145262836596727, B dY_max=0.145323364303967
+Drop Table 12                 : A dY_max=0.141204885627177, B dY_max=0.141267989909154
+Drop Table 13                 : A dY_max=0.145262836596727, B dY_max=0.145323364303967
+Drop Table 14                 : A dY_max=0.145152302097070, B dY_max=0.145170811301749
+Drop T12_M35 & T14_M35        : A dY_max=0.001694966703740798, B dY_max=0.002337658011684890
+StdMix (Drop Tables 12 & 14) A: dY_max=0.001694966703740798, Dual_UB=0.001694966703740798 (<0.005 REVERSED)
+Active StdMix A: [('Primordial', '0.979836271186'), ('T7_M35', '0.020163728814')], 4-iso shift=-1.612e-7
+StdMix (Drop Tables 12 & 14) B: dY_max=0.002337658011684890, Dual_UB=0.002337658011684890 (<0.005 REVERSED)
+Active StdMix B: [('Primordial', '0.972190661856'), ('T7_M35', '0.027809338144')], 4-iso shift=-2.218e-7
+=== SECTION 4: DIFFERENTIAL METAL RETENTION f IN (0, 1] ===
+All-62 R_max=0.033052375529349 -> exact feasible f interval: A=[5.7649735834e-6, 1], B=[5.0210820882e-5, 1]
+All-62 max f in (0, 1] with dY>=0.005: f_max_A = 1.0, f_max_B = 1.0 (already >=0.005 at f=1)
+All-62 dY near f_min (1.000001*f_min): A=0.239502870772566, B=0.239494701374965
+All-62 Threshold (f=1, dY=0.005) min M_init/M_gas:
+Cond A: min M_init/M_gas=0.052615151541335, log10(N/O)=-0.574635712032 (N/O=0.266295782304)
+Cond B: min M_init/M_gas=0.051719784158069, log10(N/O)=-0.574637181098 (N/O=0.266294881520)
+StdMix R_max=0.032296375231480 -> exact feasible f interval: A=[5.8999212893e-6, 1], B=[5.1386166266e-5, 1]
+StdMix Cond A: f_crit=0.338640452724335716, M_init/M_gas=0.122196201200043, N/O=1.8337976665e-5 (log10=-4.736648584255)
+Bracket check: dY(f_crit-1e-15)=0.005000000000000015 (>0.005), dY(f_crit+1e-15)=0.004999999999999985 (<0.005)
+StdMix Cond B: f_crit=0.467139470007115317, M_init/M_gas=0.122276301626087, N/O=1.8337976665e-5 (log10=-4.736648584255)
+Bracket check: dY(f_crit-1e-15)=0.005000000000000011 (>0.005), dY(f_crit+1e-15)=0.004999999999999989 (<0.005)
+=== SECTION 5: GLOBAL N/O BOUNDS OVER ENTIRE dY >= 0.005 FAMILY (f = 1) ===
+Condition A (dY >= 0.005, f = 1):
+MIN N/O = 1.177841299832e-5 (log10 = -4.928913221646) | dual=1.177841299832e-5 (exc=1.00e-70) | dY=0.005000000000, 12+log(O/H)=6.320000, log(C/O)=-0.550000, M_init=0.05696406
+Primordial: x=9.645239805362e-1, mass_frac=0.964523980536
+T9_M10    : x=1.042087885568e-4, mass_frac=0.000909052634
+T14_M35   : x=1.589423132231e-3, mass_frac=0.034379364842
+T14_M100  : x=2.921664095116e-6, mass_frac=0.000187601987
+MAX N/O = 3.383656414580e-1 (log10 = -0.470613742804) | dual=3.383656414580e-1 (exc=1.00e-62) | dY=0.145118156824, 12+log(O/H)=5.280000, log(C/O)=0.400000, M_init=1.59524787
+T7_M75    : x=2.264210248103e-7, mass_frac=0.000010873828
+T12_M35   : x=4.557285436871e-2, mass_frac=0.999872625322
+T14_M75   : x=2.413148880278e-6, mass_frac=0.000116500850
+Condition B (dY >= 0.005, f = 1):
+MIN N/O = 1.087673086472e-5 (log10 = -4.963501617575) | dual=1.087673086472e-5 (exc=4.00e-67) | dY=0.005000000000, 12+log(O/H)=6.460000, log(C/O)=-0.550000, M_init=0.05681188
+Primordial: x=9.645145447766e-1, mass_frac=0.964514544777
+T9_M10    : x=1.438451683386e-4, mass_frac=0.001254815750
+T14_M35   : x=1.570575187895e-3, mass_frac=0.033971682116
+T14_M100  : x=4.032933882434e-6, mass_frac=0.000258957357
+MAX N/O = 3.372282420435e-1 (log10 = -0.472076061420) | dual=3.372282420435e-1 (exc=1.00e-62) | dY=0.145230102448, 12+log(O/H)=6.220000, log(C/O)=0.400000, M_init=1.59520758
+T7_M75    : x=1.971421511492e-6, mass_frac=0.000094677158
+T12_M35   : x=4.552810743881e-2, mass_frac=0.998890873556
+T14_M75   : x=2.101286956871e-5, mass_frac=0.001014449286

@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## AMORE6-B 的原初氦检验
+
+[低氧丰度能排除多少恒星氦污染？](studies/AMORE6Helium/README.zh-CN.md) · 在 62 列模型中，两组 35 倍太阳质量的模型决定氦增量能否达到 0.005。实际污染量仍未知。
+
 ## 这些锶需要多少物质来承载？
 
 [一克海底微球装得下匹配同位素所需的物质吗？](studies/StrontiumMassBudget/README.zh-CN.md) · 按表列组分平均浓度计，每克微球需要的物质至少约为 **6.69 克和 15.45 克**。锶更集中的矿粒可能改变这一判断。
