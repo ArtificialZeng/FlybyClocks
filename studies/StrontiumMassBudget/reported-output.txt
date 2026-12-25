@@ -1,0 +1,86 @@
+=== 1. INPUT INTEGRITY & COMPONENT AUDIT ===
+SR04.txt bytes: 5558 | SHA256: 018ab789fe60c72c513e12ea7a8b6005cdfd02fe5b0022f4a2a5edfccbbce15f
+Total leachate rows: 46 | Main VUW set: 44 | Bremen L3 replacement set: 44
+Molar constant A0 = 826.8771867 g/mol_86Sr | ALPHA84 = 4.7400173047e-06 g/(mol_86Sr*ppm)
+
+Gravimetric dissolved solid check (sum of total_ng / Sr_ppm vs Table 1 initial CAI mass):
+Charles : dissolved_sum =   81.55 mg | initial =  104.46 mg | recovery =  78.1%
+Erik    : dissolved_sum =   34.66 mg | initial =   53.63 mg | recovery =  64.6%
+Hank    : dissolved_sum =   12.05 mg | initial =   15.44 mg | recovery =  78.0%
+Jean    : dissolved_sum =   18.59 mg | initial =   20.33 mg | recovery =  91.4%
+Logan   : dissolved_sum =   12.10 mg | initial =   12.83 mg | recovery =  94.3%
+Ororo   : dissolved_sum =  126.26 mg | initial =  157.85 mg | recovery =  80.0%
+Peter   : dissolved_sum =   21.52 mg | initial =   25.52 mg | recovery =  84.3%
+Raven   : dissolved_sum =   37.43 mg | initial =   47.17 mg | recovery =  79.4%
+Scott   : dissolved_sum =   42.92 mg | initial =   54.88 mg | recovery =  78.2%
+
+=== 2. PRIMARY FROZEN MODEL: MINIMUM SOLID MASS PER 1 g SPHERULE ===
+
+Target S10: Sr = 447.0 ug/g, mu84 in [2896.0, 4488.0], R87 in [0.7080, 0.7086]
+Mode=realistic | min_solid_mass = 6.69384402 g/g (Bremen_repl_diff = 0.00e+00 g) | mix_mu84 = 2896.00, mix_R87 = 0.708600
+-> L5_Hank   : solid = 6.69341114 g, Sr = 14.123098 ug, n86 = 0.01589642 umol, mu = 82461.40, R = 0.703921, fwd_err = 0.0e+00
+-> BG        : solid = 0.00043288 g, Sr = 432.876902 ug, n86 = 0.48721310 umol, mu = 300.00, R = 0.708753, fwd_err = 5.7e-14
+Mode=free | min_solid_mass = 6.69341114 g/g (Bremen_repl_diff = 0.00e+00 g) | mix_mu84 = 2896.00, mix_R87 = 0.708600
+-> L5_Hank   : solid = 6.69341114 g, Sr = 14.123098 ug, n86 = 0.01589642 umol, mu = 82461.40, R = 0.703921, fwd_err = 0.0e+00
+-> BG        : solid = 0.00000000 g, Sr = 432.876902 ug, n86 = 0.48721310 umol, mu = 300.00, R = 0.708753, fwd_err = 5.7e-14
+Mode=none | min_solid_mass = 7.45835481 g/g (Bremen_repl_diff = 0.00e+00 g) | mix_mu84 = 2896.00, mix_R87 = 0.708000
+-> L1_Raven  : solid = 0.21336287 g, Sr = 34.150862 ug, n86 = 0.03818834 umol, mu = 127.60, R = 0.775489, fwd_err = 0.0e+00
+-> L2_Peter  : solid = 0.28133847 g, Sr = 398.155830 ug, n86 = 0.44841326 umol, mu = 197.40, R = 0.702385, fwd_err = 0.0e+00
+-> L5_Hank   : solid = 6.96365347 g, Sr = 14.693309 ug, n86 = 0.01653745 umol, mu = 82461.40, R = 0.704405, fwd_err = 0.0e+00
+
+Target IS17M-15: Sr = 1131.0 ug/g, mu84 in [2667.0, 3521.0], R87 in [0.7061, 0.7063]
+Mode=realistic | min_solid_mass = 15.44632927 g/g (Bremen_repl_diff = 0.00e+00 g) | mix_mu84 = 2667.00, mix_R87 = 0.706300
+-> L5_Hank   : solid = 15.44523086 g, Sr = 32.589437 ug, n86 = 0.03668143 umol, mu = 82461.40, R = 0.703921, fwd_err = 0.0e+00
+-> BG        : solid = 0.00109841 g, Sr = 1098.410563 ug, n86 = 1.23657496 umol, mu = 300.00, R = 0.706371, fwd_err = 0.0e+00
+Mode=free | min_solid_mass = 15.44523086 g/g (Bremen_repl_diff = 0.00e+00 g) | mix_mu84 = 2667.00, mix_R87 = 0.706300
+-> L5_Hank   : solid = 15.44523086 g, Sr = 32.589437 ug, n86 = 0.03668143 umol, mu = 82461.40, R = 0.703921, fwd_err = 0.0e+00
+-> BG        : solid = 0.00000000 g, Sr = 1098.410563 ug, n86 = 1.23657496 umol, mu = 300.00, R = 0.706371, fwd_err = 0.0e+00
+Mode=none | min_solid_mass = 17.20896617 g/g (Bremen_repl_diff = 0.00e+00 g) | mix_mu84 = 2667.00, mix_R87 = 0.706100
+-> L1_Raven  : solid = 0.35560867 g, Sr = 56.918723 ug, n86 = 0.06364792 umol, mu = 127.60, R = 0.775489, fwd_err = 0.0e+00
+-> L2_Peter  : solid = 0.73491851 g, Sr = 1040.071370 ug, n86 = 1.17135494 umol, mu = 197.40, R = 0.702385, fwd_err = 0.0e+00
+-> L5_Hank   : solid = 16.11843899 g, Sr = 34.009906 ug, n86 = 0.03827845 umol, mu = 82461.40, R = 0.704405, fwd_err = 0.0e+00
+
+=== 3. EXACT CLOSED-FORM DUAL CERTIFICATES & POCKET-CALCULATOR BOUNDS ===
+
+Target S10: 1-line analytical lower bound (free/realistic) = 6.69335429 g/g
+Dual (realistic): bound = 6.6938440204 g/g | y_Sr = 0.0149750426, u_mu_lo = 0.0051247578, u_R_lo = 0.000000, u_R_hi = 1.3013772298 | min_reduced_cost = -5.68e-14
+Dual (free     ): bound = 6.6934111435 g/g | y_Sr = 0.0149740741, u_mu_lo = 0.0051247687, u_R_lo = 0.000000, u_R_hi = 1.3013799757 | min_reduced_cost = -5.68e-14
+Dual (none     ): bound = 7.4583548098 g/g | y_Sr = 0.0166853575, u_mu_lo = 0.0051091987, u_R_lo = 71.272867, u_R_hi = 0.0000000000 | min_reduced_cost = -8.88e-16
+
+Target IS17M-15: 1-line analytical lower bound (free/realistic) = 15.44516047 g/g
+Dual (realistic): bound = 15.4463292662 g/g | y_Sr = 0.0136572319, u_mu_lo = 0.0051247641, u_R_lo = 0.000000, u_R_hi = 1.1868477843 | min_reduced_cost = 8.80e-16
+Dual (free     ): bound = 15.4452308556 g/g | y_Sr = 0.0136562607, u_mu_lo = 0.0051247749, u_R_lo = 0.000000, u_R_hi = 1.1868502886 | min_reduced_cost = 0.00e+00
+Dual (none     ): bound = 17.2089661701 g/g | y_Sr = 0.0152157084, u_mu_lo = 0.0051092056, u_R_lo = 71.400593, u_R_hi = 0.0000000000 | min_reduced_cost = -1.55e-15
+
+=== 4. CONSTRAINT ABLATIONS & CRITICAL ENRICHMENT MULTIPLIERS ===
+
+Target S10:
+realistic | Full=6.693844 g | Drop_mu84=0.000447 g | Drop_R87=6.680399 g | M_crit=6.696310x | Max_explainable_Sr=66.7778 ppm
+@M_crit -> L5_Hank    (c_eff=14.1292 ppm): solid=0.999567 g, Sr=14.1231 ug, mu=82461.40, R=0.703921
+@M_crit -> BG         (c_eff=1000000.0000 ppm): solid=0.000433 g, Sr=432.8769 ug, mu=300.00, R=0.708753
+free | Full=6.693411 g | Drop_mu84=0.000000 g | Drop_R87=6.679966 g | M_crit=6.693411x | Max_explainable_Sr=66.7821 ppm
+none | Full=7.458355 g | Drop_mu84=0.507351 g | Drop_R87=7.258950 g | M_crit=7.458355x | Max_explainable_Sr=59.9328 ppm
+
+Target IS17M-15:
+realistic | Full=15.446329 g | Drop_mu84=0.001131 g | Drop_R87=15.411728 g | M_crit=15.462215x | Max_explainable_Sr=73.2213 ppm
+@M_crit -> L5_Hank    (c_eff=32.6253 ppm): solid=0.998902 g, Sr=32.5894 ug, mu=82461.40, R=0.703921
+@M_crit -> BG         (c_eff=1000000.0000 ppm): solid=0.001098 g, Sr=1098.4106 ug, mu=300.00, R=0.706371
+free | Full=15.445231 g | Drop_mu84=0.000000 g | Drop_R87=15.410629 g | M_crit=15.445231x | Max_explainable_Sr=73.2265 ppm
+none | Full=17.208966 g | Drop_mu84=1.119804 g | Drop_R87=16.875880 g | M_crit=17.208966x | Max_explainable_Sr=65.7216 ppm
+
+=== 5. SECONDARY STRESS TESTS ===
+
+Stress Summary for S10:
+Sr -50% / +50% (realistic): 3.346922 g / 10.040766 g
+Critical target mu84_lo for <=1 g (realistic): 687.6670 ppm (downward shift >= 3004.3330 ppm)
+Mix-first-then-normalize (d88_BG in +-2 / +-10 permil): 6.662086 g / 6.557929 g
+Exclude L5_Hank (blank=24.82%, 0.4 ng): 88.249189 g | Require blank_pct<=1%: 301.547065 g
+
+Stress Summary for IS17M-15:
+Sr -50% / +50% (realistic): 7.723165 g / 23.169494 g
+Critical target mu84_lo for <=1 g (realistic): 453.0764 ppm (downward shift >= 2640.9236 ppm)
+Mix-first-then-normalize (d88_BG in +-2 / +-10 permil): 15.372837 g / 15.131808 g
+Exclude L5_Hank (blank=24.82%, 0.4 ng): 203.672515 g | Require blank_pct<=1%: 688.356922 g
+
+External 2SD checks (realistic): S10 (+-1311 ppm, Session 3) = 5.366008 g | IS17M-15 (+-1740 ppm, Session 1) = 6.878762 g
+Stoichiometric mineral caps per 1 g spherule: S10 spinel <= 0.01702 g, perovskite <= 0.01421 g | IS17M-15 spinel <= 0.02415 g, perovskite <= 0.02243 g

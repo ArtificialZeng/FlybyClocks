@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 这些锶需要多少物质来承载？
+
+[一克海底微球装得下匹配同位素所需的物质吗？](studies/StrontiumMassBudget/README.zh-CN.md) · 按表列组分平均浓度计，每克微球需要的物质至少约为 **6.69 克和 15.45 克**。锶更集中的矿粒可能改变这一判断。
+
 ## 太平洋海底微球中的锶
 
 [阿连德陨石组分要经过多强的筛选，才能匹配两颗海底微球？](studies/SpheruleStrontium/README.zh-CN.md) · 在 44 种指定组分中，报告的最低留存比例差异分别约为 73 倍和 87 倍。微球来源仍未确定。
