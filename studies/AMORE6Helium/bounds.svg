@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="524" viewBox="0 0 1000 524" role="img" aria-labelledby="title desc"><title id="title">Two 35-solar-mass models change the helium bound</title><desc id="desc">Removing either no-mixing table alone leaves a large maximum. Removing the two 35-solar-mass entries together puts both maxima below 0.005.</desc><rect width="1000" height="524" fill="#ffffff"/><g font-family="Arial, PingFang SC, sans-serif">
+<text x="26" y="41" text-anchor="start" font-weight="700" font-size="26" fill="#193547">Two 35-solar-mass models change the helium bound</text>
+<text x="26" y="71" text-anchor="start" font-weight="500" font-size="18" fill="#435865">Largest allowed increase in helium mass fraction under proportional retention</text>
+<text x="26" y="119" text-anchor="start" font-weight="700" font-size="16" fill="#193547">Models excluded</text>
+<circle cx="800" cy="113" r="6" fill="#244d7c"/>
+<text x="814" y="119" text-anchor="start" font-weight="700" font-size="16" fill="#244d7c">Set A</text>
+<path d="M 906 106 l 7 7 -7 7 -7 -7 Z" fill="#007569"/>
+<text x="920" y="119" text-anchor="start" font-weight="700" font-size="16" fill="#007569">Set B</text>
+<text x="429.6561463724436" y="119" text-anchor="middle" font-weight="700" font-size="16" fill="#a94019">Precision target  0.005</text>
+<rect x="14" y="324" width="972" height="61" fill="#eaf4f5" rx="6"/>
+<path d="M296.0 132V451" stroke="#d3dfe4" stroke-width="1"/>
+<text x="296.0" y="475" text-anchor="middle" font-weight="500" font-size="15" fill="#486672">0.001</text>
+<path d="M429.6561463724436 132V451" stroke="#a94019" stroke-width="2"/>
+<text x="429.6561463724436" y="475" text-anchor="middle" font-weight="500" font-size="15" fill="#486672">0.005</text>
+<path d="M487.21871545748115 132V451" stroke="#d3dfe4" stroke-width="1"/>
+<text x="487.21871545748115" y="475" text-anchor="middle" font-weight="500" font-size="15" fill="#486672">0.01</text>
+<path d="M620.8748618299247 132V451" stroke="#d3dfe4" stroke-width="1"/>
+<text x="620.8748618299247" y="475" text-anchor="middle" font-weight="500" font-size="15" fill="#486672">0.05</text>
+<path d="M678.4374309149623 132V451" stroke="#d3dfe4" stroke-width="1"/>
+<text x="678.4374309149623" y="475" text-anchor="middle" font-weight="500" font-size="15" fill="#486672">0.1</text>
+<path d="M736.0 132V451" stroke="#d3dfe4" stroke-width="1"/>
+<text x="736.0" y="475" text-anchor="middle" font-weight="500" font-size="15" fill="#486672">0.2</text>
+<text x="26" y="171" text-anchor="start" font-weight="500" font-size="17" fill="#193547">None · all 62 columns</text>
+<circle cx="709.4444100351798" cy="156" r="6" fill="#244d7c"/>
+<text x="831" y="171" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">0.145263</text>
+<path d="M 709.4790058804429 167 l 7 7 -7 7 -7 -7 Z" fill="#007569"/>
+<text x="937" y="171" text-anchor="middle" font-weight="600" font-size="17" fill="#007569">0.145323</text>
+<text x="26" y="234" text-anchor="start" font-weight="500" font-size="17" fill="#193547">Table 12 only</text>
+<circle cx="707.0915025303012" cy="219" r="6" fill="#244d7c"/>
+<text x="831" y="234" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">0.141205</text>
+<path d="M 707.1286070478573 230 l 7 7 -7 7 -7 -7 Z" fill="#007569"/>
+<text x="937" y="234" text-anchor="middle" font-weight="600" font-size="17" fill="#007569">0.141268</text>
+<text x="26" y="297" text-anchor="start" font-weight="500" font-size="17" fill="#193547">Table 14 only</text>
+<circle cx="709.3811945722487" cy="282" r="6" fill="#244d7c"/>
+<text x="831" y="297" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">0.145152</text>
+<path d="M 709.3917834723095 293 l 7 7 -7 7 -7 -7 Z" fill="#007569"/>
+<text x="937" y="297" text-anchor="middle" font-weight="600" font-size="17" fill="#007569">0.145171</text>
+<text x="26" y="360" text-anchor="start" font-weight="700" font-size="17" fill="#193547">35 M☉ in both tables</text>
+<circle cx="339.819904800438" cy="345" r="6" fill="#244d7c"/>
+<text x="831" y="360" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">0.001695</text>
+<path d="M 366.5178245624147 356 l 7 7 -7 7 -7 -7 Z" fill="#007569"/>
+<text x="937" y="360" text-anchor="middle" font-weight="600" font-size="17" fill="#007569">0.002338</text>
+<text x="26" y="423" text-anchor="start" font-weight="500" font-size="17" fill="#193547">Tables 12 and 14 in full</text>
+<circle cx="339.819904800438" cy="408" r="6" fill="#244d7c"/>
+<text x="831" y="423" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">0.001695</text>
+<path d="M 366.5178245624147 419 l 7 7 -7 7 -7 -7 Z" fill="#007569"/>
+<text x="937" y="423" text-anchor="middle" font-weight="600" font-size="17" fill="#007569">0.002338</text>
+<text x="26" y="508" text-anchor="start" font-weight="500" font-size="16" fill="#405c69">Log scale. A and B use alternative oxygen ranges for the same galaxy. Values are model limits.</text>
+</g></svg>
