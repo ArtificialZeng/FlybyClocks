@@ -1,5 +1,7 @@
 # 十二次韦布凌星的卫星检验与立项公式更正
 
+[查看使用修正希尔尺度的后续检验](../ExomoonWindows/README.zh-CN.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Index / 索引](../../README.zh-CN.md)
 
 **立项公式更正。** 我们给 Gemini 的任务书写错了周期比与卫星轨道大小的换算关系。原主检验无法排除 LP 890-9 c 周围真实存在卫星。错误来自我们的立项条件，对[韦布原研究](https://arxiv.org/abs/2609.05301)的结论没有构成挑战。

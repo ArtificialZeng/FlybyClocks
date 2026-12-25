@@ -1,5 +1,7 @@
 # Can a redshift fit recover a known velocity after the bins change?
 
+[See the three-catalog test that keeps all edge objects](../RedshiftShells/README.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Index / 索引](../../README.md)
 
 **When the same galaxies stayed together, the fit recovered nearly the entire injected signal. Reassigning them by their shifted redshifts left a response of just 0.000048.** This is a controlled comparison of two ways to process DESI bright galaxies. The response measures sensitivity to an artificial signal. It gives no estimate of the actual speed of the Solar System.

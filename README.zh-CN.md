@@ -2,6 +2,14 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## DESI 三类天体的速度注入检验
+
+[保留所有天体，重新分组还会让注入信号消失吗？](studies/RedshiftShells/README.zh-CN.md) · 固定分组的响应接近 1。重新分组后，即使保留全部天体，响应绝对值也低于 0.0012。
+
+## 修正希尔尺度后的 LP 890-9 c
+
+[一颗假想卫星能躲过十二次凌星观测吗？](studies/ExomoonWindows/README.zh-CN.md) · 模型给出狭小的几何盲区。相位聚集和三体演化还需单独检验。
+
 ## DESI 亮星系
 
 [重新分组后，能找回人为加入的速度信号吗？](studies/RedshiftRecovery/README.zh-CN.md) · 注入检验中，报告的响应系数从约 1 变为 0.000048。尚待独立复查。
