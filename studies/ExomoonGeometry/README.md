@@ -1,5 +1,7 @@
 # A correction to our search for hidden moons in twelve JWST transits
 
+[Read the follow-up with the corrected Hill scale](../ExomoonWindows/README.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Index / 索引](../../README.md)
 
 **Correction to our protocol.** The original question gave Gemini the wrong conversion between period ratio and orbital size. We cannot use the main search to exclude a real moon around LP 890-9 c. This correction concerns our own instructions and leaves the [published JWST analysis](https://arxiv.org/abs/2609.05301) unchallenged.

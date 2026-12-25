@@ -1,0 +1,58 @@
+=== [1] INPUT INTEGRITY & SYNTHETIC MINI-CATALOG VERIFICATION ===
+Input file: DZ02.txt | bytes=20458 (expected 20458) | sha256=10cefa23a167c2af8488554a9cc2476fc5986038f77fdbaa5e5c7e2dd918ddeb
+Synthetic 66-entry unpack max_abs_err=2.220e-16 | direct_vs_matrix max_rel_err=4.044e-16
+Synthetic sign/weight check: vP.d=+909.0849 km/s, vM.d=+169.3574 km/s, g_syn=+1.00011840
+=== [2] ALL 18 EXACT FITS ON DESI DR1 FROZEN SUMMARY MATRICES ===
+Label     N_obj Bins   vx(km/s)   vy(km/s)   vz(km/s) |v| |beta| S(0)        S_min |grad| cond(H)   min_eigM
+LPOBS   2118613  274     0.5268    -0.4736    -0.2912    0.7659  0.000003  0.000142752  0.000142752  3.60e-16   7.7585  1.428e-04
+LPFIX   2118599  274   -26.2352  -244.3694   276.3930  369.8618  0.001234  0.000770419  0.000142611  7.47e-17   7.7416  1.426e-04
+LPALL   2138627  283     0.3758    -0.6626     0.0229    0.7621  0.000003  0.000146546  0.000146545  4.56e-16   7.7085  1.465e-04
+LMOBS   2118689  274     0.3593     0.0281     0.1255    0.3816  0.000001  0.000142620  0.000142620  3.43e-17   7.7198  1.426e-04
+LMFIX   2118599  274    25.0643   245.4340  -275.4465  369.7795  0.001233  0.000769560  0.000142704  1.00e-16   7.7340  1.427e-04
+LMALL   2138627  283     0.2582     0.6773     0.0833    0.7296  0.000002  0.000146308  0.000146307  4.43e-16   7.6513  1.463e-04
+EPOBS   2390207  234    -0.4390     0.3401     0.2301    0.6011  0.000002  0.000216467  0.000216466  7.21e-20   7.9670  2.165e-04
+EPFIX   2390665  234   -24.8704  -245.1685   275.9465  369.9630  0.001234  0.000987014  0.000215913  4.80e-17   7.9652  2.159e-04
+EPALL   2432072  242    -0.4577    -0.2811     0.5396    0.7613  0.000003  0.000223034  0.000223031  2.56e-16   7.9219  2.230e-04
+EMOBS   2390783  234    -0.0585    -0.6582     0.1305    0.6736  0.000002  0.000216612  0.000216611  2.49e-16   7.9487  2.166e-04
+EMFIX   2390665  234    26.4294   244.6364  -275.8933  369.6791  0.001233  0.000985718  0.000216187  9.82e-17   7.9550  2.162e-04
+EMALL   2432072  242     0.0899    -0.0629    -0.2149    0.2413  0.000001  0.000223063  0.000223063  1.65e-16   7.8821  2.230e-04
+QPOBS    847275  384     0.1911     0.4068    -0.0066    0.4495  0.000001  0.000355168  0.000355167  3.73e-17   6.9374  3.552e-04
+QPFIX    847140  384   -26.9496  -244.6204   275.9274  369.7315  0.001233  0.002112693  0.000355001  2.09e-16   6.9455  3.550e-04
+QPALL    856831  393     0.0117     0.3014     0.2024    0.3632  0.000001  0.000361913  0.000361913  1.86e-16   6.9039  3.619e-04
+QMOBS    847091  384    -0.0697    -0.3284    -0.1334    0.3612  0.000001  0.000354758  0.000354757  5.56e-18   6.9438  3.548e-04
+QMFIX    847140  384    24.3496   245.1841  -275.9118  369.9128  0.001234  0.002115134  0.000355126  1.95e-16   6.9406  3.551e-04
+QMALL    856831  393    -0.2736     0.0388    -0.2292    0.3590  0.000001  0.000361342  0.000361341  4.35e-17   6.8902  3.613e-04
+=== [3] NINE ALONG-AXIS RESPONSES, TRANSVERSE LEAKAGE & HYPOTHESIS VERDICT ===
+L-FIX (LRG          ): g_along=+0.99999865 [PASS, margin=+0.099999] | g_perp=0.00000142 (p1=-0.000001, p2=+0.000001) | |v_bg|=0.922 km/s | 14dig_bound=+-4.64e-14
+L-OBS (LRG          ): g_along=+0.00001312 [PASS, margin=+0.099987] | g_perp=0.00091031 (p1=+0.000296, p2=-0.000861) | |v_bg|=0.503 km/s | 14dig_bound=+-2.97e-17
+L-ALL (LRG          ): g_along=+0.00112772 [PASS, margin=+0.098872] | g_perp=0.00142898 (p1=+0.000347, p2=-0.001386) | |v_bg|=0.322 km/s | 14dig_bound=+-5.58e-17
+E-FIX (ELG_LOPnotqso): g_along=+1.00000040 [PASS, margin=+0.100000] | g_perp=0.00000102 (p1=-0.000001, p2=-0.000000) | |v_bg|=0.824 km/s | 14dig_bound=+-3.51e-14
+E-OBS (ELG_LOPnotqso): g_along=-0.00075776 [PASS, margin=+0.099242] | g_perp=0.00123709 (p1=-0.000652, p2=+0.001051) | |v_bg|=0.346 km/s | 14dig_bound=+-3.59e-17
+E-ALL (ELG_LOPnotqso): g_along=+0.00100778 [PASS, margin=+0.098992] | g_perp=0.00081243 (p1=-0.000706, p2=+0.000403) | |v_bg|=0.300 km/s | 14dig_bound=+-4.15e-17
+Q-FIX (QSO          ): g_along=+0.99999929 [PASS, margin=+0.099999] | g_perp=0.00000037 (p1=-0.000000, p2=-0.000000) | |v_bg|=1.330 km/s | 14dig_bound=+-3.80e-14
+Q-OBS (QSO          ): g_along=-0.00055476 [PASS, margin=+0.099445] | g_perp=0.00091314 (p1=+0.000247, p2=+0.000879) | |v_bg|=0.101 km/s | 14dig_bound=+-1.92e-17
+Q-ALL (QSO          ): g_along=+0.00017342 [PASS, margin=+0.099827] | g_perp=0.00076497 (p1=+0.000347, p2=+0.000682) | |v_bg|=0.215 km/s | 14dig_bound=+-3.02e-17
+PRE-FROZEN HYPOTHESIS VERDICT: CONFIRMED (9/9 criteria satisfied)
+=== [4] APPROXIMATION SENSITIVITY, BOUNDARY MARGIN & 3D HESSIAN GEOMETRY ===
+Variant gamma1_quad  vs exact: max_|dv|=0.033250 km/s | max_|dg|=9.155e-07
+Variant gamma_noquad vs exact: max_|dv|=0.123225 km/s | max_|dg|=7.742e-07
+Variant linear       vs exact: max_|dv|=0.135661 km/s | max_|dg|=9.257e-07
+Domain |beta|<=0.01 check: max_|beta_opt|=0.001234 (margin 0.008766) | min S(|beta|=0.01)/S_min = 33.02x
+LPFIX Hessian axes: weak eig=120.6 at Gal(129.7,+23.1)/Eq(71.1,+82.7), strong eig=933.4 at Gal(310.8,+66.9)/Eq(196.0,+4.2)
+EPFIX Hessian axes: weak eig=142.5 at Gal(129.9,+25.9)/Eq(93.6,+83.6), strong eig=1135.2 at Gal(318.8,+63.8)/Eq(199.8,+1.8)
+QPFIX Hessian axes: weak eig=370.3 at Gal(128.9,+21.5)/Eq(58.1,+82.2), strong eig=2571.7 at Gal(300.9,+68.3)/Eq(192.1,+5.4)
+=== [5] EDGE-SHELL ISOLATION (M_ALL - M_OBS), COUNTEREXAMPLES & FAILURE SAMPLES ===
+Pre-registered DESI DR1 failed criteria count: 0 / 9
+L-EDGE_ONLY (M_ALL-M_OBS): dN_P=20014, dN_M=19938, edge_shells=9, dz=0.00250, max_shift=[0.00173,0.00259], min_eig=3.63e-06, g_edge=+0.053033
+E-EDGE_ONLY (M_ALL-M_OBS): dN_P=41865, dN_M=41289, edge_shells=8, dz=0.00333, max_shift=[0.00222,0.00321], min_eig=6.32e-06, g_edge=+0.070825
+Q-EDGE_ONLY (M_ALL-M_OBS): dN_P=9556, dN_M=9740, edge_shells=9, dz=0.00333, max_shift=[0.00222,0.00382], min_eig=6.47e-06, g_edge=+0.049013
+Counterexample-A (coarse B=280 ALL): g_along=+0.001229 (erasure_holds=True)
+Counterexample-A (coarse B= 20 ALL): g_along=+0.054639 (erasure_holds=True)
+Counterexample-A (coarse B=  8 ALL): g_along=+0.159173 (erasure_holds=False)
+Counterexample-A (coarse B=  1 ALL): g_along=+1.000066 (erasure_holds=False)
+Counterexample-B (z-comb spikes OBS): B=280 g=-0.219069 (sign-reversed aliasing), B=70 g=+1.000000 (zero crossing -> full recovery)
+Failure-Sample-C (0.20-deg cap + sparse shells): cond(H)=3.88e+01, hit_beta_0.01_boundary=True, |vP|=2997.9 km/s
+Failure-Sample-D (1-object edge shell): M00=0.0e+00, norm(M_2..4)=9.9e-32, M11=4.420717 (zero linear dipole rank)
+Synthetic 3x3 R (FIX, B=280): diag=(+1.00001,+1.00000,+1.00000), svd=(1.00001,1.00000,1.00000)
+Synthetic 3x3 R (OBS, B=280): diag=(-0.00218,-0.00315,-0.00034), svd=(0.00521,0.00272,0.00132)
+Synthetic 3x3 R (ALL, B=280): diag=(-0.00243,-0.00100,-0.00087), svd=(0.00517,0.00215,0.00032)

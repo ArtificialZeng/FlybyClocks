@@ -2,6 +2,14 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## DESI velocity injection across three catalogs
+
+[Can redshift grouping hide an injected velocity even when every object stays in the catalog?](studies/RedshiftShells/README.md) · The reported response is near one for fixed groups and below 0.0012 in magnitude after regrouping, even when every object is retained.
+
+## LP 890-9 c with the corrected Hill scale
+
+[Can a hypothetical moon hide in all twelve transit windows?](studies/ExomoonWindows/README.md) · The model gives small regions of geometric overlap. Phase clustering and three-body evolution impose separate tests.
+
 ## DESI bright galaxies
 
 [Can a redshift fit recover a known velocity after the bins change?](studies/RedshiftRecovery/README.md) · The reported response changes from 1.0000 to 0.000048 in a controlled injection test. Independent replication is pending.
