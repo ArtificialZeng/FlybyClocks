@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## AMORE6-B 的碳来源
+
+[对不稳定超新星能提供全部碳吗？](studies/AMORE6Carbon/README.zh-CN.md) · 如果暂定的碳氧比下限成立，每次爆炸中的碳氧又按相同比例保留，那么 36 个模型任意混合也无法提供全部碳。C IV 谱线仍待确认。
+
 ## AMORE6-B 的原初氦检验
 
 [低氧丰度能排除多少恒星氦污染？](studies/AMORE6Helium/README.zh-CN.md) · 在 62 列模型中，两组 35 倍太阳质量的模型决定氦增量能否达到 0.005。论文首选恒星群体不含这些前身星，实际污染量仍未知。
