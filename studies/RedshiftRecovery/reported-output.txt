@@ -1,0 +1,46 @@
+=== [DZ01/01] DESI DR1 BGS VELOCITY-INJECTION AUDIT LOG ===
+Python=3.11.8 | NumPy=2.1.3
+Frozen ASCII check: bytes=5984 (expected 5984), sha256=dfb680bc5ddda08d4e9943785370f03a372d8106112ee81161926953036dce16
+Injection axis d (l=264.021 deg, b=48.253 deg) = [-0.069356792095, -0.662220511247, 0.746092239522]
+Micro-catalog check: direct_vs_matrix_rel_err=2.637e-15, clean_PFIX_v_dot_d=369.805553 km/s (target +369.82)
+Forensic fixed-shell quadratic identity: min_eig(0.5*(M_PFIX+M_MFIX)-M_BASE) = 1.179174e-06 (>0)
+--- FIVE VELOCITY FITS (EXACT RELATIVISTIC, |beta| <= 0.01) ---
+BASE (N=278306, shells=2800, min_eig_M=2.259051e-06):
+v_xyz (km/s) = [-0.11987091, +0.01466106, -0.00320729] | |v|=0.12080674 km/s | (l,b)=(173.0270, -1.5213) deg
+chi2(0)=2.259544124982830e-06 | chi2(min)=2.259388367440312e-06 | dchi2=1.557575425182e-10
+
+|grad|=3.154e-20 | H_eigs=[906.47, 2570.41, 3875.10] | alpha_cert=618.01 | multistart_diff=7.36e-23 | cert_dv_bound=1.53e-17 km/s
+POBS (N=278765, shells=2800, min_eig_M=2.239299e-06):
+v_xyz (km/s) = [+0.07674063, -0.00056318, +0.00129049] | |v|=0.07675355 km/s | (l,b)=(359.5795, 0.9634) deg
+chi2(0)=2.239901180163240e-06 | chi2(min)=2.239833838462041e-06 | dchi2=6.734170119909e-11
+
+|grad|=4.040e-20 | H_eigs=[907.22, 2563.78, 3865.19] | alpha_cert=618.46 | multistart_diff=6.38e-23 | cert_dv_bound=1.96e-17 km/s
+PFIX (N=278306, shells=2800, min_eig_M=2.258389e-06):
+v_xyz (km/s) = [-25.77200468, -244.88436816, +275.91780168] | |v|=369.81506632 km/s | (l,b)=(263.9922, 48.2534) deg
+chi2(0)=2.743698176311850e-03 | chi2(min)=2.258819375618635e-06 | dchi2=2.741439356936e-03
+
+|grad|=1.851e-16 | H_eigs=[906.43, 2570.16, 3877.21] | alpha_cert=614.06 | multistart_diff=2.92e-19 | cert_dv_bound=9.04e-14 km/s
+MOBS (N=277823, shells=2800, min_eig_M=2.240261e-06):
+v_xyz (km/s) = [-0.09806386, +0.11885179, +0.04390339] | |v|=0.16021791 km/s | (l,b)=(129.5258, 15.9038) deg
+chi2(0)=2.240533186663990e-06 | chi2(min)=2.240401268454559e-06 | dchi2=1.319182094308e-10
+
+|grad|=9.740e-20 | H_eigs=[904.13, 2577.24, 3890.30] | alpha_cert=616.16 | multistart_diff=1.30e-22 | cert_dv_bound=4.74e-17 km/s
+MFIX (N=278306, shells=2800, min_eig_M=2.259720e-06):
+v_xyz (km/s) = [+25.52693871, +244.92010479, -275.92176054] | |v|=369.82468856 km/s | (l,b)=(84.0498, -48.2526) deg
+chi2(0)=2.743788639646920e-03 | chi2(min)=2.260148362594499e-06 | dchi2=2.741528491284e-03
+
+|grad|=2.271e-16 | H_eigs=[906.52, 2570.67, 3873.01] | alpha_cert=614.30 | multistart_diff=2.43e-19 | cert_dv_bound=1.11e-13 km/s
+--- DIFFERENTIAL RESPONSE & LEAKAGE SUMMARY ---
+Mode OBS:
+dv = v_pos - v_neg (km/s) = [+0.17480449, -0.11941497, -0.04261290] | dv.d = +0.03516201 km/s
+g_exact = +0.0000475394 | g_pos = -0.0000005375 | g_neg = +0.0000956162
+dv_perp (km/s) = [+0.17724322, -0.09612997, -0.06884700] | |dv_perp| = 0.21306346 km/s | g_perp = 0.0002880637
+g_1st_linear = +0.0000475394 (diff=+1.316e-11) | g_gamma1_nr = +0.0000475394 (diff=+1.174e-11)
+Mode FIX:
+dv = v_pos - v_neg (km/s) = [-51.29894339, -489.80447295, +551.83956222] | dv.d = +739.63971347 km/s
+g_exact = +0.9999996126 | g_pos = +0.9999968459 | g_neg = +1.0000023793
+dv_perp (km/s) = [+0.00009444, +0.00011624, +0.00011195] | |dv_perp| = 0.00018699 km/s | g_perp = 0.0000002528
+g_1st_linear = +0.9999993121 (diff=-3.005e-07) | g_gamma1_nr = +0.9999999898 (diff=+3.772e-07)
+15-digit rounding perturbation audit (1000 trials, +/-1e-14 rel): max|dg_OBS|=1.633e-18, max|dg_FIX|=9.659e-15
+Pre-frozen criteria check: |g_OBS|=0.0000475394 < 0.10 -> True | 0.90 <= g_FIX=0.9999996126 <= 1.10 -> True
+FINAL PRE-FROZEN HYPOTHESIS VERDICT: CONFIRMED

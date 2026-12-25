@@ -1,0 +1,84 @@
+=== STAGE 1 & 2: PHYSICAL SCREENING AND CONTINUOUS EXCLUSION PROOF ===
+Physical r bounds (3.4 Rp <= a_m <= 0.4 R_H): (2.28217732, 7.50685057)
+Midpoint stellar-disjointness upper bound m_star(s=0) <= -0.244234 R_star (< 0 for all k>=6)
+Analytical global Lipschitz bound |dZ1/dr| <= 854.512538
+k= 6 (ALLOWED               ): a_m/Rp=(3.7350..3.7503), Z1<=1=(6.48..6.482926)U(6.517026..6.52), cert_UB=-0.201027 R_star
+k= 7 (PARTIAL(7.48..7.506851)): a_m/Rp=(3.3960..3.4081), Z1<=1=(7.48..7.482923)U(7.517022..7.52), cert_UB=-0.176106 R_star
+k= 8 (ROCHE_EXCLUDED        ): a_m/Rp=(3.1248..3.1346), Z1<=1=(8.48..8.482919)U(8.517019..8.52), cert_UB=-0.156236 R_star
+k= 9 (ROCHE_EXCLUDED        ): a_m/Rp=(2.9020..2.9101), Z1<=1=(9.48..9.482916)U(9.517015..9.52), cert_UB=-0.139911 R_star
+k=10 (ROCHE_EXCLUDED        ): a_m/Rp=(2.7150..2.7219), Z1<=1=(10.48..10.482912)U(10.517011..10.52), cert_UB=-0.126152 R_star
+k=11 (ROCHE_EXCLUDED        ): a_m/Rp=(2.5555..2.5615), Z1<=1=(11.48..11.482908)U(11.517008..11.52), cert_UB=-0.114474 R_star
+k=12 (ROCHE_EXCLUDED        ): a_m/Rp=(2.4176..2.4227), Z1<=1=(12.48..12.482905)U(12.517004..12.52), cert_UB=-0.104373 R_star
+k=13 (ROCHE_EXCLUDED        ): a_m/Rp=(2.2969..2.3014), Z1<=1=(13.48..13.482901)U(13.517000..13.52), cert_UB=-0.095479 R_star
+k=14 (ROCHE_EXCLUDED        ): a_m/Rp=(2.1901..2.1942), Z1<=1=(14.48..14.482897)U(14.516997..14.52), cert_UB=-0.087669 R_star
+k=15 (ROCHE_EXCLUDED        ): a_m/Rp=(2.0950..2.0986), Z1<=1=(15.48..15.482894)U(15.516993..15.52), cert_UB=-0.080658 R_star
+
+=== STAGE 3: DUAL STRONGEST COUNTEREXAMPLES (CONTINUOUS 3D CERTIFICATES) ===
+Class I Pure-Geometric Box: t0=907.220231, r in (6.499950..6.500050), phi in (3.139343..3.143343)
+Z1=(1.333326..1.333334), Z2=(11.999782..11.999982)
+Obs 51 (Ep  0): center_min=+0.043244 R_star, certified_3D_LB=+0.042482 R_star
+Obs 52 (Ep  3): center_min=+0.045236 R_star, certified_3D_LB=+0.044186 R_star
+Obs 59 (Ep  5): center_min=+0.045119 R_star, certified_3D_LB=+0.043877 R_star
+Obs 63 (Ep  7): center_min=+0.045350 R_star, certified_3D_LB=+0.043916 R_star
+Obs 66 (Ep  8): center_min=+0.043134 R_star, certified_3D_LB=+0.041604 R_star
+Obs 53 (Ep  9): center_min=+0.045185 R_star, certified_3D_LB=+0.043559 R_star
+Obs 62 (Ep 11): center_min=+0.045372 R_star, certified_3D_LB=+0.043554 R_star
+Obs 57 (Ep 15): center_min=+0.045119 R_star, certified_3D_LB=+0.042917 R_star
+Obs 77 (Ep 16): center_min=+0.043103 R_star, certified_3D_LB=+0.040805 R_star
+Obs 60 (Ep 18): center_min=+0.043121 R_star, certified_3D_LB=+0.040631 R_star
+Obs 61 (Ep 19): center_min=+0.045380 R_star, certified_3D_LB=+0.042794 R_star
+Obs 65 (Ep 21): center_min=+0.045377 R_star, certified_3D_LB=+0.042600 R_star
+Global 12-transit certified 3D lower bound = +0.040631 R_star (> 0; rejected solely by Z1=4/3>1)
+Class I Pure-Geometric Box: t0=907.220231, r in (7.499950..7.500050), phi in (3.139343..3.143343)
+Z1=(1.333326..1.333334), Z2=(11.999775..11.999976)
+Global 12-transit certified 3D lower bound = +0.039515 R_star (> 0; rejected solely by Z1=4/3>1)
+
+Class II-A (Best Physical Z1<=1, k=7 left wing): r in (7.48282285..7.48292285), phi in (1.162407..1.166407) (t0=907.220231)
+a_m/Rp=3.407259, Z1_box_max=1.000000, Z2_center=0.884789, worst_margin=-0.185322 R_star
+Obs 51 (Ep  0): min=-0.185304 R_star at s= +6.19m, viol=(-33.50..+16.16)m (dur=49.66m), depth>=80.18 ppm
+Obs 52 (Ep  3): min=-0.151607 R_star at s=+25.17m, viol=(-18.66..+33.29)m (dur=51.95m), depth>=80.18 ppm
+Obs 59 (Ep  5): min=-0.111966 R_star at s=+26.07m, viol=(-20.36..+31.92)m (dur=52.28m), depth>=80.18 ppm
+Obs 63 (Ep  7): min=-0.064513 R_star at s=+26.95m, viol=(-22.30..+30.23)m (dur=52.53m), depth>=80.18 ppm
+Obs 66 (Ep  8): min=-0.031037 R_star at s=+20.06m, viol=(-10.47..+21.53)m (dur=32.00m), depth>=80.18 ppm
+Obs 53 (Ep  9): min=-0.010733 R_star at s=+27.76m, viol=(+17.34..+28.29)m (dur=10.95m), depth>=48.98 ppm
+Obs 62 (Ep 11): min=+0.036803 R_star at s=-28.35m, viol=( +0.00.. +0.00)m (dur= 0.00m), depth>= 0.00 ppm
+Obs 57 (Ep 15): min=-0.073701 R_star at s=-26.79m, viol=(-30.56..+21.93)m (dur=52.49m), depth>=80.18 ppm
+Obs 77 (Ep 16): min=-0.088137 R_star at s=-15.16m, viol=(-19.48..+29.32)m (dur=48.80m), depth>=80.18 ppm
+Obs 60 (Ep 18): min=-0.130118 R_star at s=-11.41m, viol=(-18.01..+31.04)m (dur=49.05m), depth>=80.18 ppm
+Obs 61 (Ep 19): min=-0.157705 R_star at s=-25.01m, viol=(-33.49..+18.38)m (dur=51.87m), depth>=80.18 ppm
+Obs 65 (Ep 21): min=-0.185322 R_star at s=-24.21m, viol=(-34.39..+17.08)m (dur=51.47m), depth>=80.18 ppm
+
+Class II-B (Physical Z1<=1, k=6 right wing): r in (6.51702604..6.51712604), phi in (2.045562..2.049562) (t0=907.220231)
+a_m/Rp=3.736075, Z1_box_max=1.000000, Z2_center=0.907360, worst_margin=-0.208417 R_star
+Obs 51 (Ep  0): min=-0.208417 R_star at s=-23.47m, viol=(-35.21..+16.23)m (dur=51.44m), depth>=80.18 ppm
+Obs 52 (Ep  3): min=-0.147251 R_star at s= -9.81m, viol=(-17.39..+31.70)m (dur=49.09m), depth>=80.18 ppm
+Obs 59 (Ep  5): min=-0.100914 R_star at s=-14.02m, viol=(-19.01..+29.83)m (dur=48.84m), depth>=80.18 ppm
+Obs 63 (Ep  7): min=-0.047576 R_star at s=-18.65m, viol=(-20.92..+27.76)m (dur=48.68m), depth>=80.18 ppm
+Obs 66 (Ep  8): min=-0.025483 R_star at s=-27.56m, viol=(-28.83.. -1.63)m (dur=27.20m), depth>=80.18 ppm
+Obs 53 (Ep  9): min=+0.010114 R_star at s=-23.47m, viol=( +0.00.. +0.00)m (dur= 0.00m), depth>= 0.00 ppm
+Obs 62 (Ep 11): min=+0.021441 R_star at s=+24.40m, viol=( +0.00.. +0.00)m (dur= 0.00m), depth>= 0.00 ppm
+Obs 57 (Ep 15): min=-0.090540 R_star at s=+14.93m, viol=(-29.42..+19.38)m (dur=48.80m), depth>=80.18 ppm
+Obs 77 (Ep 16): min=-0.125833 R_star at s=+25.79m, viol=(-19.81..+32.42)m (dur=52.23m), depth>=80.18 ppm
+Obs 60 (Ep 18): min=-0.169896 R_star at s=+24.71m, viol=(-17.96..+33.95)m (dur=51.91m), depth>=80.18 ppm
+Obs 61 (Ep 19): min=-0.178473 R_star at s= +6.82m, viol=(-33.02..+16.32)m (dur=49.34m), depth>=80.18 ppm
+Obs 65 (Ep 21): min=-0.208346 R_star at s= +3.82m, viol=(-34.35..+15.34)m (dur=49.69m), depth>=80.18 ppm
+
+=== STAGE 4: TIMING, VISIT-MEAN OFFSET, AND PARAMETER SENSITIVITY ===
++-5s timing perturbation: max margin shift = 8.424014e-05 R_star, adversarial Z1(6.5) LB = 1.331092
+Eq.12 visit-mean offset: critical jitter for Z_orig(6.5)<=1 is +-109.77m; GO 7073 APT (+-29.84m) min Z_orig = 1.305787
+Param (Stevenson depth 6514 ppm        ): Class I min=+0.042661 R_star, Class II min=-0.183359 R_star
+Param (Rp -1sig (1.328 Re)             ): Class I min=+0.042870 R_star, Class II min=-0.185581 R_star
+Param (b -1sig (0.678)                 ): Class I min=+0.042641 R_star, Class II min=-0.185677 R_star
+Param (Mp -1sig (1.92 Me, RH=17.45 Rp) ): Class I min=+0.045249 R_star, Class II min=-0.167444 R_star
+Param (Mp +1sig (2.61 Me, RH=19.33 Rp) ): Class I min=+0.042296 R_star, Class II min=-0.192509 R_star
+
+=== STAGE 5: 21-ORBIT PLANAR CRTBP / HILL DYNAMICAL CHALLENGE ===
+3B-A1 Osculating Circular (r_kin=6.5, a_m=3.7426 Rp): |dC_J|=2.620e-13, safe=1/12, worst=-0.236387 R_star, Z1=0.143861, Z2=0.303302
+Per-epoch margins (R_star): +0.04329 -0.04172 -0.22723 -0.06083 -0.21478 -0.18557 -0.17266 -0.23639 -0.11104 -0.21481 -0.17904 -0.17674
+Convergence (rtol 1e-12 vs 1e-13) pos_diff=4.050e-08 R_star; 21-orbit phase drift=+46.2703 rad (+7.364 cycles)
+3B-B1 Osculating Circular (physical R_H=18.8 Rp, r_Kep=7.5): |dC_J|=6.559e-13, safe=1/12, worst=-0.316700 R_star, Z1=0.042212, Z2=0.649408
+Per-epoch margins (R_star): +0.00958 -0.30907 -0.31670 -0.17545 -0.31383 -0.03236 -0.10056 -0.30694 -0.21778 -0.11585 -0.31143 -0.30909
+3B-VarA Periodic Variational (mu_A, r_eff=6.5) (shoot_res=5.11e-17): |dC_J|=3.166e-13, safe=12/12, worst=+0.041609 R_star, Z1=1.333332, Z2=11.999977
+Per-epoch margins (R_star): +0.04189 +0.04372 +0.04359 +0.04369 +0.04161 +0.04350 +0.04383 +0.04358 +0.04173 +0.04175 +0.04373 +0.04373
+3B-VarB Periodic Variational (physical mu_B, r_eff=7.5) (shoot_res=2.77e-17): |dC_J|=6.808e-13, safe=12/12, worst=+0.006740 R_star, Z1=1.333332, Z2=11.999972
+Per-epoch margins (R_star): +0.00730 +0.01640 +0.01614 +0.01634 +0.00674 +0.01594 +0.01641 +0.01612 +0.00696 +0.00701 +0.01643 +0.01643

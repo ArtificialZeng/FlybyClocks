@@ -2,6 +2,38 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## DESI bright galaxies
+
+[Can a redshift fit recover a known velocity after the bins change?](studies/RedshiftRecovery/README.md) · The reported response changes from 1.0000 to 0.000048 in a controlled injection test. Independent replication is pending.
+
+## LP 890-9 c transit geometry
+
+[A correction to our search for hidden moons in twelve JWST transits](studies/ExomoonGeometry/README.md) · A Hill-radius scaling error in our question leaves the physical conclusion open. The original model and its limitations are archived.
+
+## Radio observations of GJ 725A
+
+[How 366 observing sessions could miss a repeating radio window](studies/GJ725Timing/README.md) · Four candidate orbits can take almost exactly 45 sidereal days. A fixed hour at transit can miss every full hour of emission in a 2027 timing model.
+
+## Gaia alert forecasts
+
+[Did a pre-release list pick out measurable microlensing events?](studies/GaiaAlertForecast/README.md) · Gemini reports 8 of 17 versus 2 of 39 in Gaia DR4. The exported script has a digest mismatch.
+
+## Cosmic expansion history
+
+[Which distance point clears both expansion-speed thresholds?](studies/ExpansionSpeedBounds/README.md) · The joint table passes at z = 0.706. Both six-point controls fail the same thresholds.
+
+## Wide binaries near the escape boundary
+
+[Ten high-speed pairs](studies/BinaryEscape/README.md) · Pairs 53 and 3 need over 50 m/s of extra radial correction in a one-error test with 1.5 times gravity. Doubling the error range removes both flags.
+
+## Repeating fast radio bursts
+
+[FRB 20240209A in 2027](studies/BurstClock/README.md) · Two activity models disagree in late April to early July. The drift fails a longer grouping test. Independent observations pending.
+
+## Doubly deuterated water in 3I/ATLAS
+
+[A prediction from the water and methane spectra](studies/InterstellarWater/README.md) · One ice-layer model gives a lower bound near 3.21% for D₂O/HDO. Different apertures limit the interpretation. Verification pending.
+
 ## Two emission lines in Hebe
 
 [Could a thin disk supply half the Hγ flux?](studies/HebeDisk/README.md) Even with the full helium budget, the model gives an estimated ceiling of 19.21% in a stress test. Independent replication is pending.
@@ -32,6 +64,8 @@ These four studies use modeled horizons and fixed population maps where relevant
 [How precisely can the wind shift be measured?](studies/HeliumVelocity/README.md) At fixed line shape with correlated noise, the interval spans 2.32 km/s. Both zero bulk shift and the published central value pass the separate compatibility test.
 
 ## Using one planet to calibrate another
+
+[TRAPPIST-1 b during the transit of h](studies/TrappistChannel/README.md) · Only omitting 1.62 µm changes the flat-spectrum decision under independent errors. Code digest mismatch, replication pending.
 
 [TRAPPIST-1 e and b in two bands](studies/TrappistReference/README.md) · If the reference planet absorbs light in the same band, division weakens the modeled CO₂ signal of planet e. At fixed noise, the reported relative sample size is 2.42× for one hazy reference spectrum and 1.11× for a thin nitrogen model. Both atmospheres are hypothetical.
 
