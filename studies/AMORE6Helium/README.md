@@ -8,6 +8,8 @@
 
 **Could the preferred stellar population supply those two models?** The fiducial population in [Curti et al., p. 24](https://arxiv.org/pdf/2611.31355v1#page=24) spans 50–500 solar masses. It supplies metals through pair-instability supernovae and excludes both 35-solar-mass progenitors. Applying these counterexamples to the galaxy would require another source of enrichment, such as an earlier population extending to lower stellar masses. The test here does not model enrichment by the fiducial population alone.
 
+The [companion carbon study](../AMORE6Carbon/README.md) tests whether 36 pair-instability supernova models alone can reproduce the provisional C/O ratio.
+
 ![The maximum helium increment exceeds 0.005 if either 35-solar-mass no-mixing model remains. Excluding both moves the limit below 0.005 for both oxygen ranges.](bounds.svg)
 
 ## What changes the answer?

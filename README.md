@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Carbon sources in AMORE6-B
+
+[Can pair-instability supernovae supply all the carbon?](studies/AMORE6Carbon/README.md) · No mixture of 36 models reaches the provisional C/O floor if each explosion retains carbon and oxygen equally. The C IV signal remains tentative.
+
 ## Primordial helium in AMORE6-B
 
 [How much stellar helium could hide in this oxygen-poor galaxy?](studies/AMORE6Helium/README.md) · Two 35-solar-mass entries in a 62-column grid determine whether a helium increase of 0.005 is allowed. The fiducial stellar population excludes both progenitors. Actual enrichment remains unknown.

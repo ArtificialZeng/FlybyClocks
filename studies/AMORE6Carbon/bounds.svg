@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="492" viewBox="0 0 1000 492" role="img">
+<title>How much carbon can these explosions supply?</title><desc>All 36 model points lie below the provisional lower endpoint of −0.55.</desc>
+<rect width="1000" height="492" rx="14" fill="#f6f9fb"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="32" y="38" text-anchor="start" font-weight="700" font-size="15" fill="#006c72">AMORE6-B    /    PAIR-INSTABILITY SUPERNOVAE</text>
+<text x="32" y="79" text-anchor="start" font-weight="700" font-size="30" fill="#132e46">How much carbon can these explosions supply?</text>
+<text x="32" y="111" text-anchor="start" font-weight="400" font-size="18" fill="#40586a">Each dot is one explosion model. Lines span the mixtures available within each grid.</text>
+<rect x="848.0" y="169" width="108.00" height="205" fill="#ffeadf"/>
+<path d="M236.0 169 L236.0 374" stroke="#ccd8df" stroke-width="1" stroke-dasharray="none" fill="none" />
+<text x="236.0" y="398" text-anchor="middle" font-weight="400" font-size="16" fill="#40586a">−1.4</text>
+<path d="M380.0 169 L380.0 374" stroke="#ccd8df" stroke-width="1" stroke-dasharray="none" fill="none" />
+<text x="380.0" y="398" text-anchor="middle" font-weight="400" font-size="16" fill="#40586a">−1.2</text>
+<path d="M524.0 169 L524.0 374" stroke="#ccd8df" stroke-width="1" stroke-dasharray="none" fill="none" />
+<text x="524.0" y="398" text-anchor="middle" font-weight="400" font-size="16" fill="#40586a">−1.0</text>
+<path d="M668.0 169 L668.0 374" stroke="#ccd8df" stroke-width="1" stroke-dasharray="none" fill="none" />
+<text x="668.0" y="398" text-anchor="middle" font-weight="400" font-size="16" fill="#40586a">−0.8</text>
+<path d="M812.0 169 L812.0 374" stroke="#ccd8df" stroke-width="1" stroke-dasharray="none" fill="none" />
+<text x="812.0" y="398" text-anchor="middle" font-weight="400" font-size="16" fill="#40586a">−0.6</text>
+<path d="M956.0 169 L956.0 374" stroke="#ccd8df" stroke-width="1" stroke-dasharray="none" fill="none" />
+<text x="956.0" y="398" text-anchor="middle" font-weight="400" font-size="16" fill="#40586a">−0.4</text>
+<path d="M848.0 164 L848.0 374" stroke="#a43e1d" stroke-width="2.4" stroke-dasharray="none" fill="none" />
+<text x="967" y="153" text-anchor="end" font-weight="700" font-size="17" fill="#a43e1d">Provisional lower limit  −0.55</text>
+<path d="M668.0 164 L668.0 374" stroke="#40586a" stroke-width="1.4" stroke-dasharray="6 5" fill="none" />
+<text x="660.0" y="153" text-anchor="end" font-weight="500" font-size="17" fill="#40586a">Alternative  −0.80</text>
+<text x="32" y="207" text-anchor="start" font-weight="600" font-size="19" fill="#132e46">Heger &amp; Woosley</text>
+<text x="32" y="227" text-anchor="start" font-weight="400" font-size="15" fill="#40586a">14 models</text>
+<path d="M581.58 201 L719.26 201" stroke="#006c72" stroke-width="3" stroke-dasharray="none" fill="none" />
+<circle cx="581.58" cy="201" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_105  -0.920028</title></circle>
+<circle cx="584.46" cy="190" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_110  -0.916031</title></circle>
+<circle cx="585.65" cy="212" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_100  -0.914381</title></circle>
+<circle cx="585.74" cy="179" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_95  -0.914250</title></circle>
+<circle cx="586.93" cy="223" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_90  -0.912592</title></circle>
+<circle cx="587.36" cy="168" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_85  -0.912003</title></circle>
+<circle cx="589.65" cy="234" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_80  -0.908819</title></circle>
+<circle cx="593.67" cy="201" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_115  -0.903235</title></circle>
+<circle cx="605.39" cy="201" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_75  -0.886960</title></circle>
+<circle cx="605.64" cy="190" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_120  -0.886612</title></circle>
+<circle cx="611.21" cy="212" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_70  -0.878871</title></circle>
+<circle cx="615.69" cy="201" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_125  -0.872649</title></circle>
+<circle cx="627.69" cy="201" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_130  -0.855982</title></circle>
+<circle cx="719.26" cy="201" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>HW_65  -0.728807</title></circle>
+<text x="730.26" y="207" text-anchor="start" font-weight="700" font-size="17" fill="#006c72">−0.729</text>
+<text x="32" y="275" text-anchor="start" font-weight="600" font-size="19" fill="#132e46">Umeda &amp; Nomoto</text>
+<text x="32" y="295" text-anchor="start" font-weight="400" font-size="15" fill="#40586a">4 models</text>
+<path d="M346.83 269 L668.9 269" stroke="#006c72" stroke-width="3" stroke-dasharray="none" fill="none" />
+<circle cx="346.83" cy="269" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>UN_270  -1.246063</title></circle>
+<circle cx="409.01" cy="269" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>UN_170  -1.159705</title></circle>
+<circle cx="527.32" cy="269" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>UN_200  -0.995393</title></circle>
+<circle cx="668.9" cy="269" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>UN_150  -0.798755</title></circle>
+<text x="679.9" y="275" text-anchor="start" font-weight="700" font-size="17" fill="#006c72">−0.799</text>
+<text x="32" y="343" text-anchor="start" font-weight="600" font-size="19" fill="#132e46">Takahashi et al.</text>
+<text x="32" y="363" text-anchor="start" font-weight="400" font-size="15" fill="#40586a">18 models</text>
+<path d="M295.73 337 L582.32 337" stroke="#006c72" stroke-width="3" stroke-dasharray="none" fill="none" />
+<circle cx="295.73" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNR_280  -1.317046</title></circle>
+<circle cx="319.78" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNR_260  -1.283636</title></circle>
+<circle cx="324.62" cy="326" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKMR_240  -1.276922</title></circle>
+<circle cx="343.58" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNR_240  -1.250581</title></circle>
+<circle cx="343.62" cy="326" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNR_220  -1.250530</title></circle>
+<circle cx="348.22" cy="348" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKMR_220  -1.244142</title></circle>
+<circle cx="359.93" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKMR_260  -1.227879</title></circle>
+<circle cx="363.97" cy="326" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKMR_200  -1.222268</title></circle>
+<circle cx="411.84" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNR_200  -1.155774</title></circle>
+<circle cx="420.02" cy="326" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKMR_180  -1.144411</title></circle>
+<circle cx="460.09" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNR_180  -1.088766</title></circle>
+<circle cx="480.73" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKMR_160  -1.060097</title></circle>
+<circle cx="484.01" cy="326" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNM_200  -1.055543</title></circle>
+<circle cx="488.65" cy="348" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNM_240  -1.049103</title></circle>
+<circle cx="534.13" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNM_180  -0.985936</title></circle>
+<circle cx="542.13" cy="326" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNM_160  -0.974824</title></circle>
+<circle cx="548.41" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNM_220  -0.966095</title></circle>
+<circle cx="582.32" cy="337" r="5.6" fill="#006c72" stroke="white" stroke-width="1.25"><title>TKNM_260  -0.919001</title></circle>
+<text x="593.32" y="343" text-anchor="start" font-weight="700" font-size="17" fill="#006c72">−0.919</text>
+<text x="596" y="431" text-anchor="middle" font-weight="600" font-size="18" fill="#132e46">log₁₀(C/O) by number of nuclei</text>
+<text x="32" y="470" text-anchor="start" font-weight="400" font-size="16" fill="#40586a">Assumes that each explosion contributes the same fraction of its carbon and oxygen. C IV remains tentative.</text>
+</g></svg>
