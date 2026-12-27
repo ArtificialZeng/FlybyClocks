@@ -1,0 +1,26 @@
+VERDICT: SUPPORTED
+D0_km: 20110.00
+Conservative_denom_km: 756.00
+Relaxed_G_tot_km_per_mas: 40.729351
+Relaxed_max_shift_50mas_km: 2036.4675
+Relaxed_min_margin: 23.906789
+Relaxed_B_fail_5x_mas: 400.9394
+Relaxed_B_zero_margin_mas: 493.7471
+Update_tight_factor: 0.999509899
+Update_V_hist_min_km2: 508.0124
+Update_G_tot_km_per_mas: 40.709389
+Update_max_shift_50mas_km: 2035.4695
+Update_min_margin: 23.908109
+Update_B_fail_5x_mas: 401.1360
+Update_B_zero_margin_mas: 493.9892
+Witness_6D_G_tot_km_per_mas: 40.709389
+MC_500_6D_max_ratio: 0.789614
+Alt_100mas_weight_50mas_bias_margin: 25.253659
+Pitfall_6mas_RMS_as_sigma_margin: 4.152695
+Ext_Correlated_denom_km: 2138.2909
+Ext_Correlated_margin_with_50mas_bias: 8.452326
+Ext_Correlated_B_fail_5x_mas: 231.2471
+Ext_Reweight_sigma_crit_with_bias_mas: 238.9440
+Ext_Reweight_sigma_crit_nobias_mas: 265.4873
+Ext_Reweight_GLS_sigma_sys_crit_mas: 92.1843
+Falsifiable_2028_3sigma_plus_50mas_km: [-284914.47, -276305.53]
