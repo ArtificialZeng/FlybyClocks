@@ -1,0 +1,6 @@
+Selected results transcribed from the report, sections 1 to 5.
+No console output was available in the export. No independent execution.
+Angular residuals in microradians, durations in seconds.
+Model  GOES-East  MTG-I1       GOES-half  MTG-half   Critical duration
+1      148.590825 179.096492   74.295     89.548     0.750433
+2      152.361975 187.579918   76.181     93.790     0.716494

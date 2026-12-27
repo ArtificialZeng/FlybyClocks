@@ -1,0 +1,62 @@
+=== 1. SVG ANGLE RECONSTRUCTION (25 OBJECTS) ===
+Row  1 | x=354.281250 | SC | y_mid=112.855469 | varpi-242=235.5866 | varpi=117.5866
+Row  2 | x=355.039062 | SC | y_mid=103.273438 | varpi-242=262.6517 | varpi=144.6517
+Row  3 | x=355.550781 | SC | y_mid=121.097656 | varpi-242=212.3060 | varpi= 94.3060
+Row  4 | x=358.652344 | SC | y_mid=154.201171 | varpi-242=118.8029 | varpi=  0.8029
+Row  5 | x=359.960938 | SC | y_mid=155.248047 | varpi-242=115.8459 | varpi=357.8459
+Row  6 | x=362.191406 | BB | y_mid=124.718750 | varpi-242=202.0780 | varpi= 84.0780
+Row  7 | x=367.304688 | BB | y_mid=124.400391 | varpi-242=202.9772 | varpi= 84.9772
+Row  8 | x=373.039062 | new | y_mid= 86.074219 | varpi-242=311.2321 | varpi=193.2321
+Row  9 | x=374.328125 | new | y_mid=186.050781 | varpi-242= 28.8415 | varpi=270.8415
+Row 10 | x=376.742188 | BB | y_mid=145.740234 | varpi-242=142.7014 | varpi= 24.7014
+Row 11 | x=380.933594 | SC | y_mid=157.943359 | varpi-242=108.2328 | varpi=350.2328
+Row 12 | x=383.058594 | SC | y_mid=106.324219 | varpi-242=254.0346 | varpi=136.0346
+Row 13 | x=383.609375 | BB | y_mid=190.464844 | varpi-242= 16.3737 | varpi=258.3737
+Row 14 | x=386.542969 | BB | y_mid=148.701171 | varpi-242=134.3380 | varpi= 16.3380
+Row 15 | x=392.109375 | BB | y_mid=142.796875 | varpi-242=151.0151 | varpi= 33.0151
+Row 16 | x=396.906250 | BB | y_mid=112.714844 | varpi-242=235.9838 | varpi=117.9838
+Row 17 | x=397.308594 | SC | y_mid=146.576171 | varpi-242=140.3402 | varpi= 22.3402
+Row 18 | x=414.421875 | BB | y_mid=128.382812 | varpi-242=191.7286 | varpi= 73.7286
+Row 19 | x=420.296875 | SC | y_mid=110.841797 | varpi-242=241.2744 | varpi=123.2744
+Row 20 | x=423.609375 | BB | y_mid=151.751953 | varpi-242=125.7209 | varpi=  7.7209
+Row 21 | x=433.792969 | BB | y_mid=120.609375 | varpi-242=213.6852 | varpi= 95.6852
+Row 22 | x=488.671875 | BB | y_mid=132.638671 | varpi-242=179.7076 | varpi= 61.7076
+Row 23 | x=498.632812 | SC | y_mid= 84.718750 | varpi-242=315.0607 | varpi=197.0607
+Row 24 | x=509.074219 | new | y_mid=173.488281 | varpi-242= 64.3251 | varpi=306.3251
+Row 25 | x=547.046875 | new | y_mid=169.738281 | varpi-242= 74.9172 | varpi=316.9172
+=== 2. TABLE 1 BENCHMARK CIRCULAR MEAN CHECK ===
+BB21 (n=11): mean=57.6257 deg (round 58), std=52.4689 deg (round 52), R=0.657505
+SCT25 (n=21): mean=67.1859 deg (round 67), std=65.8805 deg (round 66), R=0.516306
+SCT26 (n=25): mean=57.8809 deg (round 58), std=83.7413 deg (round 84), R=0.343668
+=== 3. FROZEN CENTERS (67 DEG, 126 DEG) & +-1 DEG WORST CASE ===
+--- Frozen mu = 67.0 deg ---
+All 4       (n=4): C=-2.359267, dL(1)=-3.302925, LR(1)=0.036775, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-2.306374, dLw(1)=-3.250032, LRw(1)=0.038773, sign(k>0)=NEG
+Drop Row 8  (n=3): C=-1.768210, dL(1)=-2.475953, LR(1)=0.084083, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-1.729485, dLw(1)=-2.437228, LRw(1)=0.087403, sign(k>0)=NEG
+Drop Row 9  (n=3): C=-1.444600, dL(1)=-2.152343, LR(1)=0.116212, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-1.398901, dLw(1)=-2.106644, LRw(1)=0.121646, sign(k>0)=NEG
+Drop Row 24 (n=3): C=-1.849101, dL(1)=-2.556845, LR(1)=0.077549, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-1.811297, dLw(1)=-2.519040, LRw(1)=0.080537, sign(k>0)=NEG
+Drop Row 25 (n=3): C=-2.015890, dL(1)=-2.723633, LR(1)=0.065636, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-1.979441, dLw(1)=-2.687184, LRw(1)=0.068072, sign(k>0)=NEG
+--- Frozen mu = 126.0 deg ---
+All 4       (n=4): C=-2.412448, dL(1)=-3.356106, LR(1)=0.034871, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-2.382534, dLw(1)=-3.326192, LRw(1)=0.035930, sign(k>0)=NEG
+Drop Row 8  (n=3): C=-2.799448, dL(1)=-3.507191, LR(1)=0.029981, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-2.785567, dLw(1)=-3.493310, LRw(1)=0.030400, sign(k>0)=NEG
+Drop Row 9  (n=3): C=-1.594886, dL(1)=-2.302629, LR(1)=0.099996, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-1.575146, dLw(1)=-2.282889, LRw(1)=0.101989, sign(k>0)=NEG
+Drop Row 24 (n=3): C=-1.412464, dL(1)=-2.120207, LR(1)=0.120007, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-1.382802, dLw(1)=-2.090545, LRw(1)=0.123620, sign(k>0)=NEG
+Drop Row 25 (n=3): C=-1.430546, dL(1)=-2.138290, LR(1)=0.117856, sign(k>0)=NEG, sup=0.0 | +-1deg: Cw=-1.404087, dLw(1)=-2.111830, LRw(1)=0.121016, sign(k>0)=NEG
+=== 4. DIRECTIONAL UNCERTAINTY & 3D PROJECTION SENSITIVITY ===
+All 4      : mu=125 dL(1)=-3.378476 (C=-2.434819) | [91,154] maxC=-1.518412, sup=0.000000 | [1,133] maxC=+0.316487, max_dL(1)=-0.627170, sup=+0.025080 (k=0.1587) | C>=0 win=[187.63,7.63]
+Drop Row 8 : mu=125 dL(1)=-3.513410 (C=-2.805667) | [91,154] maxC=-2.293003, sup=0.000000 | [1,133] maxC=+1.293785, max_dL(1)=+0.586041, sup=+0.587002 (k=0.9579) | C>=0 win=[208.25,28.25]
+Drop Row 9 : mu=125 dL(1)=-2.315074 (C=-1.607331) | [91,154] maxC=-1.066888, sup=0.000000 | [1,133] maxC=+0.319254, max_dL(1)=-0.388489, sup=+0.034071 (k=0.2141) | C>=0 win=[191.49,11.49]
+Drop Row 24: mu=125 dL(1)=-2.142829 (C=-1.435086) | [91,154] maxC=-0.632815, sup=0.000000 | [1,133] maxC=-0.261728, max_dL(1)=-0.969471, sup=+0.000000 (k=0.0000) | C>=0 win=[173.19,353.19]
+Drop Row 25: mu=125 dL(1)=-2.164115 (C=-1.456372) | [91,154] maxC=-0.562530, sup=0.000000 | [1,133] maxC=-0.401849, max_dL(1)=-1.109592, sup=+0.000000 (k=0.0000) | C>=0 win=[169.79,349.79]
+=== 5. DUAL-CONVENTION CATALOG CROSS-CHECK ===
+Barycentric (Discovery/Horizons) | mu= 67.0 | All4 C=-2.355101, dL(1)=-3.298759, LR(1)=0.036929 | maxLOO C=-1.440240, dL(1)=-2.147983, LR(1)=0.116719
+Barycentric (Discovery/Horizons) | mu=126.0 | All4 C=-2.407150, dL(1)=-3.350807, LR(1)=0.035056 | maxLOO C=-1.407166, dL(1)=-2.114909, LR(1)=0.120644
+Heliocentric 2025 (MPEC/JPL) | mu= 67.0 | All4 C=-2.343523, dL(1)=-3.287180, LR(1)=0.037359 | maxLOO C=-1.429920, dL(1)=-2.137663, LR(1)=0.117930
+Heliocentric 2025 (MPEC/JPL) | mu=126.0 | All4 C=-2.408292, dL(1)=-3.351950, LR(1)=0.035016 | maxLOO C=-1.408396, dL(1)=-2.116139, LR(1)=0.120496
+MPEC Initial Discovery Osculating | mu= 67.0 | All4 C=-2.281599, dL(1)=-3.225257, LR(1)=0.039746 | maxLOO C=-1.367997, dL(1)=-2.075740, LR(1)=0.125464
+MPEC Initial Discovery Osculating | mu=126.0 | All4 C=-2.393314, dL(1)=-3.336972, LR(1)=0.035544 | maxLOO C=-1.393418, dL(1)=-2.101161, LR(1)=0.122314
+=== 6. FUTURE PERFECTLY ALIGNED OBJECTS AT KAPPA=1 ===
+Best 4-obj nominal (mu=67)               : dL0=-3.302925 | LR>=2 needs m=6 (exact 5.2299, LR=3.6024) | LR>=10 needs m=8 (exact 7.3362, LR=16.6059)
+Best 4-obj +-1deg (mu=67)                : dL0=-3.250032 | LR>=2 needs m=6 (exact 5.1607, LR=3.7980) | LR>=10 needs m=8 (exact 7.2670, LR=17.5079)
+Best 3-obj LOO nominal (mu=126, drop R24): dL0=-2.120207 | LR>=2 needs m=4 (exact 3.6820, LR=2.5501) | LR>=10 needs m=6 (exact 5.7883, LR=11.7553)
+Best 3-obj LOO +-1deg (mu=126, drop R24) : dL0=-2.090545 | LR>=2 needs m=4 (exact 3.6432, LR=2.6269) | LR>=10 needs m=6 (exact 5.7495, LR=12.1092)
+SELF-CHECK PASSED: ALL ASSERTIONS VERIFIED.
