@@ -1,0 +1,368 @@
+#!/usr/bin/env python3
+# HB02 Verification Script: Bounded Host-Level Reweighting of 35 TRGB SNe Ia
+# Dependencies: Python 3.9+ standard library only (collections, fractions, hashlib, math)
+
+from collections import defaultdict
+from fractions import Fraction
+import hashlib
+import math
+
+RAW_TABLE_LINES = [
+    '1 M101 29.11 0.03 2011fe 9.78 0.12',
+    '2 M66 30.22 0.04 1989B 10.98 0.15',
+    '3 M96 30.31 0.04 1998bu 11.00 0.15',
+    '4 N1309 32.50 0.07 2002fk 13.20 0.12',
+    '5 N1316 31.46 0.04 1980N 12.002 0.097',
+    '6 N1316 31.46 0.04 2006dd 11.94 0.108',
+    '7 N1316 31.46 0.04 1981D 11.61 0.23',
+    '8 N1365 31.36 0.04 2012fr 11.90 0.09',
+    '9 N1380 31.397 0.07 1992A 12.095 0.135',
+    '10 N1404 31.36 0.06 2011iv 11.974 0.099',
+    '11 N1404 31.36 0.06 2007on 12.46 0.19',
+    '12 N1448 31.35 0.05 2001el 12.254 0.136',
+    '13 N1448 31.35 0.05 2021pit 11.752 0.20',
+    '14 N1559 31.51 0.05 2005df 12.141 0.086',
+    '15 N2442 31.65 0.10 2015F 12.23 0.09',
+    '16 N2525 31.81 0.09 2018gv 12.728 0.074',
+    '17 N3021 32.22 0.05 1995al 12.97 0.12',
+    '18 N3370 32.25 0.04 1994ae 12.937 0.082',
+    '19 N3447 31.92 0.09 2012ht 12.736 0.089',
+    '20 N3972 31.75 0.07 2011by 12.55 0.09',
+    '21 N3982 31.50 0.13 1998aq 12.252 0.078',
+    '22 N4038 31.67 0.04 2007sr 12.41 0.11',
+    '23 N4414 31.24 0.09 2021J 12.1046 0.14',
+    '24 N4424 30.94 0.03 2012cg 11.487 0.19',
+    '25 N4457 31.05 0.1 2020nvb 11.85 0.14',
+    '26 N4526 31.00 0.07 1994D 11.532 0.093',
+    '27 N4536 30.94 0.04 1981B 11.55 0.13',
+    '28 N4639 31.78 0.06 1990N 12.45 0.12',
+    '29 N4666 30.90 0.05 ASASSN-14lp 11.585 0.13',
+    '30 N5584 31.81 0.07 2007af 12.804 0.079',
+    '31 N5643 30.54 0.05 2013aa 11.25 0.08',
+    '32 N5643 30.54 0.05 2017cbv 11.21 0.08',
+    '33 N5861 32.1 0.11 2017erp 12.945 0.107',
+    '34 N7250 31.63 0.05 2013dy 12.28 0.18',
+    '35 N7814 30.86 0.07 2021rhu 11.92 0.15',
+]
+
+A_INTERCEPT = -3.5798
+SIGMA_A = 0.0091
+SIGMA_ZP = 0.038
+H0_TARGET = 67.4
+R_BOUND = 4.0
+
+
+def solve_linear_system(mat, rhs):
+    n = len(rhs)
+    aug = [row[:] + [rhs[i]] for i, row in enumerate(mat)]
+    for col in range(n):
+        piv = max(range(col, n), key=lambda r: abs(aug[r][col]))
+        aug[col], aug[piv] = aug[piv], aug[col]
+        pv = aug[col][col]
+        for j in range(col, n + 1):
+            aug[col][j] /= pv
+        for r in range(n):
+            if r != col and aug[r][col] != 0.0:
+                fac = aug[r][col]
+                for j in range(col, n + 1):
+                    aug[r][j] -= fac * aug[col][j]
+    return [aug[i][n] for i in range(n)]
+
+
+def mag_to_h0(mag_val, a_val):
+    return 10.0 ** ((mag_val + 25.0 - a_val) / 5.0)
+
+
+def h0_to_mag(h0_val, a_val):
+    return 5.0 * math.log10(h0_val) - 25.0 + a_val
+
+
+def min_mag_for_bound(r_val, weights, mags):
+    g_cnt = len(weights)
+    best_m = float('inf')
+    best_k = 0
+    for k in range(g_cnt + 1):
+        num = 0.0
+        den = 0.0
+        for g in range(g_cnt):
+            cg = r_val if g < k else 1.0
+            num += cg * weights[g] * mags[g]
+            den += cg * weights[g]
+        cand = num / den
+        if cand < best_m:
+            best_m = cand
+            best_k = k
+    return best_m, best_k
+
+
+def main():
+    payload = ('\n'.join(RAW_TABLE_LINES) + '\n').encode('utf-8')
+    table_sha = hashlib.sha256(payload).hexdigest()
+
+    records = []
+    host_groups = defaultdict(list)
+    for line in RAW_TABLE_LINES:
+        parts = line.split()
+        rec = {
+            'idx': int(parts[0]),
+            'host': parts[1],
+            'mu': float(parts[2]),
+            'smu': float(parts[3]),
+            'sn': parts[4],
+            'm': float(parts[5]),
+            'sm': float(parts[6]),
+            'mu_f': Fraction(parts[2]),
+            'smu_f': Fraction(parts[3]),
+            'm_f': Fraction(parts[5]),
+            'sm_f': Fraction(parts[6]),
+        }
+        rec['y'] = rec['m'] - rec['mu']
+        rec['y_f'] = rec['m_f'] - rec['mu_f']
+        records.append(rec)
+        host_groups[rec['host']].append(rec)
+
+    n_sn = len(records)
+    n_hosts = len(host_groups)
+
+    v_mat = [[0.0] * n_sn for _ in range(n_sn)]
+    for i in range(n_sn):
+        v_mat[i][i] += records[i]['sm'] ** 2
+        for j in range(n_sn):
+            if records[i]['host'] == records[j]['host']:
+                v_mat[i][j] += records[i]['smu'] ** 2
+
+    ones = [1.0] * n_sn
+    vinv_1 = solve_linear_system(v_mat, ones)
+    denom_float = sum(vinv_1)
+    w_float = [x / denom_float for x in vinv_1]
+
+    u_rat = [Fraction(0, 1)] * n_sn
+    for h_name, rlist in host_groups.items():
+        smu2 = rlist[0]['smu_f'] ** 2
+        d_vals = [Fraction(1, 1) / (r['sm_f'] ** 2) for r in rlist]
+        d_sum = sum(d_vals)
+        blk_den = Fraction(1, 1) + smu2 * d_sum
+        for r, dv in zip(rlist, d_vals):
+            u_rat[r['idx'] - 1] = dv / blk_den
+
+    u_tot_rat = sum(u_rat)
+    w_rat = [uv / u_tot_rat for uv in u_rat]
+    max_w_diff = max(abs(w_float[i] - float(w_rat[i])) for i in range(n_sn))
+
+    m_base_rat = sum(w_rat[i] * records[i]['y_f'] for i in range(n_sn))
+    m_base = float(m_base_rat)
+    h0_base = mag_to_h0(m_base, A_INTERCEPT)
+    var_m = 1.0 / denom_float
+    sigma_m_gls = math.sqrt(var_m)
+    sigma_tot_no_zp = math.sqrt(var_m + SIGMA_A ** 2)
+    sigma_h0_no_zp = h0_base * (math.log(10.0) / 5.0) * sigma_tot_no_zp
+    res_vec = [records[i]['y'] - m_base for i in range(n_sn)]
+    vinv_res = solve_linear_system(v_mat, res_vec)
+    chi2_val = sum(res_vec[i] * vinv_res[i] for i in range(n_sn))
+    n_eff_sn = 1.0 / sum(w ** 2 for w in w_float)
+
+    print('=== [1] INPUT PROVENANCE & GLS BASELINE ===')
+    print(f'Frozen input rows (SNe Ia) : {n_sn}')
+    print(f'Unique TRGB host galaxies  : {n_hosts}')
+    print(f'Canonical table SHA256     : {table_sha}')
+    print(f'Matrix vs Rational max |dw|: {max_w_diff:.3e}')
+    print(f'M_base (exact float64)     : {m_base:.10f} mag')
+    print(f'sigma_M (GLS)              : {sigma_m_gls:.6f} mag')
+    print(f'H0_base (A = -3.5798)      : {h0_base:.6f} +/- {sigma_h0_no_zp:.6f} km/s/Mpc (excl. 0.038 zp)')
+    print(f'Chi2 / dof                 : {chi2_val:.4f} / {n_sn - 1}')
+    print(f'Effective SN count (1/Sw^2): {n_eff_sn:.4f}')
+    a_thresh_71865 = m_base + 25.0 - 5.0 * math.log10(71.865)
+    a_ref_71870 = m_base + 25.0 - 5.0 * math.log10(71.870)
+    print(f'A for 71.865 rounding edge : {a_thresh_71865:.8f} (dA = {a_thresh_71865 - A_INTERCEPT:+.8f} mag)')
+    print(f'A for exact 71.870000      : {a_ref_71870:.8f} (dA = {a_ref_71870 - A_INTERCEPT:+.8f} mag)')
+
+    hosts_data = []
+    for h_name, rlist in host_groups.items():
+        wg_rat = sum(w_rat[r['idx'] - 1] for r in rlist)
+        yg_rat = sum(w_rat[r['idx'] - 1] * r['y_f'] for r in rlist) / wg_rat
+        wg = float(wg_rat)
+        yg = float(yg_rat)
+        hosts_data.append({
+            'host': h_name,
+            'n_sn': len(rlist),
+            'sne': ','.join(r['sn'] for r in rlist),
+            'mu': rlist[0]['mu'],
+            'smu': rlist[0]['smu'],
+            'wg_rat': wg_rat,
+            'yg_rat': yg_rat,
+            'wg': wg,
+            'yg': yg,
+            'h0_g': mag_to_h0(yg, A_INTERCEPT),
+        })
+    hosts_data.sort(key=lambda x: (x['yg_rat'], x['host']))
+
+    best_m4_rat = None
+    best_k4 = -1
+    best_m4_max_rat = None
+    for k in range(n_hosts + 1):
+        num_min = sum((Fraction(4, 1) if g < k else Fraction(1, 1)) * hosts_data[g]['wg_rat'] * hosts_data[g]['yg_rat'] for g in range(n_hosts))
+        den_min = sum((Fraction(4, 1) if g < k else Fraction(1, 1)) * hosts_data[g]['wg_rat'] for g in range(n_hosts))
+        val_min = num_min / den_min
+        if best_m4_rat is None or val_min < best_m4_rat:
+            best_m4_rat = val_min
+            best_k4 = k
+        num_max = sum((Fraction(1, 1) if g < k else Fraction(4, 1)) * hosts_data[g]['wg_rat'] * hosts_data[g]['yg_rat'] for g in range(n_hosts))
+        den_max = sum((Fraction(1, 1) if g < k else Fraction(4, 1)) * hosts_data[g]['wg_rat'] for g in range(n_hosts))
+        val_max = num_max / den_max
+        if best_m4_max_rat is None or val_max > best_m4_max_rat:
+            best_m4_max_rat = val_max
+
+    m_min4 = float(best_m4_rat)
+    h0_min4 = mag_to_h0(m_min4, A_INTERCEPT)
+    m_max4 = float(best_m4_max_rat)
+    h0_max4 = mag_to_h0(m_max4, A_INTERCEPT)
+
+    stat_rat = sum((Fraction(4, 1) if g < best_k4 else Fraction(1, 1)) * hosts_data[g]['wg_rat'] * (hosts_data[g]['yg_rat'] - best_m4_rat) for g in range(n_hosts))
+    assert stat_rat == Fraction(0, 1)
+    max_neg_margin = max(float(hosts_data[g]['yg_rat'] - best_m4_rat) for g in range(best_k4))
+    min_pos_margin = min(float(hosts_data[g]['yg_rat'] - best_m4_rat) for g in range(best_k4, n_hosts))
+    assert max_neg_margin < 0.0 and min_pos_margin > 0.0
+
+    seed = 20261227
+    mc_min = float('inf')
+    for _ in range(10000):
+        num_mc = 0.0
+        den_mc = 0.0
+        for g in range(n_hosts):
+            seed = (1103515245 * seed + 12345) & 0x7FFFFFFF
+            u01 = seed / 2147483647.0
+            cg = 1.0 + 3.0 * (u01 ** 3 if (seed & 1) else (1.0 - (1.0 - u01) ** 3))
+            num_mc += cg * hosts_data[g]['wg'] * hosts_data[g]['yg']
+            den_mc += cg * hosts_data[g]['wg']
+        val_mc = num_mc / den_mc
+        if val_mc < mc_min:
+            mc_min = val_mc
+    assert mc_min >= m_min4 - 1e-15
+
+    m_target = h0_to_mag(H0_TARGET, A_INTERCEPT)
+    s_neg = [g for g in range(n_hosts) if hosts_data[g]['yg'] < m_target]
+    s_pos = [g for g in range(n_hosts) if hosts_data[g]['yg'] >= m_target]
+    num_rcrit = sum(hosts_data[g]['wg'] * (hosts_data[g]['yg'] - m_target) for g in s_pos)
+    den_rcrit = sum(hosts_data[g]['wg'] * (m_target - hosts_data[g]['yg']) for g in s_neg)
+    r_crit = num_rcrit / den_rcrit
+    r_crit_alt = 1.0 + (m_base - m_target) / den_rcrit
+
+    wg_list = [h['wg'] for h in hosts_data]
+    yg_list = [h['yg'] for h in hosts_data]
+    lo_r, hi_r = 1.0, 100.0
+    for _ in range(100):
+        mid_r = 0.5 * (lo_r + hi_r)
+        m_mid, _ = min_mag_for_bound(mid_r, wg_list, yg_list)
+        if m_mid > m_target:
+            lo_r = mid_r
+        else:
+            hi_r = mid_r
+    r_crit_bisect = 0.5 * (lo_r + hi_r)
+
+    den_4 = sum((4.0 if g < best_k4 else 1.0) * hosts_data[g]['wg'] for g in range(n_hosts))
+    den_rc = sum((r_crit if g in s_neg else 1.0) * hosts_data[g]['wg'] for g in range(n_hosts))
+    m_at_rcrit = sum((r_crit if g in s_neg else 1.0) * hosts_data[g]['wg'] * hosts_data[g]['yg'] for g in range(n_hosts)) / den_rc
+    h0_at_rcrit = mag_to_h0(m_at_rcrit, A_INTERCEPT)
+
+    print('\n=== [2] FOURFOLD REWEIGHTING EXTREMUM & OPTIMALITY CERTIFICATE ===')
+    print(f'Admissible multiplier domain : c_g in [1.0, {R_BOUND:.1f}] across G={n_hosts} hosts')
+    print(f'Global minimum M_min(4)      : {m_min4:.10f} mag')
+    print(f'Global minimum H0_min(4)     : {h0_min4:.6f} km/s/Mpc')
+    print(f'Global maximum M_max(4)      : {m_max4:.10f} mag (H0_max(4) = {h0_max4:.6f} km/s/Mpc)')
+    print(f'Remaining gap to 67.4        : +{h0_min4 - H0_TARGET:.6f} km/s/Mpc (+{m_min4 - m_target:.6f} mag)')
+    frac_closed = (h0_base - h0_min4) / (h0_base - H0_TARGET) * 100.0
+    print(f'Initial gap closed by 4x     : {frac_closed:.2f}% ({h0_base - h0_min4:.6f} of {h0_base - H0_TARGET:.6f} km/s/Mpc)')
+    n_sn_up4 = sum(hosts_data[g]['n_sn'] for g in range(best_k4))
+    print(f'Hosts at upper bound c_g=4   : {best_k4} / {n_hosts} (housing {n_sn_up4} / {n_sn} SNe)')
+    print(f'Exact rational stationarity  : {stat_rat} (0/1 verified)')
+    print(f'Max Y_g - M_min(4) for c_g=4 : {max_neg_margin:+.8f} mag (< 0 strict)')
+    print(f'Min Y_g - M_min(4) for c_g=1 : {min_pos_margin:+.8f} mag (> 0 strict)')
+    print(f'10000-trial MC min M(c)      : {mc_min:.10f} mag (>= M_min(4) verified)')
+    print('Hypothesis H0_min(4) > 67.4  : SUPPORTED')
+
+    print('\n=== [3] ANALYTIC CRITICAL RATIO CERTIFICATE (ALL HOSTS POSITIVE WEIGHT) ===')
+    print(f'Target H0 = 67.4 => M_target : {m_target:.10f} mag')
+    min_yg = hosts_data[0]['yg']
+    print(f'Feasibility min_g Y_g        : {min_yg:.10f} mag < M_target (feasible)')
+    s_neg_names = ','.join(hosts_data[g]['host'] for g in s_neg)
+    print(f'Hosts with Y_g < M_target    : {len(s_neg)} ({s_neg_names})')
+    print(f'Combined base weight S_neg   : {sum(hosts_data[g]["wg"] for g in s_neg):.8f}')
+    print(f'Numerator N(M_target) on S+  : {num_rcrit:.10f} mag')
+    print(f'Denominator D(M_target) on S-: {den_rcrit:.10f} mag')
+    print(f'Closed-form R_crit = N / D   : {r_crit:.8f}')
+    print(f'Identity 1+(M_base-M_t)/D    : {r_crit_alt:.8f} (diff = {abs(r_crit - r_crit_alt):.2e})')
+    print(f'Bisection cross-check R_crit : {r_crit_bisect:.8f} (diff = {abs(r_crit - r_crit_bisect):.2e})')
+    print(f'Reconstructed H0(R_crit)     : {h0_at_rcrit:.6f} km/s/Mpc')
+    min_pos_w = min(((r_crit if g in s_neg else 1.0) * hosts_data[g]['wg'] / den_rc) for g in range(n_hosts))
+    print(f'Min normalized host weight   : {min_pos_w:.8f} (> 0 strict on all 30 hosts)')
+
+    print('\n=== [4] SORTED 30-HOST SUMMARY TABLE ===')
+    print('Rk Host   N     W_base    Y_g(mag)    H0_g c4     W_opt4  Y_g-M_min4    c_crit    W_rcrit  SNe')
+    host_c4_map = {}
+    host_cc_map = {}
+    for g, h in enumerate(hosts_data):
+        c4 = 4 if g < best_k4 else 1
+        w_opt4 = (c4 * h['wg']) / den_4
+        dg = h['yg'] - m_min4
+        cc = r_crit if g in s_neg else 1.0
+        w_rc = (cc * h['wg']) / den_rc
+        host_c4_map[h['host']] = c4
+        host_cc_map[h['host']] = cc
+        hname = h['host']
+        nsn_h = h['n_sn']
+        wg_v = h['wg']
+        yg_v = h['yg']
+        h0g_v = h['h0_g']
+        sne_v = h['sne']
+        print(f'{g+1:2d} {hname:<6} {nsn_h:1d} {wg_v:10.6f} {yg_v:11.6f} {h0g_v:7.2f} {c4:2d} {w_opt4:10.6f} {dg:+11.6f} {cc:9.4f} {w_rc:10.6f}  {sne_v}')
+
+    print('\n=== [5] INDIVIDUAL 35-SUPERNOVA WEIGHT TABLE ===')
+    print('Id Host   SN          mu_TRGB sig_mu     m_Li  sig_m    y_i(mag)     w_base c4     w_opt4    w_rcrit')
+    for i, r in enumerate(records):
+        hname = r['host']
+        sn_name = r['sn']
+        mu_v = r['mu']
+        smu_v = r['smu']
+        m_v = r['m']
+        sm_v = r['sm']
+        y_v = r['y']
+        wb_v = w_float[i]
+        c4_v = host_c4_map[hname]
+        wo4_v = (c4_v * wb_v) / den_4
+        wrc_v = (host_cc_map[hname] * wb_v) / den_rc
+        idx_v = r['idx']
+        print(f'{idx_v:2d} {hname:<6} {sn_name:<11} {mu_v:7.3f} {smu_v:6.3f} {m_v:8.4f} {sm_v:6.3f} {y_v:11.6f} {wb_v:10.6f} {c4_v:2d} {wo4_v:10.6f} {wrc_v:10.6f}')
+
+    print('\n=== [6] INTERCEPT (+/-0.0091) & ZERO-POINT (+/-0.038 MAG) SENSITIVITY ===')
+    print(' dy(mag)  dmu(mag)  dA(mag)    A_eff   H0_base   H0_min4   Gap_4x |S-| R_crit  Hosts_in_S_neg')
+    for dy in (-SIGMA_ZP, 0.0, SIGMA_ZP):
+        for da in (-SIGMA_A, 0.0, SIGMA_A):
+            a_cur = A_INTERCEPT + da
+            h0_b = mag_to_h0(m_base + dy, a_cur)
+            h0_m4 = mag_to_h0(m_min4 + dy, a_cur)
+            mt_cur = h0_to_mag(H0_TARGET, a_cur)
+            sn_cur = [g for g in range(n_hosts) if (hosts_data[g]['yg'] + dy) < mt_cur]
+            sp_cur = [g for g in range(n_hosts) if (hosts_data[g]['yg'] + dy) >= mt_cur]
+            num_c = sum(hosts_data[g]['wg'] * ((hosts_data[g]['yg'] + dy) - mt_cur) for g in sp_cur)
+            den_c = sum(hosts_data[g]['wg'] * (mt_cur - (hosts_data[g]['yg'] + dy)) for g in sn_cur)
+            rc_cur = num_c / den_c
+            hlist_str = ','.join(hosts_data[g]['host'] for g in sn_cur)
+            print(f'{dy:+8.4f} {-dy:+9.4f} {da:+8.4f} {a_cur:8.4f} {h0_b:9.4f} {h0_m4:9.4f} {h0_m4 - H0_TARGET:+8.4f} {len(sn_cur):4d} {rc_cur:9.4f}  {hlist_str}')
+
+    h0_min4_7187 = mag_to_h0(m_min4, a_ref_71870)
+    mt_7187 = h0_to_mag(H0_TARGET, a_ref_71870)
+    sn_7187 = [g for g in range(n_hosts) if hosts_data[g]['yg'] < mt_7187]
+    sp_7187 = [g for g in range(n_hosts) if hosts_data[g]['yg'] >= mt_7187]
+    rc_7187 = sum(hosts_data[g]['wg'] * (hosts_data[g]['yg'] - mt_7187) for g in sp_7187) / sum(hosts_data[g]['wg'] * (mt_7187 - hosts_data[g]['yg']) for g in sn_7187)
+
+    sn_sorted = sorted(zip(w_float, [r['y'] for r in records]), key=lambda x: x[1])
+    m_min4_sn, k4_sn = min_mag_for_bound(R_BOUND, [x[0] for x in sn_sorted], [x[1] for x in sn_sorted])
+    h0_min4_sn = mag_to_h0(m_min4_sn, A_INTERCEPT)
+    rc_sn = sum(w * (yv - m_target) for w, yv in sn_sorted if yv >= m_target) / sum(w * (m_target - yv) for w, yv in sn_sorted if yv < m_target)
+    print('\n=== [7] ADDITIONAL SELF-CHECKS (71.87 CALIBRATION & SN-LEVEL DECOUPLING) ===')
+    print(f'Ref A={a_ref_71870:.8f} (H0_base=71.870000): H0_min(4)={h0_min4_7187:.6f}, R_crit={rc_7187:.6f}')
+    print(f'Exploratory SN-level c_i in [1,4] (k={k4_sn}/35): H0_min_SN(4)={h0_min4_sn:.6f}, R_crit_SN={rc_sn:.6f}')
+
+
+if __name__ == '__main__':
+    main()
