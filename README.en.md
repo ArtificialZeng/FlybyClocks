@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[Two orbits at each discovery position](studies/ApsidalBranches/README.md) · The old clustering direction favors the reflected orbit for all four objects in a planar model. Motion-dependent selection remains open.
+
 [Two orbital predictions on four new objects](studies/ApsidalPrediction/README.md) · Both fixed directions score below a uniform circle. This retrospective check leaves survey selection unresolved.
 
 [The April fireball seen from two satellites](studies/FireballPointing/README.md) · Aligning one track to a fixed reference takes at least 179 µrad in this model. Sharing the error changes the conclusion.
