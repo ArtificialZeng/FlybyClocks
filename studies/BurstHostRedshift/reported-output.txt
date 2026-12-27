@@ -1,0 +1,63 @@
+=== [1] FROZEN INPUTS AND DUAL-CONVENTION BASELINE ===
+p1 = (-0.075, +0.676) arcsec, ||p1|| = 0.680147778 arcsec
+p2 = (-0.284, -0.474) arcsec, ||p2|| = 0.552568548 arcsec
+dt_seconds = 2525886.467 +/- 0.004 s -> [2525886.463, 2525886.471] s
+dt_days    = 29.2347971 d = 2525886.46944 s (diff = +0.00244 s)
+Mpc (IAU 2015) = 3.0856775815e+19 km | Mpc (tan 1'') = 3.0856775815e+19 km
+
+=== [2] SOLVER SELF-CHECKS AND GR03 BENCHMARK REPRODUCTION ===
+Self-check PASS: Jacobian_FD_err=1.11e-09, sym_err=6.94e-17, q->1_SIS_err=3.96e-10
+GR03 check: N_images=2, d1=38.859295 mas, d2=38.859295 mas, res=(3.8e-16,2.5e-16)
+GR03 dtau=0.140582495898 (|Fermat-WMK|=1.11e-16), |mu1/mu2|=2.681617810, H0=67.000000744
+
+=== [3] CERTIFIED GLOBAL UPPER BOUND (WMK + EXTERNAL FIELD) AT r = 50 MAS ===
+Exact WMK dtau_max(50 mas)     = 0.155178826298253 arcsec^2 (2*psi_gamma = 0.703839671106 rad)
+Certified WMK dtau_UB(50 mas)  = 0.155178827407283 arcsec^2 (1D B&B splits = 15000)
+Uncorrelated-shear loose bound = 0.159069195952220 arcsec^2 -> zS = 1.720832417 (correlation tightening = 0.051870750)
+zS_WMK_max (Seconds min 2525886.463 s, IAU Mpc) = 1.668961667020
+zS_WMK_max (Seconds mid 2525886.467 s, IAU Mpc) = 1.668961663844
+zS_WMK_max (Days table  29.2347971 d,  IAU Mpc) = 1.668961661908
+zS_WMK_max (Seconds min 2525886.463 s, tan Mpc) = 1.668961667004
+CERTIFIED GLOBAL UPPER BOUND   : zS < 1.66896200 (worst dt_UB = 2525886.459328 s < 2525886.463 s, Om splits = 300)
+CERTIFIED EXCLUSION FOR zS>=2  : max dt_UB(zS>=2) = 2221978.714288 s (25.717346 d) < 2525886.463 s (Om splits = 64)
+
+=== [4] CONSTRUCTIVE 2-IMAGE SIE LOWER BOUND AND LOW-zS FEASIBLE EXAMPLE ===
+Constructive 2-img SIE LB      : zS_LB = 1.668961666808 (N_images = 2)
+  q=0.742397992, phi=0.731969585 rad, b=0.578542960 arcsec, |mu1/mu2|=2.640000000
+  beta=(0.038184126009, 0.112029572461) arcsec
+
+||th1-p1||=49.999999990 mas, ||th2-p2||=49.999999990 mas, ||gamma||=0.02999999999
+  CERTIFIED GAP (zS_UB - zS_LB) = 3.331918477e-07 (< 0.001 target satisfied by >3 orders of magnitude)
+Interior low-zS 2-img example  : zS = 1.550000000 (zL=0.765, Om=0.275, H0=67.2, kap=-0.045, gam=0.028)
+  r_used=44.863817 mas < 50 mas, q=0.751752, phi=0.740321, b=0.578539, |mu1/mu2|=2.640000, N_images=2
+q=1 SIS+ext limit check (r=0)  : min_shear_required = 0.031381 > 0.03 (geometrically infeasible at r=0)
+Undecided (unexcludable) interval in zS in [1.5, 10] at r=50 mas: [1.500000, 1.668962]
+
+=== [5] REDSHIFT EXCLUSION ENVELOPE VS ASTROMETRIC ERROR RADIUS ===
+r_mas | dtau_WMK_max | zS_max(sec) | zS_max(day) | 2img_SIE_q | 2img_SIE_b | Status_in_[1.5,10]
+    0 | 0.089788385007 | 1.11289180 | 1.11289179 | 0.806980 | 0.596093 | ALL_[1.5,10]_EXCLUDED
+   10 | 0.102840842715 | 1.19137509 | 1.19137509 | 0.793089 | 0.592615 | ALL_[1.5,10]_EXCLUDED
+   25 | 0.122444544953 | 1.33338796 | 1.33338796 | 0.773236 | 0.587390 | ALL_[1.5,10]_EXCLUDED
+   40 | 0.142076377470 | 1.51566050 | 1.51566050 | 0.754431 | 0.582114 | zS>=2_EXCLUDED_(undec:[1.5,1.5157])
+   50 | 0.155178826298 | 1.66896167 | 1.66896166 | 0.742398 | 0.578543 | zS>=2_EXCLUDED_(undec:[1.5,1.6690])
+   60 | 0.168292181351 | 1.85813996 | 1.85813996 | 0.730713 | 0.574913 | zS>=2_EXCLUDED_(undec:[1.5,1.8581])
+   75 | 0.187981309705 | 2.24254067 | 2.24254066 | 0.713733 | 0.569324 | zS>2.2425_EXCLUDED_(zS=2_allowed)
+  100 | 0.220842569779 | 3.44033270 | 3.44033267 | 0.686494 | 0.559500 | zS>3.4403_EXCLUDED_(zS=2_allowed)
+Critical radii (dc=0): r_min(zS=1.5) = 38.859294 mas | r_crit(zS=2.0) = 66.224250 mas
+
+=== [6] MASS-CENTER TRANSLATION SENSITIVITY (r = 50 MAS) ===
+10 mas shift bound : dtau_max=0.167657685545, zS_max=1.847976647 < 2.0 (HOLDS! 2-img SIE q=0.730141)
+  worst shift dc   = (-1.2923, -9.9162) mas
+Min flip offset    : Delta_c_min = 17.047431 mas (PA = 187.4434 deg EoN, dc = (-2.2084, -16.9038) mas)
+  2-img SIE at flip: zS=2.000000000, q=0.721523, phi=0.713542, b=0.572400
+Alt optical center VLT_FORS2_IBESS (0.503,0.355): dtau_max=0.071255040, zS_max=1.018111644
+Alt optical center DESI_LS_DR10 (0.505,0.307): dtau_max=0.129979140, zS_max=1.397745761
+
+=== [7] DEGENERACY FLIP THRESHOLDS AT r = 50 MAS FOR zS = 2.0 ===
+Mass-sheet flip kappa_flip   = -0.201723 (requires void deeper than -0.05 by 0.1517)
+Ext-shear flip gamma_flip    = 0.110386 (requires shear 3.68x model max 0.03)
+Lens-z threshold zL_min(1.5) = 0.732577 | zL_flip(2.0) = 0.829293 (> 0.769 upper bound)
+Slope-degeneracy EPP at zS=2 : beta_pot=0.879288 (gamma_3D=2.120712), q_pot=0.896273, phi=0.719703, A=0.657647
+  EPP verification           : zS=2.000000000, |mu1/mu2|=2.640000, src_mismatch=7.95e-16
+
+FINAL VERDICT: SUPPORTED
