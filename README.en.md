@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[Replaying Earth’s fastest months](studies/RotationRecords/README.md) · Through January 1, 2030, midnight UT1−UTC peaks at +0.311 s when calendar months and lengths match. Matching only length gives +1.007 s. Both scenarios replay historical data.
+
 [ELQUI13 from just six nights](studies/Elqui13SixNights/README.md) · A fit to 17 positions oscillates ahead of Jupiter. One crossing example fails the fit. Other solutions remain possible.
 
 [ELQUI13 and Jupiter](studies/Elqui13Libration/README.md) · If the linkage holds, 13 simulated paths oscillate near 60° ahead of Jupiter. The exported script has a digest mismatch. Classification is provisional.
