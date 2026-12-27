@@ -4,6 +4,10 @@
 
 ## What the observations can establish
 
+[A joint lens example](studies/BurstLensJoint/README.md) · A model fits both the delay and brightness order. A common origin remains unconfirmed.
+
+[Chandra count thresholds](studies/ChandraCountBounds/README.md) · The conditional test is ready for comparison. Observations and calibration are pending.
+
 [A position test for two gamma-ray bursts](studies/BurstLensGeometry/README.md) · If future positions stay within 10 mas of the adopted vectors, the specified isothermal family falls short of the delay. Current uncertainties are larger.
 
 [Four Rubin orbits](studies/RubinApsides/README.md) · The 126° prediction changes sign for the two highest perihelia. Sample selection remains open.

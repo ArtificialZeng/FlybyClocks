@@ -4,6 +4,10 @@
 
 ## 新研究 · 从观测到结论
 
+[双像反例](studies/BurstLensJoint/README.zh-CN.md) · 同一模型可匹配时延和亮度顺序。两次伽马暴是否同源仍未确定。
+
+[钱德拉计数判据](studies/ChandraCountBounds/README.zh-CN.md) · 已计算观测前的条件门槛。仍待观测与响应标定。
+
 [伽马暴双像定位检验](studies/BurstLensGeometry/README.zh-CN.md) · 若未来定位将两个相对位置都锁定在 10 毫角秒以内，指定等温模型的时延将不足。现有定位尚未满足条件。
 
 [四颗鲁宾天体与轨道预测](studies/RubinApsides/README.zh-CN.md) · 只保留近日点最远的两颗后，126° 预测的得分转正。样本选择仍待检验。

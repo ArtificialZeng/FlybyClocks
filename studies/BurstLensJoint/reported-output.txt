@@ -1,0 +1,93 @@
+GR03 VERIFICATION SUITE - STANDALONE DETERMINISTIC EXECUTION
+Baseline p1=(-0.075, 0.676) arcsec, |p1|=0.6801477781 arcsec
+Baseline p2=(-0.284, -0.474) arcsec, |p2|=0.5525685478 arcsec
+Cosmology scale S_min=8295716.6912844684 s/arcsec^2, S_max=17967290.1588615738 s/arcsec^2
+Allowed geometric dtau interval: [0.140582494113850, 0.304480801960572] arcsec^2
+Self-check grad err=2.087e-11, Poisson err=8.695e-08, q->1 limit err=3.775e-12
+=== PRIMARY WITNESS W1 (DEEP-INTERIOR EXACT-DECIMAL SIE + KAPPA + SHEAR) ===
+Inputs: q=0.7600000000, phi_rad=0.780000000000 (PA_EofN=45.30929198 deg), b=0.561600000000 arcsec
+Scale conversions: theta_E_KSB_lenstronomy=0.6441993807 arcsec, b_major_glafic=0.7389473684 arcsec, sigma_v_KSB=234.0593 km/s
+External fields: kappa=-0.0100000000, gamma1=0.012200000000, gamma2=0.008700000000, |gamma|=0.014984325143
+Source beta (lens-centered arcsec): (0.0385000000000000, 0.1196000000000000)
+Image 1 lens-centered theta1: (-0.0815244494225846, 0.7408172289306331), sky: (0.3724755505774154, 1.0338172289306331), ||theta1-p1||=65.14477421 mas
+Image 2 lens-centered theta2: (-0.2411432171348844, -0.4250395603621920), sky: (0.2128567828651156, -0.1320395603621921), ||theta2-p2||=65.06787600 mas
+Jacobian A1=[[+0.1839873816, -0.0982573470], [-0.0982573470, +1.0123445146]], eigs=(0.1724919048, 1.0238399914)
+Jacobian A2=[[-0.1165281829, +0.6235062886], [+0.6235062886, +0.6635221908]], eigs=(-0.4619482614, 1.0089422693)
+detA1=0.1766041103, trA1=1.1963318962, mu1=+5.6623823663 | detA2=-0.4660791272, trA2=0.5469940079, mu2=-2.1455584293
+Magnification ratio |mu1/mu2|=2.6391182310 | Lens-eq residuals: res1=6.974e-17, res2=6.397e-17
+Fermat dtau_direct=0.163884142099395, dtau_WMK=0.163884142099395, diff=5.551e-17
+Cosmology: Om=0.3000, zL=0.735000, zS=1.520000, H0 bracket [70.2340, 70.2350] -> dt [2525882.051856, 2525918.015664] s
+Locked H0_star=70.234877232161608 km/s/Mpc -> back-substituted dt=2525886.467000000 s (residual=-4.657e-10 s)
+Short 7-decimal H0=70.2348772 -> dt=2525886.468157 s (offset=+0.001157 s within +/-0.004 s: True)
+Global image-count proof: r_in=0.24027'', r_out=1.08793'', quadtree_boxes=58, max_local_Lip=0.0131<1, winding=(1,1) -> N_img=2
+W1 alternate lock at exact H0=70.0, Om=0.30, zL=0.735: zS bracket [1.5250, 1.5260] -> zS_star=1.525587744975808
+=== SECONDARY WITNESS W2 (PURE SIE: KAPPA=0, GAMMA=0) ===
+Inputs: q=0.8265000000, phi_rad=0.943200000000 (PA_EofN=35.95862076 deg), b=0.594700000000 arcsec
+Scale conversions: theta_E_KSB_lenstronomy=0.6541487405 arcsec, b_major_glafic=0.7195402299 arcsec, sigma_v_KSB=236.7989 km/s
+External fields: kappa=0.0000000000, gamma1=0.000000000000, gamma2=0.000000000000, |gamma|=0.000000000000
+Source beta (lens-centered arcsec): (0.0285270000000000, 0.1180170000000000)
+Image 1 lens-centered theta1: (-0.0843020979245991, 0.7604980857234478), sky: (0.3696979020754009, 1.0534980857234477), ||theta1-p1||=85.00856143 mas
+Image 2 lens-centered theta2: (-0.1990005625327383, -0.4740135958644664), sky: (0.2549994374672617, -0.1810135958644664), ||theta2-p2||=84.99943855 mas
+Jacobian A1=[[+0.1554827111, -0.0936157244], [-0.0936157244, +0.9896225880]], eigs=(0.1451052991, 1.0000000000)
+Jacobian A2=[[-0.1758081698, +0.4936282192], [+0.4936282192, +0.7927648191]], eigs=(-0.3830433507, 1.0000000000)
+detA1=0.1451052991, trA1=1.1451052991, mu1=+6.8915470793 | detA2=-0.3830433507, trA2=0.6169566493, mu2=-2.6106705626
+Magnification ratio |mu1/mu2|=2.6397612851 | Lens-eq residuals: res1=8.276e-17, res2=9.721e-17
+Fermat dtau_direct=0.160587034575405, dtau_WMK=0.160587034575405, diff=8.327e-17
+Cosmology: Om=0.3000, zL=0.740000, zS=1.520000, H0 bracket [69.7480, 69.7490] -> dt [2525883.643436, 2525919.857860] s
+Locked H0_star=69.748922031027746 km/s/Mpc -> back-substituted dt=2525886.467000001 s (residual=+4.657e-10 s)
+Short 7-decimal H0=69.7489220 -> dt=2525886.468124 s (offset=+0.001124 s within +/-0.004 s: True)
+Global image-count proof: r_in=0.25689'', r_out=1.09447'', quadtree_boxes=70, max_local_Lip=0.0135<1, winding=(1,1) -> N_img=2
+=== TERTIARY WITNESS W3 (THRESHOLD WITNESS AT r = 38.8592950 mas) ===
+Inputs: q=0.7553000000, phi_rad=0.741943697549 (PA_EofN=47.48975749 deg), b=0.582658147491 arcsec
+Scale conversions: theta_E_KSB_lenstronomy=0.6704309907 arcsec, b_major_glafic=0.7714261187 arcsec, sigma_v_KSB=245.4388 km/s
+External fields: kappa=-0.0500000000, gamma1=0.022161499732, gamma2=0.020220482774, |gamma|=0.029999999900
+Source beta (lens-centered arcsec): (0.0359132380541797, 0.1012041006680076)
+Image 1 lens-centered theta1: (-0.0798474800117721, 0.7145557615076202), sky: (0.3741525199882279, 1.0075557615076203), ||theta1-p1||=38.85929500 mas
+Image 2 lens-centered theta2: (-0.2648981285110357, -0.4401597382764832), sky: (0.1891018714889643, -0.1471597382764832), ||theta2-p2||=38.85929500 mas
+Jacobian A1=[[+0.1600394114, -0.1171920197], [-0.1171920197, +1.0613254905]], eigs=(0.1450504948, 1.0763144070)
+Jacobian A2=[[-0.0426900623, +0.6240479227], [+0.6240479227, +0.6844261391]], eigs=(-0.4013578975, 1.0430939742)
+detA1=0.1561199373, trA1=1.2213649019, mu1=+6.4053318059 | detA2=-0.4186540044, trA2=0.6417360768, mu2=-2.3886072737
+Magnification ratio |mu1/mu2|=2.6816178098 | Lens-eq residuals: res1=0.000e+00, res2=7.850e-17
+Fermat dtau_direct=0.140582495897474, dtau_WMK=0.140582495897474, diff=2.220e-16
+Cosmology: Om=0.2700, zL=0.769000, zS=1.500000, H0 bracket [67.0000, 67.0010] -> dt [2525848.795811, 2525886.495047] s
+Locked H0_star=67.000000743953066 km/s/Mpc -> back-substituted dt=2525886.467000000 s (residual=+0.000e+00 s)
+Short 7-decimal H0=67.0000007 -> dt=2525886.468657 s (offset=+0.001657 s within +/-0.004 s: True)
+Global image-count proof: r_in=0.24755'', r_out=1.07939'', quadtree_boxes=73, max_local_Lip=0.0176<1, winding=(1,1) -> N_img=2
+GR01 inverted-branch reproduction at r=38.8592950 mas (q=0.70, phi_minus=15.0468 deg): b=0.530511, |mu1/mu2|=0.50785
+q=1 (SIS) 100-mas global exclusion certified=True (depth=4): sup_dtau_q1 <= 0.1405793523 < 0.1405824941
+=== SIS (EXACT q=1.0 LIMIT) FEASIBLE 2-IMAGE WITNESS AT r = 136.197 mas ===
+Inputs: q=1.0000000000, phi_rad=0.000000000000 (PA_EofN=90.00000000 deg), b=0.595257693500 arcsec
+Scale conversions: theta_E_KSB_lenstronomy=0.5952576935 arcsec, b_major_glafic=0.5952576935 arcsec, sigma_v_KSB=231.2696 km/s
+External fields: kappa=0.0999999999, gamma1=0.013430810593, gamma2=-0.026715976285, |gamma|=0.029902007659
+Source beta (lens-centered arcsec): (0.0234564283296163, 0.1055624190812606)
+Image 1 lens-centered theta1: (0.0271932134043528, 0.7660338426839105), sky: (0.4811932134043528, 1.0590338426839105), ||theta1-p1||=136.19671690 mas
+Image 2 lens-centered theta2: (-0.1511989444744689, -0.5042229274830150), sky: (0.3028010555255311, -0.2112229274830150), ||theta2-p2||=136.19671690 mas
+Jacobian A1=[[+0.1109712307, +0.0542487035], [+0.0542487035, +0.9124534344]], eigs=(0.1073160510, 0.9161086141)
+Jacobian A2=[[-0.1509376888, +0.3378282569], [+0.3378282569, +0.8201390426]], eigs=(-0.2569020160, 0.9261033698)
+detA1=0.0983131587, trA1=1.0234246651, mu1=+10.1715783827 | detA2=-0.2379178227, trA2=0.6692013537, mu2=-4.2031319406
+Magnification ratio |mu1/mu2|=2.4199997827 | Lens-eq residuals: res1=0.000e+00, res2=1.735e-17
+Fermat dtau_direct=0.140602072049337, dtau_WMK=0.140602072049337, diff=5.551e-17
+Cosmology: Om=0.2700, zL=0.769000, zS=1.500000, H0 bracket [67.0090, 67.0100] -> dt [2525861.231234, 2525898.925592] s
+Locked H0_star=67.009330512791223 km/s/Mpc -> back-substituted dt=2525886.467000001 s (residual=+9.313e-10 s)
+Short 7-decimal H0=67.0093305 -> dt=2525886.467482 s (offset=+0.000482 s within +/-0.004 s: True)
+Global image-count proof: r_in=0.26178'', r_out=0.86587'', quadtree_boxes=68, max_local_Lip=0.0134<1, winding=(1,1) -> N_img=2
+Minimum radius lower bound certified=True at r_LB=38.8592935 mas (depth=16): sup_dtau <= 0.1405824941138435 < 0.1405824941138504
+Tight global r_min bracket: [38.8592935, 38.8592950] mas (width=1.50 nano-arcsec)
+=== SENSITIVITY WITNESS: IMAGE-1-ONLY MOVABLE (r2 = 0, r1 = 66.2550 mas) ===
+Inputs: q=0.7700000000, phi_rad=0.735761829398 (PA_EofN=47.84395245 deg), b=0.617660809975 arcsec
+Scale conversions: theta_E_KSB_lenstronomy=0.7038898196 arcsec, b_major_glafic=0.8021568961 arcsec, sigma_v_KSB=251.4887 km/s
+External fields: kappa=-0.0500000000, gamma1=0.021380827667, gamma2=0.021044101508, |gamma|=0.029999900000
+Source beta (lens-centered arcsec): (0.0338898374603759, 0.0961412391642912)
+Image 1 lens-centered theta1: (-0.0833646874946000, 0.7417248585248966), sky: (0.3706353125053999, 1.0347248585248965), ||theta1-p1||=66.25500000 mas
+Image 2 lens-centered theta2: (-0.2839999999987222, -0.4739999999997491), sky: (0.1700000000012778, -0.1809999999997491), ||theta2-p2||=0.00000000 mas
+Jacobian A1=[[+0.1479612187, -0.1200238974], [-0.1200238974, +1.0602561907]], eigs=(0.1324348078, 1.0757826015)
+Jacobian A2=[[-0.0098364753, +0.6011529532], [+0.6011529532, +0.6985876557]], eigs=(-0.3533715420, 1.0421227224)
+detA1=0.1424710621, trA1=1.2082174094, mu1=+7.0189692217 | detA2=-0.3682565134, trA2=0.6887511803, mu2=-2.7154984737
+Magnification ratio |mu1/mu2|=2.5847811330 | Lens-eq residuals: res1=0.000e+00, res2=9.714e-17
+Fermat dtau_direct=0.140582625516102, dtau_WMK=0.140582625516102, diff=2.776e-17
+Cosmology: Om=0.2700, zL=0.769000, zS=1.500000, H0 bracket [67.0000, 67.0010] -> dt [2525851.124672, 2525888.823942] s
+Locked H0_star=67.000062518700702 km/s/Mpc -> back-substituted dt=2525886.467000000 s (residual=-4.657e-10 s)
+Short 7-decimal H0=67.0000625 -> dt=2525886.467705 s (offset=+0.000705 s within +/-0.004 s: True)
+Global image-count proof: r_in=0.26600'', r_out=1.12083'', quadtree_boxes=76, max_local_Lip=0.0183<1, winding=(1,1) -> N_img=2
+Centroid-shift witness (r1=r2=0, ||dc||=40.8970 mas): dtau=0.140582801841, |mu1/mu2|=2.646209, shared-beta diff=4.047e-13
+ALL DETERMINISTIC ASSERTIONS PASSED: VERDICT = REFUTED
