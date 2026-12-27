@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[星系年龄的共同标定误差](studies/GalaxyAgeCalibration/README.zh-CN.md) · 公开表格重建的年龄中位数约为 25.8 亿年，未复现原文的 4.7σ。共同误差为 0.10 dex 时，两种重建均高于 3σ。
+
 [两份类星体星表的剩余信号同向吗？](studies/QuasarDipoleDirections/README.zh-CN.md) · 扣除运动信号后，两组基准剩余偶极方向相差 151.58°。此处只比较中心值。
 
 [哪座韦布星系显得过老？](studies/GalaxyAgeCeilings/README.zh-CN.md) · 对比 21 个目标，两种拟合各有一个年龄区间完全超过重子年龄上界，指向不同星系。
