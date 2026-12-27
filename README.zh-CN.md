@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[伽马暴双像定位检验](studies/BurstLensGeometry/README.zh-CN.md) · 若未来定位将两个相对位置都锁定在 10 毫角秒以内，指定等温模型的时延将不足。现有定位尚未满足条件。
+
 [四颗鲁宾天体与轨道预测](studies/RubinApsides/README.zh-CN.md) · 只保留近日点最远的两颗后，126° 预测的得分转正。样本选择仍待检验。
 
 [等待观测 · 钱德拉 33685](studies/Chandra33685/README.zh-CN.md) · 预先规定怎样用晚期光子数检验早期常亮源占比。
