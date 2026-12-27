@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[ELQUI13 的共轨检验](studies/Elqui13Libration/README.zh-CN.md) · 若档案位置属于同一天体，13 条模拟轨道都在木星前方 60° 附近往返。程序导出摘要不符，分类待核。
+
 [伽马暴宿主的红移检验](studies/BurstHostRedshift/README.zh-CN.md) · 若两像相对固定质量中心均落在各自 50 毫角秒圆盘内，给定等温模型的源红移上限约为 1.669。目前定位精度不足。
 
 [双像反例](studies/BurstLensJoint/README.zh-CN.md) · 同一模型可匹配时延和亮度顺序。两次伽马暴是否同源仍未确定。
