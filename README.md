@@ -4,6 +4,10 @@
 
 ## What the observations can establish
 
+[Two orbital predictions on four new objects](studies/ApsidalPrediction/README.md) · Both fixed directions score below a uniform circle. This retrospective check leaves survey selection unresolved.
+
+[The April fireball seen from two satellites](studies/FireballPointing/README.md) · Aligning one track to a fixed reference takes at least 179 µrad in this model. Sharing the error changes the conclusion.
+
 [A shared error in 21 galaxy ages](studies/GalaxyAgeCalibration/README.md) · The reconstruction recovers a median of 2.58 billion years and misses the published 4.7σ. Both reconstructed scores remain above 3σ with a shared 0.10 dex error.
 
 [Do the quasar catalogues agree?](studies/QuasarDipoleDirections/README.md) · After subtracting the expected motion signal, the two baseline directions are 151.58° apart. The calculation uses central estimates only.

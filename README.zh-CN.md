@@ -4,6 +4,10 @@
 
 ## 新研究 · 从观测到结论
 
+[四个新增天体与两个轨道方向](studies/ApsidalPrediction/README.zh-CN.md) · 两个固定方向在新成员上的得分都低于圆周均匀分布。此项回顾检验未校正巡天选择。
+
+[两颗卫星眼中的四月火球](studies/FireballPointing/README.zh-CN.md) · 固定一条轨迹时，对齐至少需改动约 179 微弧度。若两条轨迹均分误差，结果改变。
+
 [星系年龄的共同标定误差](studies/GalaxyAgeCalibration/README.zh-CN.md) · 公开表格重建的年龄中位数约为 25.8 亿年，未复现原文的 4.7σ。共同误差为 0.10 dex 时，两种重建均高于 3σ。
 
 [两份类星体星表的剩余信号同向吗？](studies/QuasarDipoleDirections/README.zh-CN.md) · 扣除运动信号后，两组基准剩余偶极方向相差 151.58°。此处只比较中心值。
