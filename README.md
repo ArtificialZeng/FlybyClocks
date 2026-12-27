@@ -2,6 +2,14 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## What the observations can establish
+
+[A straight-line test for K2-18 b](studies/K218bSpectralShape/README.md) · **Preliminary.** In one JWST transit, all three reductions retained curvature after any adjacent pair of channels was dropped. The shape alone cannot identify a molecule.
+
+[How sensitive is the 2024 YR4 lunar exclusion to shared bias?](studies/YR4CommonBias/README.md) · In a fixed linear model, a shared 50 milliarcsecond offset moves the target coordinate by at most **2,036.47 km** against a nominal gap of 20,110 km.
+
+[What can the DESI joint distance region exclude?](studies/DESIJointRegion/README.md) · The reported 95% joint region contains a never-accelerating flat expansion history **in all seven tests**. This limits what this particular region can exclude.
+
 ## Carbon sources in AMORE6-B
 
 [Can pair-instability supernovae supply all the carbon?](studies/AMORE6Carbon/README.md) · No mixture of 36 models reaches the provisional C/O floor if each explosion retains carbon and oxygen equally. The C IV signal remains tentative.

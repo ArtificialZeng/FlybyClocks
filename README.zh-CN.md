@@ -2,6 +2,14 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 新研究 · 从观测到结论
+
+[K2-18 b 光谱能用直线解释吗？](studies/K218bSpectralShape/README.zh-CN.md) · **初步结果。** 同一次韦布凌日的三套处理结果中，任意去掉一对相邻通道后仍保留非线性。仅凭形状无法识别分子。
+
+[八次定位共同偏移，会改变 2024 YR4 撞月排除吗？](studies/YR4CommonBias/README.zh-CN.md) · 固定线性模型中，50 毫角秒的共同偏移最多移动靶面坐标 **2,036.47 千米**，原先到边界的间隔为 20,110 千米。
+
+[DESI 联合距离区域能排除什么？](studies/DESIJointRegion/README.zh-CN.md) · 在完整数据和六次整组删除的 **七种检验** 中，报告都给出了落在联合 95% 区域内的平坦、从未加速的膨胀史。
+
 ## AMORE6-B 的碳来源
 
 [对不稳定超新星能提供全部碳吗？](studies/AMORE6Carbon/README.zh-CN.md) · 如果暂定的碳氧比下限成立，每次爆炸中的碳氧又按相同比例保留，那么 36 个模型任意混合也无法提供全部碳。C IV 谱线仍待确认。

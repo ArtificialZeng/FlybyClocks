@@ -1,0 +1,56 @@
+=== 1. INPUT SHA256 & PREPROCESSING VERIFICATION ===
+desi.txt SHA256 : 9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585 (VERIFIED)
+desi.cov SHA256 : 252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509 (VERIFIED)
+Redshift bins   : [0.51, 0.706, 0.934, 1.321, 1.484, 2.33]
+chi2_0.95(df=12): 21.02606982
+chi2_0.95(df=10): 18.30703805
+
+=== 2. PRIMARY CONVENTION A (COBAYA GAUSSIAN BAO FILES) ===
+FULL 12D | D2_inf=11.4670670916 | Dual_LB=11.4670670916 | D2_wit=11.4731463053 | chi2_95=21.026070 | in_95=True | quad_err=7.11e-15
+Drop 0 (LRG1      z=0.510) | D2_inf=11.4579429082 | Dual_LB=11.4579429082 | D2_wit=11.4620036254 | chi2_95=18.307038 | in_95=True | quad_err=7.11e-15
+Drop 1 (LRG2      z=0.706) | D2_inf= 8.3789244086 | Dual_LB= 8.3789244086 | D2_wit= 8.3818032328 | chi2_95=18.307038 | in_95=True | quad_err=0.00e+00
+Drop 2 (LRG3+ELG1 z=0.934) | D2_inf= 2.1946834739 | Dual_LB= 2.1946834739 | D2_wit= 2.1950986819 | chi2_95=18.307038 | in_95=True | quad_err=7.11e-15
+Drop 3 (ELG2      z=1.321) | D2_inf=11.1422550624 | Dual_LB=11.1422550624 | D2_wit=11.1483865555 | chi2_95=18.307038 | in_95=True | quad_err=0.00e+00
+Drop 4 (QSO       z=1.484) | D2_inf=10.9668296941 | Dual_LB=10.9668296941 | D2_wit=10.9729698680 | chi2_95=18.307038 | in_95=True | quad_err=3.55e-15
+Drop 5 (Lya       z=2.330) | D2_inf=11.4670670916 | Dual_LB=11.4670670916 | D2_wit=11.4731463053 | chi2_95=18.307038 | in_95=True | quad_err=7.11e-15
+
+=== 3. SECONDARY CONVENTION B (ARXIV:2503.14738 TABLE IV ROUNDED) ===
+FULL 12D | D2_inf=12.1861751722 | Dual_LB=12.1861751722 | D2_wit=12.1927214928 | chi2_95=21.026070 | in_95=True
+Drop 0 (LRG1      z=0.510) | D2_inf=12.1620084959 | Dual_LB=12.1620084959 | D2_wit=12.1663475939 | chi2_95=18.307038 | in_95=True
+Drop 1 (LRG2      z=0.706) | D2_inf= 8.7979299376 | Dual_LB= 8.7979299376 | D2_wit= 8.8009807010 | chi2_95=18.307038 | in_95=True
+Drop 2 (LRG3+ELG1 z=0.934) | D2_inf= 2.2452157296 | Dual_LB= 2.2452157296 | D2_wit= 2.2456263974 | chi2_95=18.307038 | in_95=True
+Drop 3 (ELG2      z=1.321) | D2_inf=11.8174976778 | Dual_LB=11.8174976778 | D2_wit=11.8240656472 | chi2_95=18.307038 | in_95=True
+Drop 4 (QSO       z=1.484) | D2_inf=11.6931241672 | Dual_LB=11.6931241672 | D2_wit=11.6997374774 | chi2_95=18.307038 | in_95=True
+Drop 5 (Lya       z=2.330) | D2_inf=12.1861751722 | Dual_LB=12.1861751722 | D2_wit=12.1927214928 | chi2_95=18.307038 | in_95=True
+
+=== 4. STRONGEST COUNTEREXAMPLE WITNESS (DROP BIN 2: LRG3+ELG1 z=0.934) ===
+Drop z=0.934 closure D2_inf = 2.1946834739, witness D2_wit = 2.1950986819
+Dual certificate lambda*    = [0.808759, 0.056766, 0.671593, 0.31775, 0.144041, 0.072583, 0.0, 0.0, 0.0, 0.0]
+z=0.510 (LRG1     ): DM_wit= 13.5374971 (pull=-0.2975s), DH_wit= 21.7544107 (pull=-0.2531s), u_wit= 32.8491601
+z=0.706 (LRG2     ): DM_wit= 17.5464555 (pull=+1.0880s), DH_wit= 19.2549590 (pull=-0.6002s), u_wit= 32.8489601
+z=1.321 (ELG2     ): DM_wit= 27.6588679 (pull=+0.1787s), DH_wit= 14.1528479 (pull=-0.1032s), u_wit= 32.8487601
+z=1.484 (QSO      ): DM_wit= 29.8883734 (pull=-0.8166s), DH_wit= 13.0257783 (pull=+0.4030s), u_wit= 32.3560334
+z=2.330 (Lya      ): DM_wit= 38.9889740 (pull=+0.0000s), DH_wit=  8.6315457 (pull=+0.0000s), u_wit= 28.7430471
+Explicit continuous piecewise-linear u(x) segments (x_L, x_R) -> (u_L, u_R):
+(0.00000000, 0.41210965) : u(x) 32.84936008 -> 32.84916008 (slope=-0.000485)
+(0.41210965, 0.47313055) : u(x) 32.84916008 -> 32.84906008 (slope=-0.001639)
+(0.47313055, 0.53415145) : u(x) 32.84906008 -> 32.84896008 (slope=-0.001639)
+(0.53415145, 0.68807479) : u(x) 32.84896008 -> 32.84886008 (slope=-0.000650)
+(0.68807479, 0.84199813) : u(x) 32.84886008 -> 32.84876008 (slope=-0.000650)
+(0.84199813, 0.90985639) : u(x) 32.84876008 -> 32.84866008 (slope=-0.001474)
+(0.90985639, 0.90987016) : u(x) 32.84866008 -> 32.35603342 (slope=-35762.930431)
+(0.90987016, 1.09695971) : u(x) 32.35603342 -> 31.04924643 (slope=-6.984821)
+(1.09695971, 1.20297230) : u(x) 31.04924643 -> 28.74304710 (slope=-21.754012)
+
+=== 5. BENCHMARKS & SPATIAL CURVATURE 95% BOUNDARIES (CONVENTION A) ===
+Pure coasting (q=0, 12D)         : u0=32.387409, D2=185.945112
+Einstein-de Sitter (q=1/2, 12D)  : u0=41.403749, D2=1086.610082
+Curvature FULL 12D        : min_D2=10.1895 at kappa=-8.357742e-05, 95% kappa interval=(-2.602921e-04, +1.831078e-04)
+Curvature Drop 0 (z=0.510): min_D2= 9.9858 at kappa=-9.134928e-05, 95% kappa interval=(-2.526981e-04, +1.559503e-04)
+Curvature Drop 1 (z=0.706): min_D2= 6.7831 at kappa=-9.699666e-05, 95% kappa interval=(-2.816000e-04, +1.838313e-04)
+Curvature Drop 2 (z=0.934): min_D2= 2.1871 at kappa=-9.559159e-06, 95% kappa interval=(-2.660863e-04, +3.274030e-04)
+Curvature Drop 3 (z=1.321): min_D2=10.1393 at kappa=-8.303972e-05, 95% kappa interval=(-2.518758e-04, +1.915645e-04)
+Curvature Drop 4 (z=1.484): min_D2= 9.0274 at kappa=-1.000327e-04, 95% kappa interval=(-2.628927e-04, +1.601171e-04)
+Curvature Drop 5 (z=2.330): min_D2= 9.9512 at kappa=-1.177675e-04, 95% kappa interval=(-3.780162e-04, +1.664669e-04)
+
+FINAL VERDICT: REFUTED
