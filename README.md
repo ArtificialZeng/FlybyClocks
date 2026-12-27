@@ -4,6 +4,10 @@
 
 ## What the observations can establish
 
+[Four Rubin orbits](studies/RubinApsides/README.md) · The 126° prediction changes sign for the two highest perihelia. Sample selection remains open.
+
+[Pending observation · Chandra 33685](studies/Chandra33685/README.md) · A rule for using late counts to constrain steady emission near a candidate pair of lensed bursts.
+
 [The South Atlantic fireball and solar escape](studies/FireballEscape/README.md) · For one model, the reference frame changes the estimated angular threshold from 9.54 to 10.51 µrad. The origin remains open.
 
 [Two orbits at each discovery position](studies/ApsidalBranches/README.md) · The old clustering direction favors the reflected orbit for all four objects in a planar model. Motion-dependent selection remains open.

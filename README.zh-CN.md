@@ -4,6 +4,10 @@
 
 ## 新研究 · 从观测到结论
 
+[四颗鲁宾天体与轨道预测](studies/RubinApsides/README.zh-CN.md) · 只保留近日点最远的两颗后，126° 预测的得分转正。样本选择仍待检验。
+
+[等待观测 · 钱德拉 33685](studies/Chandra33685/README.zh-CN.md) · 预先规定怎样用晚期光子数检验早期常亮源占比。
+
 [南大西洋火球的逃逸边界](studies/FireballEscape/README.zh-CN.md) · 一套模拟轨迹的临界角差从约 9.54 变为 10.51 微弧度，取决于采用的坐标变换。真实来源仍未确定。
 
 [同一发现位置的两条轨道](studies/ApsidalBranches/README.zh-CN.md) · 固定发现位置后，旧聚集方向在四颗天体上都更偏好反射轨道。依赖速度的选择偏差仍待检验。

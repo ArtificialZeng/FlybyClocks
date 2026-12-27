@@ -1,0 +1,68 @@
+RESEARCH PX03 / 01 - OFFLINE VERIFICATION OUTPUT
+
+Excluded low-a object: 2026_EV140 (a = 45.20121 AU <= 160 AU)
+Excluded prior SCT26 additions: 2017_OF201, 2021_RR205, 2023_KQ14, 2024_FX26
+
+1. FROZEN BARYCENTRIC INPUTS AND DERIVED VARPI
+2025_LJ2 | a= 186.475890 AU | e=0.8047800 | q=36.403340 AU (q-a(1-e)=-4.83e-04) | varpi= 344.570400 deg
+2026_EH143 | a= 222.195920 AU | e=0.8465700 | q=34.091930 AU (q-a(1-e)=+4.10e-04) | varpi= 261.572000 deg
+2026_BT17 | a= 236.359752 AU | e=0.8212881 | q=42.240304 AU (q-a(1-e)=+1.78e-08) | varpi= 132.423143 deg
+2026_HZ21 | a= 484.576610 AU | e=0.9032918 | q=46.862528 AU (q-a(1-e)=-3.58e-06) | varpi= 232.340364 deg
+
+2. PRIMARY UNCONDITIONAL SCORES (k = 1.0, log I0(1) = 0.235914358507)
+(All_4 (a > 160 AU) | mu =  67.0 deg)
+2025_LJ2  : varpi-mu= -82.42960 deg | cos=+0.131744293 | contrib=-0.104170065
+2026_EH143: varpi-mu=-165.42800 deg | cos=-0.967832239 | contrib=-1.203746598
+2026_BT17 : varpi-mu= +65.42314 deg | cos=+0.415913505 | contrib=+0.179999146
+2026_HZ21 : varpi-mu=+165.34036 deg | cos=-0.967446281 | contrib=-1.203360640
+TOTAL SCORE = -2.331278156
+(All_4 (a > 160 AU) | mu = 126.0 deg)
+2025_LJ2  : varpi-mu=-141.42960 deg | cos=-0.781842675 | contrib=-1.017757034
+2026_EH143: varpi-mu=+135.57200 deg | cos=-0.714130674 | contrib=-0.950045033
+2026_BT17 : varpi-mu=  +6.42314 deg | cos=+0.993722814 | contrib=+0.757808456
+2026_HZ21 : varpi-mu=+106.34036 deg | cos=-0.281342807 | contrib=-0.517257166
+TOTAL SCORE = -1.727250777
+(High_q (q >= 40 AU) | mu =  67.0 deg)
+2026_BT17 : varpi-mu= +65.42314 deg | cos=+0.415913505 | contrib=+0.179999146
+2026_HZ21 : varpi-mu=+165.34036 deg | cos=-0.967446281 | contrib=-1.203360640
+TOTAL SCORE = -1.023361493
+(High_q (q >= 40 AU) | mu = 126.0 deg)
+2026_BT17 : varpi-mu=  +6.42314 deg | cos=+0.993722814 | contrib=+0.757808456
+2026_HZ21 : varpi-mu=+106.34036 deg | cos=-0.281342807 | contrib=-0.517257166
+TOTAL SCORE = +0.240551290
+
+FROZEN HYPOTHESIS VERDICT: REFUTED (any primary score >= 0 refutes joint hypothesis)
+
+1. POSITIVE CONCENTRATION k > 0 SIGN-CHANGE INTERVALS
+All_4 (a > 160 AU) | mu= 67.0 deg: mean_cos=-0.346905181 <= 0 -> S(k) < 0 for ALL k in (0, +inf); no sign change.
+All_4 (a > 160 AU) | mu=126.0 deg: mean_cos=-0.195898336 <= 0 -> S(k) < 0 for ALL k in (0, +inf); no sign change.
+High_q (q >= 40 AU) | mu= 67.0 deg: mean_cos=-0.275766388 <= 0 -> S(k) < 0 for ALL k in (0, +inf); no sign change.
+High_q (q >= 40 AU) | mu=126.0 deg: mean_cos=+0.356190003 > 0 -> k_max=0.763008325 (S_max=+0.262415214); S(k) > 0 on (0, 1.638423051), S(1.638423051) = 0, S(k) < 0 on (1.638423051, +inf).
+
+2. LEAVE-ONE-OUT SENSITIVITY (k = 1.0)
+All_4 (a > 160 AU) | mu= 67.0 deg -> drop 2025_LJ2:-2.227108, drop 2026_EH143:-1.127532, drop 2026_BT17:-2.511277, drop 2026_HZ21:-1.127918
+All_4 (a > 160 AU) | mu=126.0 deg -> drop 2025_LJ2:-0.709494, drop 2026_EH143:-0.777206, drop 2026_BT17:-2.485059, drop 2026_HZ21:-1.209994
+High_q (q >= 40 AU) | mu= 67.0 deg -> drop 2026_BT17:-1.203361, drop 2026_HZ21:+0.179999
+High_q (q >= 40 AU) | mu=126.0 deg -> drop 2026_BT17:-0.517257, drop 2026_HZ21:+0.757808
+
+3. INDEPENDENT VARPI PERTURBATION BOUNDS (+/-1 deg, +/-3 deg) AND CRITICAL ANGLE
+All_4 (a > 160 AU) | mu= 67.0 deg | +/-1 deg:(-2.373046, -2.289087) | +/-3 deg:(-2.455263, -2.203490) | crit_shift=+/-49.8461 deg
+All_4 (a > 160 AU) | mu=126.0 deg | +/-1 deg:(-1.768929, -1.685334) | +/-3 deg:(-1.851520, -1.600834) | crit_shift=+/-36.7838 deg
+High_q (q >= 40 AU) | mu= 67.0 deg | +/-1 deg:(-1.043566, -1.002989) | +/-3 deg:(-1.083445, -0.961766) | crit_shift=+/-46.8941 deg
+High_q (q >= 40 AU) | mu=126.0 deg | +/-1 deg:(+0.221743, +0.259143) | +/-3 deg:(+0.183498, +0.295652) | crit_shift=+/-12.1059 deg
+
+Parallel 1-opp MPEC 2026-U79 check for 2026_HZ21 (helio varpi = 231.080 deg):
+mu= 67.0 deg -> All_4=-2.325477496, High_q=-1.017560833
+mu=126.0 deg -> All_4=-1.706075449, High_q=+0.261726618
+
+1. CONDITIONAL 2D REFLECTION TEST AT mu = 126.0 deg, k = 1.0 (EARLIEST X05)
+2025_LJ2 | dt=-168.679 d | M= -1.88513 deg | nu=-28.29602 deg | r=38.4527 AU | varpi'=287.9784 deg | 2f/(f+f')=1.084348 | log_score=+0.080978563
+2026_EH143 | dt=+100.366 d | M= -1.92681 deg | nu=-40.27404 deg | r=38.2480 AU | varpi'=181.0239 deg | 2f/(f+f')=0.432598 | log_score=-0.837945730
+2026_BT17 | dt= -93.748 d | M= +1.58016 deg | nu=+27.26550 deg | r=44.4683 AU | varpi'=186.9541 deg | 2f/(f+f')=1.248775 | log_score=+0.222163167
+2026_HZ21 | dt= -48.729 d | M= +0.06560 deg | nu= +3.00780 deg | r=46.8932 AU | varpi'=238.3560 deg | 2f/(f+f')=1.049468 | log_score=+0.048283455
+CONDITIONAL TOTAL All_4  (GM_SSB, nominal) = -0.486520546 (LR = 0.614761712)
+CONDITIONAL TOTAL High_q (GM_SSB, nominal) = +0.270446621 (LR = 1.310549639)
+GM_Sun comparison: All_4=-0.486520316, High_q=+0.270451893
+TDB-UTC (+69.184s): All_4=-0.486520336, High_q=+0.270446713
+2026_BT17 epoch -365.0 d: BT17=+0.240341958, All_4=-0.468341754, High_q=+0.288625413
+2026_BT17 epoch +365.0 d: BT17=+0.203773338, All_4=-0.504910375, High_q=+0.252056792
