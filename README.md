@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[A shared error in 21 galaxy ages](studies/GalaxyAgeCalibration/README.md) · The reconstruction recovers a median of 2.58 billion years and misses the published 4.7σ. Both reconstructed scores remain above 3σ with a shared 0.10 dex error.
+
 [Do the quasar catalogues agree?](studies/QuasarDipoleDirections/README.md) · After subtracting the expected motion signal, the two baseline directions are 151.58° apart. The calculation uses central estimates only.
 
 [Which JWST galaxy looks too old?](studies/GalaxyAgeCeilings/README.md) · Two fits to the same 21 targets each put one age interval above a generous baryon ceiling. They flag different galaxies.
