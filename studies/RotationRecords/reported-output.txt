@@ -1,0 +1,118 @@
+=== 1. DATA INTEGRITY & TELESCOPING VERIFICATION ===
+utc.tsv SHA256       : c888a91a81cf970501f69605aa91787fd4c2a7a1303594ed52530e97335587f7
+Expected SHA256      : c888a91a81cf970501f69605aa91787fd4c2a7a1303594ed52530e97335587f7
+SHA256 Match         : True
+Month-start rows     : 659 (197201..202611)
+Complete donor months: 658 (197201..202610)
+Anchor row (excluded): 202611 UT1-UTC=-0.0546810 s, TAI-UTC=37 s
+Spot-check rows      : 27/27 verified
+Leap-second jumps    : 27 events, net +27 s (10 s -> 37 s)
+Telescoping UT1-TAI  : -27.0091951 s (-270091951 x 10^-7 s) EXACT
+
+=== 2. PER-CATEGORY OPTIMALITY CERTIFICATE (1972-01..2026-10) ===
+Mo=01 Days=31 (N=55) | Net#1=202101 +0.0083409s (Net#2=202301 +0.0052310s, ties=1) | Pk#1=202101@d30 +0.0086745s (Pk#2=202301@d24 +0.0046317s, ties=1)
+Mo=02 Days=28 (N=41) | Net#1=202202 +0.0052514s (Net#2=202302 -0.0006789s, ties=1) | Pk#1=202202@d17 +0.0051295s (Pk#2=202302@d08 +0.0034174s, ties=1)
+Mo=02 Days=29 (N=14) | Net#1=202402 -0.0076248s (Net#2=200402 -0.0122649s, ties=1) | Pk#1=200402@d06 +0.0010822s (Pk#2=197202@d01 +0.0000000s, ties=1)
+Mo=03 Days=31 (N=55) | Net#1=202203 +0.0026248s (Net#2=202103 -0.0044238s, ties=1) | Pk#1=202203@d29 +0.0031530s (Pk#2=202403@d07 +0.0008338s, ties=1)
+Mo=04 Days=30 (N=55) | Net#1=202204 +0.0019274s (Net#2=202404 -0.0035227s, ties=1) | Pk#1=202204@d13 +0.0030712s (Pk#2=202404@d04 +0.0007419s, ties=1)
+Mo=05 Days=31 (N=55) | Net#1=202205 +0.0016697s (Net#2=202105 -0.0005783s, ties=1) | Pk#1=202205@d10 +0.0027688s (Pk#2=202105@d19 +0.0013275s, ties=1)
+Mo=06 Days=30 (N=55) | Net#1=202206 +0.0272472s (Net#2=202406 +0.0165732s, ties=1) | Pk#1=202206@d30 +0.0257105s (Pk#2=202406@d30 +0.0160273s, ties=1)
+Mo=07 Days=31 (N=55) | Net#1=202007 +0.0320477s (Net#2=202207 +0.0312904s, ties=1) | Pk#1=202007@d31 +0.0309672s (Pk#2=202207@d31 +0.0304900s, ties=1)
+Mo=08 Days=31 (N=55) | Net#1=202408 +0.0265669s (Net#2=202108 +0.0240245s, ties=1) | Pk#1=202408@d31 +0.0257342s (Pk#2=202208@d31 +0.0237889s, ties=1)
+Mo=09 Days=30 (N=55) | Net#1=202109 +0.0140515s (Net#2=202009 +0.0119130s, ties=1) | Pk#1=202109@d30 +0.0133433s (Pk#2=202009@d30 +0.0116475s, ties=1)
+Mo=10 Days=31 (N=55) | Net#1=202110 +0.0011982s (Net#2=202510 +0.0000859s, ties=1) | Pk#1=202010@d13 +0.0041455s (Pk#2=202310@d11 +0.0029588s, ties=1)
+Mo=11 Days=30 (N=54) | Net#1=202311 +0.0002377s (Net#2=202111 -0.0027530s, ties=1) | Pk#1=202311@d06 +0.0018033s (Pk#2=202411@d09 +0.0017271s, ties=1)
+Mo=12 Days=31 (N=54) | Net#1=202012 +0.0036698s (Net#2=202212 -0.0002287s, ties=1) | Pk#1=202012@d31 +0.0030474s (Pk#2=202212@d16 +0.0025676s, ties=1)
+
+=== 3. BASELINE 38-MONTH OPTIMAL TRAJECTORY (2026-11..2030-01) ===
+202611 (30d): start=-0.0546810s | pk_donor=202311@2026-11-06 -> -0.0528777s | net_donor=202311 (+0.0002377s) -> end=-0.0544433s
+202612 (31d): start=-0.0544433s | pk_donor=202012@2026-12-31 -> -0.0513959s | net_donor=202012 (+0.0036698s) -> end=-0.0507735s
+202701 (31d): start=-0.0507735s | pk_donor=202101@2027-01-30 -> -0.0420990s | net_donor=202101 (+0.0083409s) -> end=-0.0424326s
+202702 (28d): start=-0.0424326s | pk_donor=202202@2027-02-17 -> -0.0373031s | net_donor=202202 (+0.0052514s) -> end=-0.0371812s
+202703 (31d): start=-0.0371812s | pk_donor=202203@2027-03-29 -> -0.0340282s | net_donor=202203 (+0.0026248s) -> end=-0.0345564s
+202704 (30d): start=-0.0345564s | pk_donor=202204@2027-04-13 -> -0.0314852s | net_donor=202204 (+0.0019274s) -> end=-0.0326290s
+202705 (31d): start=-0.0326290s | pk_donor=202205@2027-05-10 -> -0.0298602s | net_donor=202205 (+0.0016697s) -> end=-0.0309593s
+202706 (30d): start=-0.0309593s | pk_donor=202206@2027-06-30 -> -0.0052488s | net_donor=202206 (+0.0272472s) -> end=-0.0037121s
+202707 (31d): start=-0.0037121s | pk_donor=202007@2027-07-31 -> +0.0272551s | net_donor=202007 (+0.0320477s) -> end=+0.0283356s
+202708 (31d): start=+0.0283356s | pk_donor=202408@2027-08-31 -> +0.0540698s | net_donor=202408 (+0.0265669s) -> end=+0.0549025s
+202709 (30d): start=+0.0549025s | pk_donor=202109@2027-09-30 -> +0.0682458s | net_donor=202109 (+0.0140515s) -> end=+0.0689540s
+202710 (31d): start=+0.0689540s | pk_donor=202010@2027-10-13 -> +0.0730995s | net_donor=202110 (+0.0011982s) -> end=+0.0701522s
+202711 (30d): start=+0.0701522s | pk_donor=202311@2027-11-06 -> +0.0719555s | net_donor=202311 (+0.0002377s) -> end=+0.0703899s
+202712 (31d): start=+0.0703899s | pk_donor=202012@2027-12-31 -> +0.0734373s | net_donor=202012 (+0.0036698s) -> end=+0.0740597s
+202801 (31d): start=+0.0740597s | pk_donor=202101@2028-01-30 -> +0.0827342s | net_donor=202101 (+0.0083409s) -> end=+0.0824006s
+202802 (29d): start=+0.0824006s | pk_donor=200402@2028-02-06 -> +0.0834828s | net_donor=202402 (-0.0076248s) -> end=+0.0747758s
+202803 (31d): start=+0.0747758s | pk_donor=202203@2028-03-29 -> +0.0779288s | net_donor=202203 (+0.0026248s) -> end=+0.0774006s
+202804 (30d): start=+0.0774006s | pk_donor=202204@2028-04-13 -> +0.0804718s | net_donor=202204 (+0.0019274s) -> end=+0.0793280s
+202805 (31d): start=+0.0793280s | pk_donor=202205@2028-05-10 -> +0.0820968s | net_donor=202205 (+0.0016697s) -> end=+0.0809977s
+202806 (30d): start=+0.0809977s | pk_donor=202206@2028-06-30 -> +0.1067082s | net_donor=202206 (+0.0272472s) -> end=+0.1082449s
+202807 (31d): start=+0.1082449s | pk_donor=202007@2028-07-31 -> +0.1392121s | net_donor=202007 (+0.0320477s) -> end=+0.1402926s
+202808 (31d): start=+0.1402926s | pk_donor=202408@2028-08-31 -> +0.1660268s | net_donor=202408 (+0.0265669s) -> end=+0.1668595s
+202809 (30d): start=+0.1668595s | pk_donor=202109@2028-09-30 -> +0.1802028s | net_donor=202109 (+0.0140515s) -> end=+0.1809110s
+202810 (31d): start=+0.1809110s | pk_donor=202010@2028-10-13 -> +0.1850565s | net_donor=202110 (+0.0011982s) -> end=+0.1821092s
+202811 (30d): start=+0.1821092s | pk_donor=202311@2028-11-06 -> +0.1839125s | net_donor=202311 (+0.0002377s) -> end=+0.1823469s
+202812 (31d): start=+0.1823469s | pk_donor=202012@2028-12-31 -> +0.1853943s | net_donor=202012 (+0.0036698s) -> end=+0.1860167s
+202901 (31d): start=+0.1860167s | pk_donor=202101@2029-01-30 -> +0.1946912s | net_donor=202101 (+0.0083409s) -> end=+0.1943576s
+202902 (28d): start=+0.1943576s | pk_donor=202202@2029-02-17 -> +0.1994871s | net_donor=202202 (+0.0052514s) -> end=+0.1996090s
+202903 (31d): start=+0.1996090s | pk_donor=202203@2029-03-29 -> +0.2027620s | net_donor=202203 (+0.0026248s) -> end=+0.2022338s
+202904 (30d): start=+0.2022338s | pk_donor=202204@2029-04-13 -> +0.2053050s | net_donor=202204 (+0.0019274s) -> end=+0.2041612s
+202905 (31d): start=+0.2041612s | pk_donor=202205@2029-05-10 -> +0.2069300s | net_donor=202205 (+0.0016697s) -> end=+0.2058309s
+202906 (30d): start=+0.2058309s | pk_donor=202206@2029-06-30 -> +0.2315414s | net_donor=202206 (+0.0272472s) -> end=+0.2330781s
+202907 (31d): start=+0.2330781s | pk_donor=202007@2029-07-31 -> +0.2640453s | net_donor=202007 (+0.0320477s) -> end=+0.2651258s
+202908 (31d): start=+0.2651258s | pk_donor=202408@2029-08-31 -> +0.2908600s | net_donor=202408 (+0.0265669s) -> end=+0.2916927s
+202909 (30d): start=+0.2916927s | pk_donor=202109@2029-09-30 -> +0.3050360s | net_donor=202109 (+0.0140515s) -> end=+0.3057442s
+202910 (31d): start=+0.3057442s | pk_donor=202010@2029-10-13 -> +0.3098897s | net_donor=202110 (+0.0011982s) -> end=+0.3069424s
+202911 (30d): start=+0.3069424s | pk_donor=202311@2029-11-06 -> +0.3087457s | net_donor=202311 (+0.0002377s) -> end=+0.3071801s
+202912 (31d): start=+0.3071801s | pk_donor=202012@2029-12-31 -> +0.3102275s | net_donor=202012 (+0.0036698s) -> end=+0.3108499s
+
+--- BASELINE SUMMARY ---
+Terminal Max (2030-01-01 00:00 UTC) : +0.3108499 s (margin to +0.9 s: +0.5891501 s)
+Global Daily 00:00 Max (<=2030-01-01): +0.3108499 s on 2030-01-01
+Highest 2029 Calendar-Day 00:00 Val : +0.3102275 s on 2029-12-31 (donor 202012)
+Highest Non-Final-Day Intra-Mo Peak : +0.3098897 s on 2029-10-13 (donor 202010)
+Optimal 38-Month Donor Sequence     : 202611:202311, 202612:202012, 202701:202101, 202702:202202, 202703:202203, 202704:202204, 202705:202205, 202706:202206, 202707:202007, 202708:202408, 202709:202109, 202710:202110, 202711:202311, 202712:202012, 202801:202101, 202802:202402, 202803:202203, 202804:202204, 202805:202205, 202806:202206, 202807:202007, 202808:202408, 202809:202109, 202810:202110, 202811:202311, 202812:202012, 202901:202101, 202902:202202, 202903:202203, 202904:202204, 202905:202205, 202906:202206, 202907:202007, 202908:202408, 202909:202109, 202910:202110, 202911:202311, 202912:202012
+Hypothesis (< +0.9 s) Verdict       : SUPPORTED
+
+=== 4. MINIMUM ADDITIONAL CONSTANT DAILY DRIFT ===
+Elapsed days (2026-11-01..2030-01-01): 1157 days
+To reach +0.9 s at 2030-01-01 00:00 : +589.1501 ms / 1157 d = 0.5092049265 ms/day
+Max pre-2030-01-01 UB under c(+0.9) : +0.8988684 s (< +0.9000000 s)
+To reach +0.5 s (sensitivity only)  : +189.1501 ms / 1157 d = 0.1634832325 ms/day
+Max pre-2030-01-01 UB under c(+0.5) : +0.4992141 s (< +0.5000000 s)
+
+=== 5. COUNTERFACTUAL CONTROLS & STRONGEST COUNTEREXAMPLES ===
+C1 Relaxed Feb (28d/29d mixed)      : terminal=+0.3237261 s, daily_max=+0.3237261 s, margin=+0.5762739 s
+C2 Deseasonalized (length-only)     : terminal=+1.0074600 s, daily_max=+1.0074600 s, margin=-0.1074600 s (crosses +0.9 s in 202909)
+C3a 12m blocks + tail [12,12,12,2]  : terminal=+0.1753150 s, daily_max=+0.1824642 s at 2029-10-06 (donor 202210 in 202111..202210), margin=+0.7175358 s
+Blocks: 202611..202710<-202111..202210(+0.0938791s), 202711..202810<-202311..202410(+0.0422865s), 202811..202910<-202111..202210(+0.0938791s), 202911..202912<-202011..202012(-0.0000487s)
+C3b head + cal years  [2,12,12,12]  : terminal=+0.1641548 s, daily_max=+0.1809164 s at 2029-10-06 (donor 202210 in 202201..202212), margin=+0.7190836 s
+Blocks: 202611..202612<-202011..202012(-0.0000487s), 202701..202712<-202201..202212(+0.0906598s), 202801..202812<-202401..202412(+0.0375649s), 202901..202912<-202201..202212(+0.0906598s)
+C3c general block pos [12,12,2,12]  : terminal=+0.1720957 s, daily_max=+0.1888573 s at 2029-10-06 (donor 202210 in 202201..202212), margin=+0.7111427 s
+Blocks: 202611..202710<-202111..202210(+0.0938791s), 202711..202810<-202311..202410(+0.0422865s), 202811..202812<-202011..202012(-0.0000487s), 202901..202912<-202201..202212(+0.0906598s)
+C4a Contiguous 38m (strict Feb len) : terminal=+0.0295923 s, daily_max=+0.0502709 s at 2029-10-17 (donor 202510 in 202211..202512), margin=+0.8497291 s
+Window: 202211..202512 (N_candidates=13)
+C4b Contiguous 38m (Feb len relaxed): terminal=+0.1293929 s, daily_max=+0.1353067 s (202011..202312), margin=+0.7646933 s
+
+=== 6. DETERMINISTIC +-3 SIGMA OBSERVATIONAL ERROR STRESS TEST ===
+Uncoupled +-3s Terminal UB (E1)     : +0.3138088 s (margin: +0.5861912 s)
+Coupled   +-3s Terminal UB (E2)     : +0.3128746 s (margin: +0.5871254 s)
+Uncoupled +-3s Daily UB (any day)   : +0.3214196 s in 202912 (donor 197212) (margin: +0.5785804 s)
+Coupled   +-3s Daily UB (any day)   : +0.3204854 s in 202912 (donor 197212) (margin: +0.5795146 s)
+Uncoupled +-3s Daily UB (nom max_d) : +0.3138539 s at 2029-12-31 (donor 202012)
+Net-increment donors changed (+-3s) : 0/13 ([])
+Peak donors changed (any-day +-3s)  : 9/13 (months [1, 2, 2, 3, 4, 5, 10, 11, 12])
+Peak donors changed (nom-day +-3s)  : 1/13 (months [11])
+
+=== 7. POST-2026-11 MONTHLY IERS ENVELOPE INVALIDATION TRIGGERS ===
+Mo=01 (31d): Net_record_broken if d(UT1-TAI) > +0.0083409 s (202101) | Peak_record_broken if max_gain > +0.0086745 s (202101@d30)
+Mo=02 (28d): Net_record_broken if d(UT1-TAI) > +0.0052514 s (202202) | Peak_record_broken if max_gain > +0.0051295 s (202202@d17)
+Mo=02 (29d): Net_record_broken if d(UT1-TAI) > -0.0076248 s (202402) | Peak_record_broken if max_gain > +0.0010822 s (200402@d06)
+Mo=03 (31d): Net_record_broken if d(UT1-TAI) > +0.0026248 s (202203) | Peak_record_broken if max_gain > +0.0031530 s (202203@d29)
+Mo=04 (30d): Net_record_broken if d(UT1-TAI) > +0.0019274 s (202204) | Peak_record_broken if max_gain > +0.0030712 s (202204@d13)
+Mo=05 (31d): Net_record_broken if d(UT1-TAI) > +0.0016697 s (202205) | Peak_record_broken if max_gain > +0.0027688 s (202205@d10)
+Mo=06 (30d): Net_record_broken if d(UT1-TAI) > +0.0272472 s (202206) | Peak_record_broken if max_gain > +0.0257105 s (202206@d30)
+Mo=07 (31d): Net_record_broken if d(UT1-TAI) > +0.0320477 s (202007) | Peak_record_broken if max_gain > +0.0309672 s (202007@d31)
+Mo=08 (31d): Net_record_broken if d(UT1-TAI) > +0.0265669 s (202408) | Peak_record_broken if max_gain > +0.0257342 s (202408@d31)
+Mo=09 (30d): Net_record_broken if d(UT1-TAI) > +0.0140515 s (202109) | Peak_record_broken if max_gain > +0.0133433 s (202109@d30)
+Mo=10 (31d): Net_record_broken if d(UT1-TAI) > +0.0011982 s (202110) | Peak_record_broken if max_gain > +0.0041455 s (202010@d13)
+Mo=11 (30d): Net_record_broken if d(UT1-TAI) > +0.0002377 s (202311) | Peak_record_broken if max_gain > +0.0018033 s (202311@d06)
+Mo=12 (31d): Net_record_broken if d(UT1-TAI) > +0.0036698 s (202012) | Peak_record_broken if max_gain > +0.0030474 s (202012@d31)

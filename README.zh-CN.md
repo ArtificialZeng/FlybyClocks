@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[重排地球自转纪录](studies/RotationRecords/README.zh-CN.md) · 到 2030 年元旦，按同月同天数拼接的每日零时峰值为 +0.311 秒。只匹配天数时达到 +1.007 秒。两者均为历史情景。
+
 [仅用六夜检验 ELQUI13](studies/Elqui13SixNights/README.zh-CN.md) · 17 个位置给出的拟合轨道在木星前方往返。越界示例未通过残差检验，尚不能排除其他轨道。
 
 [ELQUI13 的共轨检验](studies/Elqui13Libration/README.zh-CN.md) · 若档案位置属于同一天体，13 条模拟轨道都在木星前方 60° 附近往返。程序导出摘要不符，分类待核。
