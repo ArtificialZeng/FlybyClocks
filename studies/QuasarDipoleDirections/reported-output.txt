@@ -1,0 +1,63 @@
+=== QD01 VERIFICATION SUITE (PYTHON 3 STDLIB ONLY) ===
+
+1. MAIN TEST: Q20 + Cat (Table 2 ML)
+r1_Q20_cart = (0.00884953, -0.00670899, 0.00187106)
+r1_Q20_sph  = (R=0.01126169, l=322.8335 deg, b=9.5637 deg)
+r2_Cat_cart = (-0.00949280, 0.00274839, 0.00168327)
+r2_Cat_sph  = (R=0.01002499, l=163.8531 deg, b=9.6662 deg)
+angle(r1, r2) = 151.584461 deg
+Global minimax M* (analytic)  = 0.0100224687
+Global minimax M* (dual cert) = 0.0100224687 (t*=0.95809360)
+Global minimax M* (numerical) = 0.0100224991 (|diff|=3.04e-08)
+Undirected-line misuse value  = 0.0026031893
+Regime = INTERIOR
+Optimal common unit dir cart  = (-0.12000604, -0.73886939, 0.66307659)
+Optimal common unit dir (l,b) = (260.7747 deg, 41.5349 deg)
+Optimal responses (a_Q20, a_Cat) = (0.00513573, 0.00022463)
+Correction norms  (d_Q20, d_Cat) = (0.01002247, 0.01002247)
+
+2. ROUNDING SENSITIVITY (+/- 0.5 ULP ON ALL 10 PRINTED INPUTS)
+10D 1024-corner min M* (strongest counterexample) = 0.0099685990
+Strongest counterexample inputs = (0.01445, 309.65, 23.75, 0.01235, 191.45, 34.75, 0.00535, 0.00715, 263.95, 48.35)
+Strongest counterexample dir=(l=260.91, b=41.43), a1=0.005083, a2=0.000235, reg=INTERIOR
+10D 1024-corner max M* = 0.0100765722
+10D max corner inputs  = (0.01455, 309.75, 23.65, 0.01245, 191.35, 34.65, 0.00525, 0.00725, 264.05, 48.25)
+10D corners in BOUNDARY_ZERO = 56 / 1024
+10D single-box interval certified LB = 0.0099409342
+10D branch-and-bound certified LB    = 0.0099596873 ( > 0.0050 )
+8D (fixed kinematic dir) corner range = (0.0099737000, 0.0100713134)
+
+3. ALL 8 SAME-MASK PAIRS (2 DEPTHS x 2 TEMPLATES x 2 ESTIMATORS)
+Q20+Cat (ML): M*=0.010022, ulp_corner_min=0.009969, cert_ulp_LB=0.009941, line=0.002603, reg=INTERIOR, dir=(260.77,41.53), a1=0.005136, a2=0.000225, R1=0.011262, R2=0.010025, ang=151.58
+Q20+Cat (ABC): M*=0.006857, ulp_corner_min=0.006773, cert_ulp_LB=0.006755, line=0.002890, reg=BOUNDARY_ZERO, dir=(166.99,11.63), a1=0.000000, a2=0.010326, R1=0.006857, R2=0.010326, ang=138.82
+Q20_nozodi+Cat_nozodi (ML): M*=0.008275, ulp_corner_min=0.008217, cert_ulp_LB=0.008186, line=0.002982, reg=BOUNDARY_ZERO, dir=(334.01,15.30), a1=0.012315, a2=0.000000, R1=0.012315, R2=0.008275, ang=144.86
+Q20_nozodi+Cat_nozodi (ABC): M*=0.007926, ulp_corner_min=0.007874, cert_ulp_LB=0.007851, line=0.003516, reg=INTERIOR, dir=(240.18,69.60), a1=0.003271, a2=0.003765, R1=0.008575, R2=0.008775, ang=132.17
+Q205+Cat (ML): M*=0.010025, ulp_corner_min=0.009970, cert_ulp_LB=0.009943, line=0.002775, reg=BOUNDARY_ZERO, dir=(349.06,15.89), a1=0.015992, a2=0.000000, R1=0.015992, R2=0.010025, ang=153.93
+Q205+Cat (ABC): M*=0.010284, ulp_corner_min=0.010230, cert_ulp_LB=0.010208, line=0.003040, reg=INTERIOR, dir=(57.50,71.93), a1=0.005284, a2=0.000932, R1=0.011561, R2=0.010326, ang=147.63
+Q205_nozodi+Cat_nozodi (ML): M*=0.008275, ulp_corner_min=0.008217, cert_ulp_LB=0.008186, line=0.004192, reg=BOUNDARY_ZERO, dir=(346.52,24.46), a1=0.018827, a2=0.000000, R1=0.018827, R2=0.008275, ang=136.70
+Q205_nozodi+Cat_nozodi (ABC): M*=0.008774, ulp_corner_min=0.008711, cert_ulp_LB=0.008683, line=0.004760, reg=INTERIOR, dir=(0.65,70.10), a1=0.011029, a2=0.000168, R1=0.014093, R2=0.008775, ang=127.41
+Max analytic-vs-numerical discrepancy across all 8 pairs = 4.56e-06
+
+4. KINEMATIC RESPONSE +/- 20% STRESS TEST & TRANSVERSE INVARIANT FLOOR
+Q20+Cat (ML): min_M*=0.010007 (s1=1.2000, s2=0.8000), M_perp_floor=0.009979, perp_ang=176.19, reg=INTERIOR, dir=(260.97,41.98), a1=0.004091, a2=0.001647
+Q20+Cat (ABC): min_M*=0.006277 (s1=1.2000, s2 in (0.8,1.2)), M_perp_floor=0.005479, perp_ang=176.26, reg=BOUNDARY_ZERO, dir=(172.42,17.45), a1=0.000000, a2=0.010526
+Q20_nozodi+Cat_nozodi (ML): min_M*=0.008216 (s1 in (0.8,1.2), s2=1.1373), M_perp_floor=0.008216, perp_ang=163.95, reg=BOUNDARY_ZERO, dir=(337.27,11.91), a1=0.011912, a2=0.000000
+Q20_nozodi+Cat_nozodi (ABC): min_M*=0.007684 (s1=1.2000, s2=0.8000), M_perp_floor=0.007181, perp_ang=161.61, reg=INTERIOR, dir=(242.36,68.67), a1=0.002382, a2=0.005002
+Q205+Cat (ML): min_M*=0.010025 (s1 in (0.8,1.2), s2=1.0137), M_perp_floor=0.010025, perp_ang=158.88, reg=BOUNDARY_ZERO, dir=(351.38,13.47), a1=0.015774, a2=0.000000
+Q205+Cat (ABC): min_M*=0.010280 (oblique_line_rep=(0.8000,1.0349)), M_perp_floor=0.010280, perp_ang=152.10, reg=INTERIOR, dir=(49.83,76.59), a1=0.005800, a2=0.000803
+Q205_nozodi+Cat_nozodi (ML): min_M*=0.008216 (s1 in (0.8,1.2), s2=1.1373), M_perp_floor=0.008216, perp_ang=147.78, reg=BOUNDARY_ZERO, dir=(348.60,22.57), a1=0.018482, a2=0.000000
+Q205_nozodi+Cat_nozodi (ABC): min_M*=0.008608 (s1 in (0.8,1.2), s2=1.2000), M_perp_floor=0.008603, perp_ang=140.56, reg=BOUNDARY_ZERO, dir=(349.03,34.17), a1=0.014507, a2=0.000000
+
+5. MEASURED AMPLITUDE ERROR DETERMINISTIC RANGE TEST (ANGLES FIXED)
+Q20+Cat (ML) D1 in (0.0115,0.0175), D2 in (0.0107,0.0141): min_M*=0.008471 at D=(0.0115,0.0107), reg=INTERIOR, dir=(236.80,36.33), a1=0.000362, a2=0.001968
+Q20+Cat (ABC) D1 in (0.0060,0.0156), D2 in (0.0101,0.0153): min_M*=0.003018 at D=(0.0060,0.0101), reg=BOUNDARY_ZERO, dir=(159.42,2.96), a1=0.000000, a2=0.008069
+Q20_nozodi+Cat_nozodi (ML) D1 in (0.0123,0.0183), D2 in (0.0100,0.0132): min_M*=0.007084 at D=(0.0123,0.0100), reg=BOUNDARY_ZERO, dir=(338.00,11.13), a1=0.009514, a2=0.000000
+Q20_nozodi+Cat_nozodi (ABC) D1 in (0.0087,0.0167), D2 in (0.0099,0.0149): min_M*=0.005377 at D=(0.0087,0.0099), reg=BOUNDARY_ZERO, dir=(159.81,11.56), a1=0.000000, a2=0.006869
+Q205+Cat (ML) D1 in (0.0155,0.0201), D2 in (0.0107,0.0141): min_M*=0.008697 at D=(0.0155,0.0107), reg=BOUNDARY_ZERO, dir=(350.78,14.11), a1=0.013780, a2=0.000000
+Q205+Cat (ABC) D1 in (0.0105,0.0175), D2 in (0.0101,0.0153): min_M*=0.008060 at D=(0.0105,0.0101), reg=INTERIOR, dir=(70.51,39.92), a1=0.003756, a2=0.000385
+Q205_nozodi+Cat_nozodi (ML) D1 in (0.0189,0.0233), D2 in (0.0100,0.0132): min_M*=0.007084 at D=(0.0189,0.0100), reg=BOUNDARY_ZERO, dir=(347.73,23.38), a1=0.016680, a2=0.000000
+Q205_nozodi+Cat_nozodi (ABC) D1 in (0.0137,0.0206), D2 in (0.0099,0.0149): min_M*=0.006869 at D=(0.0137,0.0099), reg=BOUNDARY_ZERO, dir=(355.18,29.27), a1=0.011315, a2=0.000000
+Main Test fixed-angle Cat residual floor for any D_Cat>=0 = 0.005821
+Main Test critical sigma multiplier to reach M*=0.005     = 2.411553 sigma
+
+FINAL VERDICT = SUPPORTED
