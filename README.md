@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[ELQUI13 from just six nights](studies/Elqui13SixNights/README.md) · A fit to 17 positions oscillates ahead of Jupiter. One crossing example fails the fit. Other solutions remain possible.
+
 [ELQUI13 and Jupiter](studies/Elqui13Libration/README.md) · If the linkage holds, 13 simulated paths oscillate near 60° ahead of Jupiter. The exported script has a digest mismatch. Classification is provisional.
 
 [A host redshift test for two bursts](studies/BurstHostRedshift/README.md) · Two 50 mas disks around the adopted positions imply a ceiling near 1.669 for the specified isothermal family with a fixed center. Current astrometry is less precise.
