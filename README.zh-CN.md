@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[同一发现位置的两条轨道](studies/ApsidalBranches/README.zh-CN.md) · 固定发现位置后，旧聚集方向在四颗天体上都更偏好反射轨道。依赖速度的选择偏差仍待检验。
+
 [四个新增天体与两个轨道方向](studies/ApsidalPrediction/README.zh-CN.md) · 两个固定方向在新成员上的得分都低于圆周均匀分布。此项回顾检验未校正巡天选择。
 
 [两颗卫星眼中的四月火球](studies/FireballPointing/README.zh-CN.md) · 固定一条轨迹时，对齐至少需改动约 179 微弧度。若两条轨迹均分误差，结果改变。

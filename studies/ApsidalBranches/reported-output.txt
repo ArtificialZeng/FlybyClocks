@@ -1,0 +1,74 @@
+==============================================================================
+REGIME A: FROZEN APPROXIMATE INPUTS (KEPLER 2-BODY, P=a^1.5 YR)
+
+Object      r(AU)   M(deg)   nu(deg)  varpi    lambda   varpiRef dc(126)  lnLR(k=1) dVp%
+2017_OF201 85.621  +1.3066 +88.7396 306.3204  35.0600 123.7995 -1.99925 -1.433118 0.236
+2021_RR205 60.646  +0.3460 +34.2476 316.9190 351.1666  25.4142 -0.79819 -0.476704 0.169
+2023_KQ14  71.041  -3.6174 -33.8637 270.8140 236.9503 203.0865 -1.04077 -0.650079 0.108
+2024_FX26  47.175  -2.4345 -44.6654 192.9200 148.2546 103.5893 -0.53246 -0.301257 0.287
+Summary at mu=126.0 deg: sum_dc=-4.370659, slope(0+)=-2.185330
+Numerical sup(k>0) lnLR=-1.092665e-07 at k=5.00e-08; analytical sup=0.0 (strict <0 for all k>0)
+At kappa=1: joint lnLR=-2.861157, joint LR=0.057203; min sync odds B_min=inf
+3D check at k_hat=(125 deg, 0 deg): slope(0+)=-2.172386, lnLR_3D(k=1)=-2.840229
+Leave-one-out sensitivity at mu=126.0 deg:
+Drop 2017_OF201: slope(0+)=-1.185706, sup(k>0)=-5.9285e-08 (k=5.0e-08), lnLR(k=1)=-1.428040
+Drop 2021_RR205: slope(0+)=-1.786235, sup(k>0)=-8.9312e-08 (k=5.0e-08), lnLR(k=1)=-2.384454
+Drop 2023_KQ14 : slope(0+)=-1.664947, sup(k>0)=-8.3247e-08 (k=5.0e-08), lnLR(k=1)=-2.211079
+Drop 2024_FX26 : slope(0+)=-1.919100, sup(k>0)=-9.5955e-08 (k=5.0e-08), lnLR(k=1)=-2.559900
+Direction & synchronized selection-odds scan (mu=67 and 91..154 deg):
+mu= 67.0 deg: slope(0+)=-1.866588, sup(k>0)=-9.3329e-08, lnLR(k=1)=-2.371257, B_min=inf
+mu= 91.0 deg: slope(0+)=-2.286000, sup(k>0)=-1.1430e-07, lnLR(k=1)=-2.955548, B_min=inf
+mu=105.0 deg: slope(0+)=-2.350006, sup(k>0)=-1.1750e-07, lnLR(k=1)=-3.060555, B_min=inf
+mu=120.0 deg: slope(0+)=-2.263728, sup(k>0)=-1.1319e-07, lnLR(k=1)=-2.960496, B_min=inf
+mu=126.0 deg: slope(0+)=-2.185330, sup(k>0)=-1.0927e-07, lnLR(k=1)=-2.861157, B_min=inf
+mu=135.0 deg: slope(0+)=-2.023180, sup(k>0)=-1.0116e-07, lnLR(k=1)=-2.654259, B_min=inf
+mu=143.0 deg: slope(0+)=-1.837072, sup(k>0)=-9.1854e-08, lnLR(k=1)=-2.418263, B_min=inf
+mu=148.0 deg: slope(0+)=-1.702338, sup(k>0)=-8.5117e-08, lnLR(k=1)=-2.249182, B_min=inf
+mu=151.0 deg: slope(0+)=-1.615209, sup(k>0)=-8.0760e-08, lnLR(k=1)=-2.140737, B_min=48.9715
+mu=154.0 deg: slope(0+)=-1.523652, sup(k>0)=-7.6183e-08, lnLR(k=1)=-2.027572, B_min=22.6514
+Full-circle hemisphere: slope<0 on (14.416, 194.416) deg; peak opposing mu=284.416 deg
+Worst-case independent perturbations of each varpi_i and nu_i at mu=126.0 deg:
++-1.0 deg: dcs=[-1.9958, -0.7502, -0.9994, -0.4952], slope(0+)=-2.120293, sup(k>0)=-1.0601e-07, lnLR(k=1)=-2.771552
++-3.0 deg: dcs=[-1.9799, -0.6552, -0.9146, -0.4138], slope(0+)=-1.981753, sup(k>0)=-9.9088e-08, lnLR(k=1)=-2.582980
++-5.0 deg: dcs=[-1.9519, -0.5628, -0.828, -0.3236], slope(0+)=-1.833167, sup(k>0)=-9.1658e-08, lnLR(k=1)=-2.384240
+Critical simultaneous perturbation for sign flip at mu=126.0 deg: +-27.251 deg
+
+REGIME B: AUTHORITATIVE JPL/MPC HELIOCENTRIC EPHEMERIS + MPEC DISCOVERY UT
+
+Object      r(AU)   M(deg)   nu(deg)  varpi    lambda   varpiRef dc(126)  lnLR(k=1) dVp%
+2017_OF201 85.642  +1.2718 +88.3278 306.7251  35.0529 123.3808 -1.99888 -1.432790 0.236
+2021_RR205 60.664  +0.3683 +34.1088 317.0857 351.1945  25.3033 -0.79573 -0.475009 0.168
+2023_KQ14  71.006  -3.7811 -34.0376 271.0190 236.9814 202.9438 -1.04525 -0.653394 0.108
+2024_FX26  47.340  -2.4327 -45.3705 192.8890 147.5185 102.1480 -0.52208 -0.294731 0.290
+Summary at mu=126.0 deg: sum_dc=-4.361933, slope(0+)=-2.180967
+Numerical sup(k>0) lnLR=-1.090483e-07 at k=5.00e-08; analytical sup=0.0 (strict <0 for all k>0)
+At kappa=1: joint lnLR=-2.855924, joint LR=0.057503; min sync odds B_min=inf
+3D check at k_hat=(125 deg, 0 deg): slope(0+)=-2.167886, lnLR_3D(k=1)=-2.834746
+Leave-one-out sensitivity at mu=126.0 deg:
+Drop 2017_OF201: slope(0+)=-1.181529, sup(k>0)=-5.9076e-08 (k=5.0e-08), lnLR(k=1)=-1.423133
+Drop 2021_RR205: slope(0+)=-1.783102, sup(k>0)=-8.9155e-08 (k=5.0e-08), lnLR(k=1)=-2.380914
+Drop 2023_KQ14 : slope(0+)=-1.658342, sup(k>0)=-8.2917e-08 (k=5.0e-08), lnLR(k=1)=-2.202530
+Drop 2024_FX26 : slope(0+)=-1.919927, sup(k>0)=-9.5996e-08 (k=5.0e-08), lnLR(k=1)=-2.561193
+Direction & synchronized selection-odds scan (mu=67 and 91..154 deg):
+mu= 67.0 deg: slope(0+)=-1.871874, sup(k>0)=-9.3594e-08, lnLR(k=1)=-2.379875, B_min=inf
+mu= 91.0 deg: slope(0+)=-2.287467, sup(k>0)=-1.1437e-07, lnLR(k=1)=-2.957572, B_min=inf
+mu=105.0 deg: slope(0+)=-2.349082, sup(k>0)=-1.1745e-07, lnLR(k=1)=-3.059046, B_min=inf
+mu=120.0 deg: slope(0+)=-2.260307, sup(k>0)=-1.1302e-07, lnLR(k=1)=-2.956076, B_min=inf
+mu=126.0 deg: slope(0+)=-2.180967, sup(k>0)=-1.0905e-07, lnLR(k=1)=-2.855924, B_min=inf
+mu=135.0 deg: slope(0+)=-2.017496, sup(k>0)=-1.0087e-07, lnLR(k=1)=-2.648226, B_min=inf
+mu=143.0 deg: slope(0+)=-1.830331, sup(k>0)=-9.1517e-08, lnLR(k=1)=-2.411940, B_min=inf
+mu=148.0 deg: slope(0+)=-1.695000, sup(k>0)=-8.4750e-08, lnLR(k=1)=-2.242860, B_min=284.4266
+mu=151.0 deg: slope(0+)=-1.607540, sup(k>0)=-8.0377e-08, lnLR(k=1)=-2.134476, B_min=38.1974
+mu=154.0 deg: slope(0+)=-1.515674, sup(k>0)=-7.5784e-08, lnLR(k=1)=-2.021410, B_min=19.8671
+Full-circle hemisphere: slope<0 on (14.177, 194.177) deg; peak opposing mu=284.177 deg
+Worst-case independent perturbations of each varpi_i and nu_i at mu=126.0 deg:
++-1.0 deg: dcs=[-1.9952, -0.7478, -1.0038, -0.4837], slope(0+)=-2.115227, sup(k>0)=-1.0576e-07, lnLR(k=1)=-2.765463
++-3.0 deg: dcs=[-1.9787, -0.653, -0.919, -0.4], slope(0+)=-1.975329, sup(k>0)=-9.8766e-08, lnLR(k=1)=-2.575320
++-5.0 deg: dcs=[-1.9503, -0.5608, -0.8323, -0.3076], slope(0+)=-1.825462, sup(k>0)=-9.1273e-08, lnLR(k=1)=-2.375227
+Critical simultaneous perturbation for sign flip at mu=126.0 deg: +-27.066 deg
+
+MPEC INITIAL CIRCULARS, PRECOVERY EPOCHS & ADVERSARIAL 4TH-OBJECT BOUNDS
+
+Initial MPEC circulars (K47/S118/G128+FX26): dcs=[-1.9988, -0.7177, -1.0445, -0.5325], slope(0+)=-2.146697, lnLR(k=1)=-2.808672
+Earliest precovery epochs (Regime B orbits): dcs=[-1.9627, -0.6517, -1.4472, -0.2312], slope(0+)=-2.146425, lnLR(k=1)=-2.866644
+Adversarial 4th-object bound (dc4=+2.0 max on S^1): slope(0+)=-0.919927, lnLR(k=1)=-1.994974
