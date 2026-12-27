@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[伽马暴宿主的红移检验](studies/BurstHostRedshift/README.zh-CN.md) · 若两像相对固定质量中心均落在各自 50 毫角秒圆盘内，给定等温模型的源红移上限约为 1.669。目前定位精度不足。
+
 [双像反例](studies/BurstLensJoint/README.zh-CN.md) · 同一模型可匹配时延和亮度顺序。两次伽马暴是否同源仍未确定。
 
 [钱德拉计数判据](studies/ChandraCountBounds/README.zh-CN.md) · 已计算观测前的条件门槛。仍待观测与响应标定。

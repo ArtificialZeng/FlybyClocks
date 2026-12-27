@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[A host redshift test for two bursts](studies/BurstHostRedshift/README.md) · Two 50 mas disks around the adopted positions imply a ceiling near 1.669 for the specified isothermal family with a fixed center. Current astrometry is less precise.
+
 [A joint lens example](studies/BurstLensJoint/README.md) · A model fits both the delay and brightness order. A common origin remains unconfirmed.
 
 [Chandra count thresholds](studies/ChandraCountBounds/README.md) · The conditional test is ready for comparison. Observations and calibration are pending.
