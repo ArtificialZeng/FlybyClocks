@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[Can changing host weights close the Hubble gap?](studies/HostWeightLimits/README.md) · **Preliminary.** With calibration fixed and host multipliers within a factor of four, the reported minimum for 35 supernovae is 69.58 km/s/Mpc. The code transcription remains unverified.
+
 [A straight-line test for K2-18 b](studies/K218bSpectralShape/README.md) · **Preliminary.** In one JWST transit, all three reductions retained curvature after any adjacent pair of channels was dropped. The shape alone cannot identify a molecule.
 
 [How sensitive is the 2024 YR4 lunar exclusion to shared bias?](studies/YR4CommonBias/README.md) · In a fixed linear model, a shared 50 milliarcsecond offset moves the target coordinate by at most **2,036.47 km** against a nominal gap of 20,110 km.
