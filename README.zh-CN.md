@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[两份类星体星表的剩余信号同向吗？](studies/QuasarDipoleDirections/README.zh-CN.md) · 扣除运动信号后，两组基准剩余偶极方向相差 151.58°。此处只比较中心值。
+
 [哪座韦布星系显得过老？](studies/GalaxyAgeCeilings/README.zh-CN.md) · 对比 21 个目标，两种拟合各有一个年龄区间完全超过重子年龄上界，指向不同星系。
 
 [改变宿主星系权重能抹平哈勃差距吗？](studies/HostWeightLimits/README.zh-CN.md) · **初步结果。** 固定标定，权重调整倍率之比最多为四倍时，35 颗超新星给出的最低值仍为 69.58 km/s/Mpc。源码转录待核验。

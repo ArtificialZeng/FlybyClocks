@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[Do the quasar catalogues agree?](studies/QuasarDipoleDirections/README.md) · After subtracting the expected motion signal, the two baseline directions are 151.58° apart. The calculation uses central estimates only.
+
 [Which JWST galaxy looks too old?](studies/GalaxyAgeCeilings/README.md) · Two fits to the same 21 targets each put one age interval above a generous baryon ceiling. They flag different galaxies.
 
 [Can changing host weights close the Hubble gap?](studies/HostWeightLimits/README.md) · **Preliminary.** With calibration fixed and host multipliers within a factor of four, the reported minimum for 35 supernovae is 69.58 km/s/Mpc. The code transcription remains unverified.
