@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[The South Atlantic fireball and solar escape](studies/FireballEscape/README.md) · For one model, the reference frame changes the estimated angular threshold from 9.54 to 10.51 µrad. The origin remains open.
+
 [Two orbits at each discovery position](studies/ApsidalBranches/README.md) · The old clustering direction favors the reflected orbit for all four objects in a planar model. Motion-dependent selection remains open.
 
 [Two orbital predictions on four new objects](studies/ApsidalPrediction/README.md) · Both fixed directions score below a uniform circle. This retrospective check leaves survey selection unresolved.

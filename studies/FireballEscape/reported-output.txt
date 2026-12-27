@@ -1,0 +1,12 @@
+GOV_BENCHMARK | Frozen_GMST: v_helio=51.7990 km/s, eps_s=+453.65 | IAU2006_GCRS: v_helio=51.7308 km/s, eps_s=+450.12
+FRAME | Frozen_GMST
+Civ1 | nom_eps=-30.3676, nom_vh=41.4137 | fix_v_par=58.1299 km/s, fix_ang=12.4499 urad | 3D_GLOBAL_BOUNDS=(9.5422, 9.5441) urad, gap=0.0019
+Civ2 | nom_eps=-44.4515, nom_vh=41.0722 | fix_v_par=57.9682 km/s, fix_ang=18.3477 urad | 3D_GLOBAL_BOUNDS=(14.0753, 14.0771) urad, gap=0.0019
+FRAME | IAU2006_GCRS
+Civ1 | nom_eps=-33.3620, nom_vh=41.3413 | fix_v_par=58.2119 km/s, fix_ang=13.6804 urad | 3D_GLOBAL_BOUNDS=(10.5085, 10.5105) urad, gap=0.0020
+Civ2 | nom_eps=-47.3880, nom_vh=41.0006 | fix_v_par=58.0493 km/s, fix_ang=19.5639 urad | 3D_GLOBAL_BOUNDS=(15.0415, 15.0435) urad, gap=0.0020
+WITNESS_CHECK | Witness_A_9.80urad | norm_v=57.986735, r_dot_v=-92073.0, max_4los=9.798986 urad, v_helio=42.160008, eps_s=+0.819585
+WITNESS_CHECK | Witness_B_9.995urad | norm_v=58.000438, r_dot_v=-92061.4, max_4los=9.994069 urad, v_helio=42.174893, eps_s=+1.447224
+SENSITIVITY | HalfWindow_minus1ms | Frozen_Civ1=8.4339, Frozen_Civ2=12.9711 | IAU_Civ1=9.3966, IAU_Civ2=13.9338 urad
+SENSITIVITY | TotalDur_minus1ms | Frozen_Civ1=8.9891, Frozen_Civ2=13.5242 | IAU_Civ1=9.9537, IAU_Civ2=14.4887 urad
+SENSITIVITY | ShortWindow_0.6s | Frozen_Civ1=4.7699, Frozen_Civ2=7.0354 | IAU_Civ1=5.2529, IAU_Civ2=7.5183 urad
