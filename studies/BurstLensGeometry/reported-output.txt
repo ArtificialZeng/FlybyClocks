@@ -1,0 +1,61 @@
+=== 1. CONSTANTS & DUAL TIME-DELAY TARGETS ===
+MPC_KM = 3.0856775815e+19 km
+Target A (table days)   : 29.2347971 d = 2525886.469440 s
+Target B (TDB seconds)  : 29.2347970718 d = 2525886.467 +- 0.004 s
+Difference (A - B)      : 2.824e-08 d (+2.440 ms)
+Valency Hub cross-check : 29.2347972338 d = 2525886.481 s
+
+=== 2. CERTIFIED COSMOLOGICAL TIME-DISTANCE FACTOR (D_dt / c) ===
+max(g_L - g_S) on Om in (0.27,0.33): main_max=-0.026442, main_min=-0.100741, zS1.2=-0.010750
+T_max_main (67,0.27,0.769,1.5) : (207.95474721, 207.95474721) d/arcsec^2
+T_min_main (74,0.33,0.635,3.0) : (96.01523947, 96.01523950) d/arcsec^2
+T_fiducial (70,0.30,0.702,2.0) : (136.51384722, 136.51384722) d/arcsec^2
+T_max_z1.2 (67,0.27,0.769,1.2) : (280.65042079, 280.65042080) d/arcsec^2
+T_min_z4.0 (74,0.33,0.635,4.0) : (90.10127992, 90.10128001) d/arcsec^2
+
+=== 3. CERTIFIED 10 MAS UPPER BOUNDS & MINIMUM PERTURBATIONS ===
+Primary (UVOT-U, VLT-z' SW, VLT-z' NE): t1=(-0.075,+0.676) r1=0.680148 arcsec, t2=(-0.284,-0.474) r2=0.552569 arcsec
+0mas UB=18.671921 d | 10mas center=(21.250371,21.250371) d | 10mas disks=(21.38624145,21.38625551) d (1847772.48 s) bnd=True -> EXCLUDED
+10mas elem analytic UB=21.463454 d | min eps_inf(A)=(38.857422,38.860931) mas | min eps_inf(B)=(38.857422,38.860931) mas | elem LB=37.792037 mas
+min eps_img1=(66.254749,66.254854) mas | min eps_center=(40.896732,40.896732) mas | witness d1=(-4.8457,+38.5576) d2=(+19.1026,+33.8417) mas
+Alt-1 (Img2 UVOT-White, Lens VLT-z' NE): t1=(-0.075,+0.676) r1=0.680148 arcsec, t2=(-0.284,-0.399) r2=0.489752 arcsec
+0mas UB=25.867338 d | 10mas center=(28.291142,28.291142) d | 10mas disks=(28.44914353,28.44915545) d (2458007.03 s) bnd=True -> EXCLUDED
+10mas elem analytic UB=28.519701 d | min eps_inf(A)=(13.041272,13.041382) mas | min eps_inf(B)=(13.041272,13.041382) mas | elem LB=12.694464 mas
+min eps_img1=(21.765987,21.765988) mas | min eps_center=(13.890793,13.890794) mas | witness d1=(-1.6026,+12.9425) d2=(+7.2797,+10.8205) mas
+Alt-2 (Img2 VLT-z' SW, Lens VLT-FORS2): t1=(-0.124,+0.614) r1=0.626396 arcsec, t2=(-0.333,-0.536) r2=0.631019 arcsec
+0mas UB=1.146329 d | 10mas center=(3.609682,3.609682) d | 10mas disks=(3.80260510,3.80261969) d (328546.34 s) bnd=True -> EXCLUDED
+10mas elem analytic UB=3.904353 d | min eps_inf(A)=(102.127075,102.127953) mas | min eps_inf(B)=(102.127075,102.127953) mas | elem LB=98.537584 mas
+min eps_img1=(176.634427,176.634430) mas | min eps_center=(109.701470,109.701473) mas | witness d1=(-21.7550,+99.7840) d2=(+51.9826,+87.9086) mas
+Alt-3 (Img2 UVOT-White, Lens VLT-FORS2): t1=(-0.124,+0.614) r1=0.626396 arcsec, t2=(-0.333,-0.461) r2=0.568691 arcsec
+0mas UB=9.175318 d | 10mas center=(11.577813,11.577813) d | 10mas disks=(11.79363957,11.79365290) d (1018971.61 s) bnd=True -> EXCLUDED
+10mas elem analytic UB=11.884456 d | min eps_inf(A)=(76.388245,76.389999) mas | min eps_inf(B)=(76.388245,76.389999) mas | elem LB=73.826745 mas
+min eps_img1=(129.760658,129.760662) mas | min eps_center=(83.173640,83.173641) mas | witness d1=(-16.1149,+74.6709) d2=(+43.3792,+62.8783) mas
+Alt-4 (Img2 VLT-z' SW, Lens DESI-LS-DR10): t1=(-0.126,+0.662) r1=0.673884 arcsec, t2=(-0.335,-0.488) r2=0.591920 arcsec
+0mas UB=13.123680 d | 10mas center=(15.691408,15.691408) d | 10mas disks=(15.90005675,15.90007112) d (1373766.14 s) bnd=True -> EXCLUDED
+10mas elem analytic UB=15.992503 d | min eps_inf(A)=(57.908859,57.909298) mas | min eps_inf(B)=(57.908859,57.909298) mas | elem LB=56.047093 mas
+min eps_img1=(99.578886,99.578888) mas | min eps_center=(62.576353,62.576354) mas | witness d1=(-11.6295,+56.7295) d2=(+31.6678,+48.4834) mas
+
+=== 4. PHYSICAL 2-IMAGE SIE WITNESS VERIFICATION ===
+10mas witness: b_SIE=0.643397 arcsec, phi=21.715 deg, |dbeta|=3.85e-16, mu1=+4.8890(det=+0.205,tr=+1.265), mu2=-6.5055(det=-0.154,tr=+0.893), |mu1/mu2|=0.7515, dt_SIE=21.38624145 d vs WMK=21.38624145 d
+29.2347971d witness: b_SIE=0.634082 arcsec, phi=15.047 deg, |dbeta|=1.41e-16, mu1=+3.3005(det=+0.303,tr=+1.358), mu2=-6.4991(det=-0.154,tr=+0.896), |mu1/mu2|=0.5078, dt_SIE=29.23479726 d vs WMK=29.23479726 d
+
+=== 5. OBSERVER TABLE: MINIMUM IMAGE 1 RADIUS r1_min(zS) ===
+zS=1.20: r1_min_allPA(r2_fix)=0.693738 arcsec | r1_min_allPA(r2+-10mas)=0.686243 arcsec | r1_min_fid=0.751342 arcsec
+zS=1.50: r1_min_allPA(r2_fix)=0.740748 arcsec | r1_min_allPA(r2+-10mas)=0.733733 arcsec | r1_min_fid=0.799601 arcsec
+zS=1.75: r1_min_allPA(r2_fix)=0.766029 arcsec | r1_min_allPA(r2+-10mas)=0.759248 arcsec | r1_min_fid=0.825657 arcsec
+zS=2.00: r1_min_allPA(r2_fix)=0.784312 arcsec | r1_min_allPA(r2+-10mas)=0.777691 arcsec | r1_min_fid=0.844550 arcsec
+zS=2.50: r1_min_allPA(r2_fix)=0.809029 arcsec | r1_min_allPA(r2+-10mas)=0.802612 arcsec | r1_min_fid=0.870167 arcsec
+zS=3.00: r1_min_allPA(r2_fix)=0.825009 arcsec | r1_min_allPA(r2+-10mas)=0.818717 arcsec | r1_min_fid=0.886783 arcsec
+zS=4.00: r1_min_allPA(r2_fix)=0.844565 arcsec | r1_min_allPA(r2+-10mas)=0.838419 arcsec | r1_min_fid=0.907183 arcsec
+
+=== 6. SENSITIVITY SUITE ===
+Sens-A (zS=1.2..4, gam<=0.03): 10mas=(28.862326,28.862345) d | min eps_inf=(11.01608,11.01624) mas
+Sens-B (zS=1.5..3, gam<=0.10): 10mas=(24.948362,24.948513) d | min eps_inf=(25.39795,25.40039) mas
+Sens-C (zS=1.2..4, gam<=0.10): 10mas=(33.669672,33.669877) d | min eps_inf=(0.00000,0.00000) mas
+Critical thresholds at 10mas: zS_crit(gam<=0.03)=1.191376 | gamma_crit(zS>=1.5)=0.184048 | powerlaw_gamma_crit=2.392304
+Circular power-law gamma_pl=1.50: conservative 10mas UB=11.5207 d
+Circular power-law gamma_pl=1.80: conservative 10mas UB=17.4881 d
+Circular power-law gamma_pl=2.20: conservative 10mas UB=25.4312 d
+Circular power-law gamma_pl=2.40: conservative 10mas UB=29.3867 d
+Circular power-law gamma_pl=2.50: conservative 10mas UB=31.3585 d
+Certified min light-mass offset (with 10mas disks, VLT-z' lens)=(30.000,30.469) mas (214.6..218.0 pc fid)
