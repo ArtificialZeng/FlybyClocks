@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[Testing hidden stars near UCAC2 9255556 with 23 measured spectra](studies/CompanionSpectra/README.md) · Keeping each star in one position across three channels yields a reported model floor of about 0.130° after fitting drift. Observational sensitivity remains open.
+
 [Can calibration drift hide a companion to UCAC2 9255556?](studies/CompanionDrift/README.md) · The modeled signal stays above 0.203° after removing constant offsets. With linear drift and different emitting positions at each wavelength, one example falls to 0.0973°.
 
 [A search for hidden stars around UCAC2 9255556](studies/CompanionClosure/README.md) · For light confined within 0.30 mas, the modeled three-time, three-wavelength design yields at least one closure phase of about 0.31° or more. A single visit at transit can miss it.
