@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[Can calibration drift hide a companion to UCAC2 9255556?](studies/CompanionDrift/README.md) · The modeled signal stays above 0.203° after removing constant offsets. With linear drift and different emitting positions at each wavelength, one example falls to 0.0973°.
+
 [A search for hidden stars around UCAC2 9255556](studies/CompanionClosure/README.md) · For light confined within 0.30 mas, the modeled three-time, three-wavelength design yields at least one closure phase of about 0.31° or more. A single visit at transit can miss it.
 
 [Did image A of AT 2026anfn fade?](studies/ImageAFading/README.md) · Under a static lens and thermal spectra, the primary measurement requires a loss of at least 13% of the original region’s F150W light. With a larger aperture, the same region could have stayed equally bright.

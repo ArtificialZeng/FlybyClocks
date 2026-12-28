@@ -1,0 +1,45 @@
+=== UC02 OFFLINE VERIFICATION REPORT: UCAC2 9255556 ===
+F_MIN (D=5.9) = 4.36515832e-03, F_MAX (D=3.7) = 3.31131121e-02
+Station convention max |tabulated - PQ_derived| = 0.417 mm
+No-phase-wrap check: max |arg(C_ij)| <= 1.897588 deg, 3-edge sum <= 5.692765 deg < 180 deg
+--- [1] MAIN PROBLEM (UNKNOWN CONSTANT ZERO POINTS a_{t,lam}) ---
+Full sector [8.6,19.6]x[260,277] (tabulated EN): R_const >= 0.203028 deg (evals=1800, leaves=1724, area=187.000000)
+Worst certified leaf box: rho in [11.100000, 11.350000], PA in [263.000000, 263.500000], depth=0
+Inner 1-sigma sector [10.9,16.7]x[266,274] (Guillochon 11-17 mas): R_const >= 0.203006 deg (evals=564, leaves=539)
+Full sector [8.6,19.6]x[260,277] (PQ-derived EN): R_const >= 0.203038 deg
+Main problem adversarial upper-bound witness (rho=16.6950, PA=272.5000): R_const <= 0.210546 deg
+Main problem verdict: SUPPORTED (0.203028 deg <= R_const <= 0.210546 deg, strictly > 0.10 deg)
+--- [2] SECONDARY PROBLEM (INDEPENDENT LINEAR DRIFTS a_{t,lam} + b_{t,lam} H) ---
+Counterexample center: rho=16.502500 mas, PA=271.550000 deg, c=(-16.49646175, +0.44638114) mas
+lam=2.05 um: star=(-16.22577642, +0.57549142) mas, |x-c|=0.29990000 mas, w=1.0, f=4.36515832e-03
+Tri (1, 2, 3): CP=(-0.005166, -0.000048, +0.394181) deg | a=+0.097230, b=+0.099837 | res=(+0.097278, -0.097278, +0.097278) deg
+Tri (1, 2, 4): CP=(-0.206013, -0.230996, +0.098623) deg | a=-0.142346, b=+0.076159 | res=(+0.088651, -0.088651, +0.088651) deg
+Tri (1, 3, 4): CP=(+0.000786, +0.000237, -0.389568) deg | a=-0.097077, b=-0.097589 | res=(-0.097314, +0.097314, -0.097314) deg
+Tri (2, 3, 4): CP=(+0.201633, +0.231185, -0.094010) deg | a=+0.142498, b=-0.073911 | res=(-0.088687, +0.088687, -0.088687) deg
+lam=2.20 um: star=(-16.37304859, +0.17305130) mas, |x-c|=0.29990000 mas, w=1.0, f=4.36515832e-03
+Tri (1, 2, 3): CP=(-0.069257, +0.012938, +0.226651) deg | a=+0.045818, b=+0.073977 | res=(+0.032879, -0.032879, +0.032879) deg
+Tri (1, 2, 4): CP=(-0.043564, -0.040465, -0.009645) deg | a=-0.033535, b=+0.008480 | res=(+0.006930, -0.006930, +0.006930) deg
+Tri (1, 3, 4): CP=(-0.000143, -0.010888, -0.043163) deg | a=-0.016271, b=-0.010755 | res=(-0.005383, +0.005383, -0.005383) deg
+Tri (2, 3, 4): CP=(-0.025836, +0.042515, +0.193133) deg | a=+0.063082, b=+0.054742 | res=(+0.020567, -0.020567, +0.020567) deg
+lam=2.35 um: star=(-16.76150306, +0.30604899) mas, |x-c|=0.29990000 mas, w=1.0, f=4.36515832e-03
+Tri (1, 2, 3): CP=(+0.104909, +0.013383, +0.079916) deg | a=+0.052898, b=-0.006248 | res=(+0.039515, -0.039515, +0.039515) deg
+Tri (1, 2, 4): CP=(+0.362182, +0.029071, +0.085164) deg | a=+0.126372, b=-0.069255 | res=(+0.097301, -0.097301, +0.097301) deg
+Tri (1, 3, 4): CP=(-0.015127, +0.016567, +0.285635) deg | a=+0.075911, b=+0.075191 | res=(+0.059344, -0.059344, +0.059344) deg
+Tri (2, 3, 4): CP=(-0.272400, +0.000879, +0.280388) deg | a=+0.002436, b=+0.138197 | res=(+0.001558, -0.001558, +0.001558) deg
+Max over all 36 linear-drift residuals: 0.097314 deg (tabulated EN), 0.097314 deg (PQ EN) <= 0.10 deg
+Secondary problem verdict (independent p_lam): REFUTED
+--- [3] SHARED ACHROMATIC DISTRIBUTION CASE (p_1 = p_2 = p_3 = p) ---
+Shared achromatic linear-drift continuous lower bound: R_lin_shared >= 0.120531 deg > 0.10 deg (evals=1604, leaves=1577)
+Shared achromatic 3-star witness (rho=16.6300, PA=272.2000): R_const_shared=0.287143 deg, R_lin_shared=0.141973 deg
+--- [4] INTENSITY BOUNDARY & TOLERABLE ADDITIONAL BOUNDED ERROR ---
+Intensity boundary bracket: R_const(D=6.660) >= 0.100514 deg > 0.10 deg; witness at D=6.7105 gives 0.099979 deg < 0.10 deg
+Certified D_crit in [6.6600, 6.7105] mag (point estimate 6.7101 mag, f_crit approx 2.0700e-03)
+Tolerable per-epoch bounded additive error |e_{t,lam}(H)| < 0.103028 deg (certified) [up to 0.110546 deg vs witness]
+--- [5] REAL GRAVITY PERTURBATION CHECKS (AT WORST SEPARATION rho=19.6 mas) ---
+Bandwidth smearing R=  22 (D=5.9): max |dCP| = 0.029349 deg
+Bandwidth smearing R= 500 (D=5.9): max |dCP| = 0.000058 deg
+Bandwidth smearing R=4000 (D=5.9): max |dCP| = 0.000001 deg
+Temporal integration smearing dt= 30 s (D=5.9): max |dCP| = 0.000033 deg
+Temporal integration smearing dt=100 s (D=5.9): max |dCP| = 0.000367 deg
+Temporal integration smearing dt=900 s (D=5.9): max |dCP| = 0.029075 deg
+ALL VERIFICATION ASSERTIONS PASSED.
