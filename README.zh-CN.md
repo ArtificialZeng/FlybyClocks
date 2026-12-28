@@ -2,6 +2,19 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md) · [火流星图文报告](studies/glm/) · [飞掠研究](#flybys) · [飞掠复算](#亲手复算)
 
+## 公开数据研究记录
+
+**4 个专题 · 6 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-flybyclocks)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [地球自转与日长](studies/RotationAndTime/README.zh-CN.md) | 2026 年前十个月，304 天中有 238 天长于 86,400 秒。此前三年同期都是较短的日子更多。 | [159](studies/RotationAndTime/README.zh-CN.md#r159) |
+| [质量估计的证据边界](studies/MassEvidence/README.zh-CN.md) | 9 个并合产物的表列质量中位数达到太阳的 100 倍，只有 1 个的 90% 可信区间整体超过这条线。 | [186](studies/MassEvidence/README.zh-CN.md#r186) · [195](studies/MassEvidence/README.zh-CN.md#r195) |
+| [盖亚候选天体的后续观测](studies/StellarFollowup/README.zh-CN.md) | 初筛质量下限至少为太阳 5 倍的 35 个单线光谱候选中，表内确认有紧致星的为零。 | [200](studies/StellarFollowup/README.zh-CN.md#r200) · [201](studies/StellarFollowup/README.zh-CN.md#r201) |
+| [超新星样本与哈勃分歧](studies/SupernovaSelection/README.zh-CN.md) | 在固定拟合方法下，去掉四颗校准超新星最多缩小约 21% 的 SH0ES 与普朗克参考值差距。 | [196](studies/SupernovaSelection/README.zh-CN.md#r196) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
 ## 新研究 · 从观测到结论
 
 [测铅能揭示 DESI 1917 的钡来源吗？](studies/DESI1917Lead/README.zh-CN.md) · 对七组零金属恒星模型，锶丰度修正足以改变未来铅观测的判定。现有上限仍太宽。
