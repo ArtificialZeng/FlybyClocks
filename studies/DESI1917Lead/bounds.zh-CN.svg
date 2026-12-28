@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 365" width="940" height="365" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#132f48">
+<rect width="940" height="365" rx="14" fill="#f4f8fb"/>
+<text x="25" y="37" font-size="23" text-anchor="start" font-weight="700" fill="#132f48">若七组模型提供全部钡，至少需要多少铅？</text>
+<line x1="304.0" y1="83" x2="304.0" y2="284" stroke="#9ab2c7" stroke-width="1"/>
+<text x="304.0" y="310" font-size="17" text-anchor="middle" font-weight="400" fill="#132f48">−2.5</text>
+<line x1="456.5" y1="83" x2="456.5" y2="284" stroke="#9ab2c7" stroke-width="1"/>
+<text x="456.5" y="310" font-size="17" text-anchor="middle" font-weight="400" fill="#132f48">−2.0</text>
+<line x1="609.0" y1="83" x2="609.0" y2="284" stroke="#162f48" stroke-width="2"/>
+<text x="609.0" y="310" font-size="17" text-anchor="middle" font-weight="400" fill="#132f48">−1.5</text>
+<line x1="761.5" y1="83" x2="761.5" y2="284" stroke="#9ab2c7" stroke-width="1"/>
+<text x="761.5" y="310" font-size="17" text-anchor="middle" font-weight="400" fill="#132f48">−1.0</text>
+<text x="609.0" y="70" font-size="16" text-anchor="middle" font-weight="600" fill="#132f48">预设检验线  −1.50</text>
+<text x="25" y="112" font-size="18" text-anchor="start" font-weight="400" fill="#132f48">丰度中心值</text>
+<line x1="295" y1="106" x2="795" y2="106" stroke="#d5e0eb" stroke-width="1"/>
+<line x1="609.0" y1="106" x2="759.8901581499999" y2="106" stroke="#087263" stroke-width="5"/>
+<circle cx="759.8901581499999" cy="106" r="8" fill="#087263" stroke="white" stroke-width="2"/>
+<text x="905" y="113" font-size="20" text-anchor="end" font-weight="700" fill="#087263">−1.005</text>
+<text x="25" y="162" font-size="18" text-anchor="start" font-weight="400" fill="#132f48">原始误差范围</text>
+<line x1="295" y1="156" x2="795" y2="156" stroke="#d5e0eb" stroke-width="1"/>
+<line x1="609.0" y1="156" x2="646.7787823000001" y2="156" stroke="#087263" stroke-width="5"/>
+<circle cx="646.7787823000001" cy="156" r="8" fill="#087263" stroke="white" stroke-width="2"/>
+<text x="905" y="163" font-size="20" text-anchor="end" font-weight="700" fill="#087263">−1.376</text>
+<text x="25" y="212" font-size="18" text-anchor="start" font-weight="400" fill="#132f48">锶修正 +0.15 dex</text>
+<line x1="295" y1="206" x2="795" y2="206" stroke="#d5e0eb" stroke-width="1"/>
+<line x1="609.0" y1="206" x2="533.29240285" y2="206" stroke="#ad431c" stroke-width="5"/>
+<circle cx="533.29240285" cy="206" r="8" fill="#ad431c" stroke="white" stroke-width="2"/>
+<text x="905" y="213" font-size="20" text-anchor="end" font-weight="700" fill="#ad431c">−1.748</text>
+<text x="25" y="262" font-size="18" text-anchor="start" font-weight="400" fill="#132f48">误差范围加倍</text>
+<line x1="295" y1="256" x2="795" y2="256" stroke="#d5e0eb" stroke-width="1"/>
+<line x1="609.0" y1="256" x2="335.76603364999994" y2="256" stroke="#ad431c" stroke-width="5"/>
+<circle cx="335.76603364999994" cy="256" r="8" fill="#ad431c" stroke="white" stroke-width="2"/>
+<text x="905" y="263" font-size="20" text-anchor="end" font-weight="700" fill="#ad431c">−2.396</text>
+<text x="25" y="345" font-size="16" text-anchor="start" font-weight="400" fill="#486379">报告中的模型下界。现有观测上限为 +1.50，远在图的右侧。</text>
+</svg>
