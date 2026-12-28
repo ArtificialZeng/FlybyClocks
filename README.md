@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[What could lead reveal about DESI 1917?](studies/DESI1917Lead/README.md) · A strontium correction changes what a future lead limit could exclude for seven zero-metallicity models. The present limit is too loose.
+
 [Testing hidden stars near UCAC2 9255556 with 23 measured spectra](studies/CompanionSpectra/README.md) · Keeping each star in one position across three channels yields a reported model floor of about 0.130° after fitting drift. Observational sensitivity remains open.
 
 [Can calibration drift hide a companion to UCAC2 9255556?](studies/CompanionDrift/README.md) · The modeled signal stays above 0.203° after removing constant offsets. With linear drift and different emitting positions at each wavelength, one example falls to 0.0973°.
