@@ -4,6 +4,8 @@
 
 ## What the observations can establish
 
+[Did image A of AT 2026anfn fade?](studies/ImageAFading/README.md) · Under a static lens and thermal spectra, the primary measurement requires a loss of at least 13% of the original region’s F150W light. A larger aperture admits no fading.
+
 [Replaying Earth’s fastest months](studies/RotationRecords/README.md) · Through January 1, 2030, midnight UT1−UTC peaks at +0.311 s when calendar months and lengths match. Matching only length gives +1.007 s. Both scenarios replay historical data.
 
 [ELQUI13 from just six nights](studies/Elqui13SixNights/README.md) · A fit to 17 positions oscillates ahead of Jupiter. One crossing example fails the fit. Other solutions remain possible.
