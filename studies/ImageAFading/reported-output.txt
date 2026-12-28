@@ -1,0 +1,108 @@
+=== 1. SVO PASSBAND & PHOTOMETRY INPUT AUDIT ===
+HST/WFC3_IR.F140W: N=741, bytes=12959, single_LF=True, sha256=518bd1c2f75959e6449d7d162a9e11e75616c9be67b8a7bf7a7b576dcbeb235d
+lam=[11370.0, 16450.0] A, R_end=[0.000114676, 0.000111097], R_peak=0.554984, strictly_inc=True, dups=0, dl=[3.212891, 10.000000] A, denom=0.153567295853
+JWST/NIRCam.F150W: N=445, bytes=7703, single_LF=True, sha256=ef4a7f2ea3517434ef425c45944cea9648cab2cdfe18a7682f005de8956bdd58
+lam=[12797.9, 17237.9] A, R_end=[0.000114018, 0.000104725], R_peak=0.451875, strictly_inc=True, dups=0, dl=[10.000000, 10.000000] A, denom=0.095939878806
+Reconstructed band.tsv sha256: dab4f6535f12ab77eaadac40800e33f10ba627b799e9c7eebe666b5d313b3b65
+Photometry source: embedded-phot.tsv, sha256=edccc2492b80c87e90751fce4e12fd21125cd82f6c5813b432d52741998b7357
+F140W unique blue window [11370.0, 12797.9) A photon-weight fraction: 0.224439
+
+=== 2. CONTINUOUS-PARAMETER GLOBAL BOUND ON K = sup(F140W / F150W) ===
+Feasible optimal point (T, Av, p): (50000.0 K, 0.0000 mag, 0.7000)
+Direct float evaluation at optimum: 1.141842109666
+Certified achievable lower bound K_lb: 1.141842109665
+Certified continuous upper bound K_ub: 1.141842110647
+Enclosure gap (K_ub - K_lb): 9.820e-10 (iters=1044, active_boxes=61, fp_safety=1.0e-12)
+Box minimum at (3000 K, 1.5 mag, 1.6): 0.549896700410
+Quadrature cross-check trapz(R dln_lam) at (50000 K, 0, 0.7): 1.141842111373
+
+=== 3. PRIMARY PRE-FROZEN HYPOTHESIS TEST (IMAGE A ONLY) ===
+HST 2025-09-02 F140W A (0.15", floor=0.12): flux=151.608391, sigma=25.632404, 2sig=[100.343582, 202.873200] nJy
+JWST 2026-01-10 F150W A (i2d/base 0.115", floor=0.07): flux=61.770646, sigma=7.332754, 2sig=[47.105138, 76.436155] nJy
+HST B control (ap=0.15", unused for calibration): flux=2.8596 +/- 15.9942 nJy
+HST B control (ap=0.26", unused for calibration): flux=16.3803 +/- 35.3189 nJy
+HST B control (ap=0.39", unused for calibration): flux=29.0777 +/- 58.9202 nJy
+Max non-fading early F140W flux K_ub * J_upper = 87.278020 nJy < H_lower = 100.343582 nJy
+Test ratio K_ub * J_upper / H_lower = 0.869791749 < 1  =>  VERDICT: SUPPORTED
+Certified minimum old-region magnification-weighted attenuated F150W loss fraction: 0.130208251 (13.0208%)
+
+=== 4. SENSITIVITY MATRIX (3 HST APERTURES x 8 JWST CONFIGS; NOT INDEPENDENT DATA) ===
+-- Baseline floors (HST=0.12, JWST=0.07) --
+HST 0.15" vs JWST i2d/base (0.115"): H_low=100.3436, J_up= 76.4362, KJ_up/H_low=0.869792, min_loss= 0.130208, pass=True
+HST 0.15" vs JWST i2d/core (0.085"): H_low=100.3436, J_up= 76.2069, KJ_up/H_low=0.867184, min_loss= 0.132816, pass=True
+HST 0.15" vs JWST i2d/wide (0.160"): H_low=100.3436, J_up= 84.4329, KJ_up/H_low=0.960790, min_loss= 0.039210, pass=True
+HST 0.15" vs JWST i2d/far  (0.115"): H_low=100.3436, J_up= 78.7660, KJ_up/H_low=0.896304, min_loss= 0.103696, pass=True
+HST 0.15" vs JWST cal/base (0.115"): H_low=100.3436, J_up= 79.6341, KJ_up/H_low=0.906182, min_loss= 0.093818, pass=True
+HST 0.15" vs JWST cal/core (0.085"): H_low=100.3436, J_up= 78.2506, KJ_up/H_low=0.890439, min_loss= 0.109561, pass=True
+HST 0.15" vs JWST cal/wide (0.160"): H_low=100.3436, J_up= 82.9763, KJ_up/H_low=0.944214, min_loss= 0.055786, pass=True
+HST 0.15" vs JWST cal/far  (0.115"): H_low=100.3436, J_up= 81.2719, KJ_up/H_low=0.924819, min_loss= 0.075181, pass=True
+HST 0.26" vs JWST i2d/base (0.115"): H_low= 85.8787, J_up= 76.4362, KJ_up/H_low=1.016295, min_loss=-0.016295, pass=False
+HST 0.26" vs JWST i2d/core (0.085"): H_low= 85.8787, J_up= 76.2069, KJ_up/H_low=1.013247, min_loss=-0.013247, pass=False
+HST 0.26" vs JWST i2d/wide (0.160"): H_low= 85.8787, J_up= 84.4329, KJ_up/H_low=1.122620, min_loss=-0.122620, pass=False
+HST 0.26" vs JWST i2d/far  (0.115"): H_low= 85.8787, J_up= 78.7660, KJ_up/H_low=1.047272, min_loss=-0.047272, pass=False
+HST 0.26" vs JWST cal/base (0.115"): H_low= 85.8787, J_up= 79.6341, KJ_up/H_low=1.058815, min_loss=-0.058815, pass=False
+HST 0.26" vs JWST cal/core (0.085"): H_low= 85.8787, J_up= 78.2506, KJ_up/H_low=1.040419, min_loss=-0.040419, pass=False
+HST 0.26" vs JWST cal/wide (0.160"): H_low= 85.8787, J_up= 82.9763, KJ_up/H_low=1.103252, min_loss=-0.103252, pass=False
+HST 0.26" vs JWST cal/far  (0.115"): H_low= 85.8787, J_up= 81.2719, KJ_up/H_low=1.080591, min_loss=-0.080591, pass=False
+HST 0.39" vs JWST i2d/base (0.115"): H_low= 27.2498, J_up= 76.4362, KJ_up/H_low=3.202883, min_loss=-2.202883, pass=False
+HST 0.39" vs JWST i2d/core (0.085"): H_low= 27.2498, J_up= 76.2069, KJ_up/H_low=3.193278, min_loss=-2.193278, pass=False
+HST 0.39" vs JWST i2d/wide (0.160"): H_low= 27.2498, J_up= 84.4329, KJ_up/H_low=3.537969, min_loss=-2.537969, pass=False
+HST 0.39" vs JWST i2d/far  (0.115"): H_low= 27.2498, J_up= 78.7660, KJ_up/H_low=3.300509, min_loss=-2.300509, pass=False
+HST 0.39" vs JWST cal/base (0.115"): H_low= 27.2498, J_up= 79.6341, KJ_up/H_low=3.336886, min_loss=-2.336886, pass=False
+HST 0.39" vs JWST cal/core (0.085"): H_low= 27.2498, J_up= 78.2506, KJ_up/H_low=3.278913, min_loss=-2.278913, pass=False
+HST 0.39" vs JWST cal/wide (0.160"): H_low= 27.2498, J_up= 82.9763, KJ_up/H_low=3.476932, min_loss=-2.476932, pass=False
+HST 0.39" vs JWST cal/far  (0.115"): H_low= 27.2498, J_up= 81.2719, KJ_up/H_low=3.405514, min_loss=-2.405514, pass=False
+Summary Baseline floors (HST=0.12, JWST=0.07): 8/24 configurations satisfy KJ_upper/H_lower < 1
+-- Bilateral 20% floors (HST=0.20, JWST=0.20) --
+HST 0.15" vs JWST i2d/base (0.115"): H_low= 81.0268, J_up= 89.1712, KJ_up/H_low=1.256613, min_loss=-0.256613, pass=False
+HST 0.15" vs JWST i2d/core (0.085"): H_low= 81.0268, J_up= 90.6897, KJ_up/H_low=1.278013, min_loss=-0.278013, pass=False
+HST 0.15" vs JWST i2d/wide (0.160"): H_low= 81.0268, J_up= 95.6658, KJ_up/H_low=1.348136, min_loss=-0.348136, pass=False
+HST 0.15" vs JWST i2d/far  (0.115"): H_low= 81.0268, J_up= 91.8800, KJ_up/H_low=1.294787, min_loss=-0.294787, pass=False
+HST 0.15" vs JWST cal/base (0.115"): H_low= 81.0268, J_up= 92.9326, KJ_up/H_low=1.309620, min_loss=-0.309620, pass=False
+HST 0.15" vs JWST cal/core (0.085"): H_low= 81.0268, J_up= 92.6441, KJ_up/H_low=1.305554, min_loss=-0.305554, pass=False
+HST 0.15" vs JWST cal/wide (0.160"): H_low= 81.0268, J_up= 93.6216, KJ_up/H_low=1.319329, min_loss=-0.319329, pass=False
+HST 0.15" vs JWST cal/far  (0.115"): H_low= 81.0268, J_up= 94.7387, KJ_up/H_low=1.335072, min_loss=-0.335072, pass=False
+HST 0.26" vs JWST i2d/base (0.115"): H_low= 69.8997, J_up= 89.1712, KJ_up/H_low=1.456651, min_loss=-0.456651, pass=False
+HST 0.26" vs JWST i2d/core (0.085"): H_low= 69.8997, J_up= 90.6897, KJ_up/H_low=1.481457, min_loss=-0.481457, pass=False
+HST 0.26" vs JWST i2d/wide (0.160"): H_low= 69.8997, J_up= 95.6658, KJ_up/H_low=1.562743, min_loss=-0.562743, pass=False
+HST 0.26" vs JWST i2d/far  (0.115"): H_low= 69.8997, J_up= 91.8800, KJ_up/H_low=1.500901, min_loss=-0.500901, pass=False
+HST 0.26" vs JWST cal/base (0.115"): H_low= 69.8997, J_up= 92.9326, KJ_up/H_low=1.518096, min_loss=-0.518096, pass=False
+HST 0.26" vs JWST cal/core (0.085"): H_low= 69.8997, J_up= 92.6441, KJ_up/H_low=1.513383, min_loss=-0.513383, pass=False
+HST 0.26" vs JWST cal/wide (0.160"): H_low= 69.8997, J_up= 93.6216, KJ_up/H_low=1.529351, min_loss=-0.529351, pass=False
+HST 0.26" vs JWST cal/far  (0.115"): H_low= 69.8997, J_up= 94.7387, KJ_up/H_low=1.547600, min_loss=-0.547600, pass=False
+HST 0.39" vs JWST i2d/base (0.115"): H_low= 18.1355, J_up= 89.1712, KJ_up/H_low=5.614370, min_loss=-4.614370, pass=False
+HST 0.39" vs JWST i2d/core (0.085"): H_low= 18.1355, J_up= 90.6897, KJ_up/H_low=5.709979, min_loss=-4.709979, pass=False
+HST 0.39" vs JWST i2d/wide (0.160"): H_low= 18.1355, J_up= 95.6658, KJ_up/H_low=6.023280, min_loss=-5.023280, pass=False
+HST 0.39" vs JWST i2d/far  (0.115"): H_low= 18.1355, J_up= 91.8800, KJ_up/H_low=5.784924, min_loss=-4.784924, pass=False
+HST 0.39" vs JWST cal/base (0.115"): H_low= 18.1355, J_up= 92.9326, KJ_up/H_low=5.851196, min_loss=-4.851196, pass=False
+HST 0.39" vs JWST cal/core (0.085"): H_low= 18.1355, J_up= 92.6441, KJ_up/H_low=5.833031, min_loss=-4.833031, pass=False
+HST 0.39" vs JWST cal/wide (0.160"): H_low= 18.1355, J_up= 93.6216, KJ_up/H_low=5.894576, min_loss=-4.894576, pass=False
+HST 0.39" vs JWST cal/far  (0.115"): H_low= 18.1355, J_up= 94.7387, KJ_up/H_low=5.964913, min_loss=-4.964913, pass=False
+Summary Bilateral 20% floors (HST=0.20, JWST=0.20): 0/24 configurations satisfy KJ_upper/H_lower < 1
+
+=== 5. EXPLICIT NON-FADING COUNTEREXAMPLES FOR NON-PASSING SENSITIVITY REGIMES ===
+CE-1 (HST 0.26" + i2d/base, baseline floors): single spectrum (50000 K, Av=0, p=0.7), J_old1=J_old2=76.436155 nJy (<= J_up=76.436155), J_new2=0, H_obs1=87.278020 nJy (>= H_low_0.26=85.878665), fading=0%
+CE-2 (HST 0.15" + i2d/base, 20% floors): 2-zone static microlensing; old core (50000 K, Av=0) J_old1=J_old2=75.00 nJy, new caustic shell (5000 K, Av=0.5) J_new2=10.00 nJy -> H_obs1=85.6382 in [81.0268, 222.1899], J_obs2=85.0000 in [34.3701, 89.1712], old fading=0%
+
+=== 6. INDEPENDENT FOLLOW-UP PHOTOMETRY CALIBER CROSS-CHECK (0.12 / 0.07 FLOORS) ===
+Wolk MAST audit DRZ / Jan 2025 ref: H_low=105.3102, J_up=80.3939, KJ_up/H_low=0.871684, min_loss=12.83%
+Wolk MAST audit DRZ / Jan 2023 ref: H_low=105.3102, J_up=81.4454, KJ_up/H_low=0.883084, min_loss=11.69%
+Wolk MAST audit min native FLT / Jan 2025 ref: H_low=126.3067, J_up=80.3939, KJ_up/H_low=0.726780, min_loss=27.32%
+Guillochon independent re-measurement: H_low=111.1698, J_up=83.8518, KJ_up/H_low=0.861255, min_loss=13.87%
+
+=== 7. QUANTITATIVE FLIP THRESHOLDS FOR PRIMARY CONFIGURATION ===
+Equal bilateral error floor to flip: 0.144029 (14.4029%)
+HST-only error floor to flip (JWST=0.07): 0.175577 (17.5577%)
+Relative zero-point scale factor to flip: 1.149700 (+14.9700%, delta_AB=0.151462 mag)
+Opposite reference-template bias (direct bound shift): +/- 6.100152 nJy (2-epoch span 12.200304 nJy)
+Opposite reference-template bias (pre-floor flux shift): +/- 6.310066 nJy (2-epoch span 12.620133 nJy)
+Dynamic microlensing demagnification to flip: >= 13.0208% (factor 1.149700x, +0.151462 mag) at 2sig; 53.48% at nominal
+HST-unique emission-line excess required: Delta_H_line >= 13.065562 nJy (13.02% of H_lower, 8.62% of H_nom)
+Single-line non-fading crossover wavelength (line F140/F150 = K_ub): obs=13346.75 A (rest=4610.28 A)
+Line Unique-window peak       : obs=12743.49 A, R140=0.545607, R150=0.000000, F140/F150=     inf, F_line(if_unique/faded)=8.6513e-18 erg/s/cm2, EW_rest(50kK)=163.30 A
+Line [O III] 4363.21          : obs=12631.49 A, R140=0.535450, R150=0.000000, F140/F150=     inf, F_line(if_unique/faded)=8.8935e-18 erg/s/cm2, EW_rest(50kK)=162.58 A
+Line Hgamma 4341.68           : obs=12569.16 A, R140=0.530670, R150=0.000000, F140/F150=     inf, F_line(if_unique/faded)=9.0181e-18 erg/s/cm2, EW_rest(50kK)=161.92 A
+Line Hdelta 4102.89           : obs=11877.87 A, R140=0.009621, R150=0.000000, F140/F150=     inf, F_line(if_unique/faded)=5.2637e-16 erg/s/cm2, EW_rest(50kK)=7700.39 A
+Line Hbeta 4862.68 (overlap)  : obs=14077.46 A, R140=0.542926, R150=0.401041, F140/F150=  0.8458, F_line(if_unique/faded)=7.8701e-18 erg/s/cm2, EW_rest(50kK)=213.80 A
+Line [O III] 5006.84 (overlap): obs=14494.80 A, R140=0.551531, R150=0.420600, F140/F150=  0.8192, F_line(if_unique/faded)=7.5243e-18 erg/s/cm2, EW_rest(50kK)=227.61 A
+Dust extinction increase Delta_Av to mimic 13.02% F150W loss: [0.134578, 0.148320] mag
