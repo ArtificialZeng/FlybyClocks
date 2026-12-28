@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[校准漂移会掩盖 UCAC2 9255556 的伴光吗？](studies/CompanionDrift/README.zh-CN.md) · 模型中扣除固定零点后，最强残差至少约 0.203°。若允许线性漂移和各波长独立的发光位置，反例只剩 0.0973°。
+
 [UCAC2 9255556 的隐藏恒星检验](studies/CompanionClosure/README.zh-CN.md) · 假设伴光集中在半径 0.30 毫角秒内，三时角三波长方案给出的最强闭合相位至少约 0.31°。单独观测中天可能漏检。
 
 [AT 2026anfn 的 A 像](studies/ImageAFading/README.zh-CN.md) · 在限定的热谱和静止透镜模型下，主测光方案要求原区域至少损失约 13% 的 F150W 带内光。更大孔径允许亮度不变。
