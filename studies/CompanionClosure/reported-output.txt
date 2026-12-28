@@ -1,0 +1,124 @@
+=== UCAC2 9255556 (UC01) GEOMETRIC CLOSURE-PHASE VERIFICATION ===
+Frozen flux-ratio range: D in [3.7, 5.9] mag -> f in [0.00436516, 0.03311311]
+SELF_CHECK 3D projection & closure: max_norm_err=0.00e+00, max_ortho_err=5.55e-17, max_tri_err=2.84e-14 m
+SELF_CHECK unit-disk outer Euclidean cover: 1176 dyadic sub-squares verified on closed disk
+PROOF MAIN_R0.30_SINGLE_TRI: CERTIFIED | leaves=434 | uncovered=0 | area=187.0000/187.0000 | global_LB=0.307264 deg | bottleneck=(11.2875..11.3500 mas, 260.8750..261.0000 deg, snap=3)
+PROOF MAIN_R0.30_CONVEX_DUAL: CERTIFIED | leaves=464 | uncovered=0 | area=187.0000/187.0000 | global_LB=0.309043 deg | bottleneck=(10.6000..11.1000 mas, 260.0000..261.0000 deg, snap=5)
+PROOF ALT_SECTOR_RAVE_ENVELOPE_R0.30: CERTIFIED | leaves=431 | uncovered=0 | area=244.0000/244.0000 | global_LB=0.296057 deg | bottleneck=(11.2659..11.3352 mas, 260.7941..260.9412 deg, snap=3)
+PROOF ALT_SECTOR_ALL5_ENVELOPE_R0.30: CERTIFIED | leaves=413 | uncovered=0 | area=425.6000/425.6000 | global_LB=0.280310 deg | bottleneck=(16.6818..16.8545 mas, 278.1765..278.5882 deg, snap=2)
+PROOF CONTROL_POINT_R0.00: CERTIFIED | leaves=608 | uncovered=0 | area=187.0000/187.0000 | global_LB=0.428513 deg | bottleneck=(16.4750..16.6000 mas, 276.7500..277.0000 deg, snap=1)
+PROOF CONTROL_2X_RADIUS_R0.60: CERTIFIED | leaves=449 | uncovered=0 | area=187.0000/187.0000 | global_LB=0.174280 deg | bottleneck=(11.3656..11.3813 mas, 260.4688..260.5000 deg, snap=3)
+PROOF CONTROL_POINT_R0.00_LAM220_ONLY: CERTIFIED | leaves=545 | uncovered=0 | area=187.0000/187.0000 | global_LB=0.156052 deg | bottleneck=(16.4125..16.4438 mas, 272.0000..272.0625 deg, snap=7)
+CONFIG MAIN_STRONGEST_ADVERSARY_R0.30: center rho=11.2897 mas, PA=260.9040 deg -> (E=-11.147730, N=-1.784779) mas, R_max=0.30 mas
+  Snap 0 (H=-2h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.300000 mas, max|CP|=0.316042 deg, CPs=(-0.295365, +0.283786, +0.316042, -0.263109)
+    star 1: E=-11.0629350 mas, N=-1.4970124 mas (dE=+0.0847953, dN=+0.2877665), w=1.00000000
+  Snap 1 (H=-2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.300000 mas, max|CP|=0.100084 deg, CPs=(-0.100084, -0.100084, +0.093675, +0.093675)
+    star 1: E=-11.1617224 mas, N=-1.4851057 mas (dE=-0.0139921, dN=+0.2996732), w=0.99188110
+    star 2: E=-11.1803259 mas, N=-1.4865552 mas (dE=-0.0325956, dN=+0.2982237), w=0.00811890
+  Snap 2 (H=-2h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.300000 mas, max|CP|=0.229243 deg, CPs=(-0.203694, -0.229243, +0.169648, +0.195196)
+    star 1: E=-11.4115257 mas, N=-1.9276488 mas (dE=-0.2637954, dN=-0.1428699), w=1.00000000
+  Snap 3 (H=+0h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.300000 mas, max|CP|=0.313962 deg, CPs=(-0.129270, -0.188725, -0.313962, -0.254507)
+    star 1: E=-10.8571338 mas, N=-1.7102571 mas (dE=+0.2905965, dN=+0.0745218), w=1.00000000
+  Snap 4 (H=+0h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.300000 mas, max|CP|=0.195306 deg, CPs=(-0.195306, +0.000000, +0.000000, -0.195306)
+    star 1: E=-10.9951246 mas, N=-2.0430643 mas (dE=+0.1526057, dN=-0.2582854), w=0.44583490
+    star 2: E=-10.9951248 mas, N=-2.0430644 mas (dE=+0.1526055, dN=-0.2582855), w=0.55416510
+  Snap 5 (H=+0h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.300000 mas, max|CP|=0.314796 deg, CPs=(-0.314796, +0.083843, +0.261590, -0.137049)
+    star 1: E=-11.3278442 mas, N=-2.0246931 mas (dE=-0.1801139, dN=-0.2399142), w=1.00000000
+  Snap 6 (H=+2h, lam=2.05um): D=4.21598 mag (f=0.02058771), K=3, max_r=0.209184 mas, max|CP|=0.000000 deg, CPs=(-0.000000, +0.000000, +0.000000, -0.000000)
+    star 1: E=-11.2280730 mas, N=-1.9115230 mas (dE=-0.0803427, dN=-0.1267441), w=0.54449280
+    star 2: E=-11.2116030 mas, N=-1.9206235 mas (dE=-0.0638727, dN=-0.1358446), w=0.44808760
+    star 3: E=-11.2473380 mas, N=-1.6008324 mas (dE=-0.0996077, dN=+0.1839465), w=0.00741960
+  Snap 7 (H=+2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.300000 mas, max|CP|=0.023666 deg, CPs=(-0.019644, -0.023666, -0.006517, -0.002495)
+    star 1: E=-11.4427599 mas, N=-1.8391602 mas (dE=-0.2950296, dN=-0.0543813), w=1.00000000
+  Snap 8 (H=+2h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.300000 mas, max|CP|=0.194924 deg, CPs=(-0.110614, -0.194924, -0.147581, -0.063271)
+    star 1: E=-11.4386799 mas, N=-1.8579100 mas (dE=-0.2909496, dN=-0.0731311), w=1.00000000
+  => MAIN_STRONGEST_ADVERSARY_R0.30 MAX ABSOLUTE CLOSURE PHASE = 0.316042 deg
+CONFIG CONTROL_POINT_WORST_R0.00: center rho=16.9470 mas, PA=277.0000 deg -> (E=-16.820680, N=2.065320) mas, R_max=0.00 mas
+  Snap 0 (H=-2h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.412918 deg, CPs=(+0.412918, +0.147455, +0.144255, +0.409719)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 1 (H=-2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.431628 deg, CPs=(+0.431628, +0.409580, +0.057811, +0.079859)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 2 (H=-2h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.430613 deg, CPs=(+0.430613, +0.422107, -0.297469, -0.288963)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 3 (H=+0h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.431593 deg, CPs=(+0.047393, -0.431593, -0.358055, +0.120930)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 4 (H=+0h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.115228 deg, CPs=(-0.062579, +0.096686, +0.115228, -0.044037)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 5 (H=+0h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.273393 deg, CPs=(-0.239609, +0.039001, +0.273393, -0.005217)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 6 (H=+2h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.251256 deg, CPs=(+0.218671, +0.251256, +0.084095, +0.051510)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 7 (H=+2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.052170 deg, CPs=(+0.033274, +0.005281, -0.052170, -0.024177)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 8 (H=+2h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.073445 deg, CPs=(-0.003789, -0.018876, +0.058359, +0.073445)
+    star 1: E=-16.8206796 mas, N=+2.0653198 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  => CONTROL_POINT_WORST_R0.00 MAX ABSOLUTE CLOSURE PHASE = 0.431628 deg
+CONFIG CONTROL_2X_RADIUS_ADVERSARY_R0.60: center rho=11.3470 mas, PA=260.4240 deg -> (E=-11.188889, N=-1.887638) mas, R_max=0.60 mas
+  Snap 0 (H=-2h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.599999 mas, max|CP|=0.188444 deg, CPs=(-0.176459, +0.188444, +0.188444, -0.176459)
+    star 1: E=-10.9841239 mas, N=-1.3236608 mas (dE=+0.2047648, dN=+0.5639775), w=0.30693480
+    star 2: E=-10.9841237 mas, N=-1.3236609 mas (dE=+0.2047650, dN=+0.5639774), w=0.69306520
+  Snap 1 (H=-2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.599999 mas, max|CP|=0.042180 deg, CPs=(-0.042180, -0.042179, +0.041136, +0.041136)
+    star 1: E=-11.3636174 mas, N=-1.3136442 mas (dE=-0.1747287, dN=+0.5739941), w=0.37864140
+    star 2: E=-11.3989644 mas, N=-1.3256174 mas (dE=-0.2100757, dN=+0.5620209), w=0.62135860
+  Snap 2 (H=-2h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=3, max_r=0.599999 mas, max|CP|=0.136696 deg, CPs=(-0.136696, -0.136614, +0.136569, +0.136486)
+    star 1: E=-11.0684046 mas, N=-1.2998604 mas (dE=+0.1204841, dN=+0.5877779), w=0.10056270
+    star 2: E=-11.7747218 mas, N=-1.7580277 mas (dE=-0.5858331, dN=+0.1296106), w=0.70284300
+    star 3: E=-11.7816464 mas, N=-1.7946995 mas (dE=-0.5927577, dN=+0.0929388), w=0.19659430
+  Snap 3 (H=+0h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.599999 mas, max|CP|=0.187877 deg, CPs=(-0.127386, -0.127428, -0.187877, -0.187835)
+    star 1: E=-10.6225218 mas, N=-1.6895794 mas (dE=+0.5663669, dN=+0.1980589), w=0.71931920
+    star 2: E=-11.5159367 mas, N=-2.3906677 mas (dE=-0.3270480, dN=-0.5030294), w=0.28068080
+  Snap 4 (H=+0h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.599999 mas, max|CP|=0.147525 deg, CPs=(-0.147525, -0.004991, -0.004990, -0.147525)
+    star 1: E=-11.2540799 mas, N=-2.4840856 mas (dE=-0.0651912, dN=-0.5964473), w=0.11027300
+    star 2: E=-10.8024228 mas, N=-2.3465974 mas (dE=+0.3864659, dN=-0.4589591), w=0.88972700
+  Snap 5 (H=+0h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.599999 mas, max|CP|=0.186451 deg, CPs=(-0.186451, +0.020686, +0.050708, -0.156429)
+    star 1: E=-11.5483206 mas, N=-2.3680631 mas (dE=-0.3594319, dN=-0.4804248), w=1.00000000
+  Snap 6 (H=+2h, lam=2.05um): D=4.21530 mag (f=0.02060061), K=4, max_r=0.544501 mas, max|CP|=0.000000 deg, CPs=(+0.000000, -0.000000, -0.000000, -0.000000)
+    star 1: E=-11.2189700 mas, N=-1.9395266 mas (dE=-0.0300813, dN=-0.0518883), w=0.72358100
+    star 2: E=-11.6650898 mas, N=-1.8165019 mas (dE=-0.4762011, dN=+0.0711364), w=0.00453280
+    star 3: E=-11.3368348 mas, N=-2.3432517 mas (dE=-0.1479461, dN=-0.4556134), w=0.26374050
+    star 4: E=-11.6052504 mas, N=-1.5367476 mas (dE=-0.4163617, dN=+0.3508907), w=0.00814570
+  Snap 7 (H=+2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.599999 mas, max|CP|=0.001920 deg, CPs=(-0.001920, -0.001920, -0.000000, -0.000000)
+    star 1: E=-11.7599321 mas, N=-2.0717815 mas (dE=-0.5710434, dN=-0.1841432), w=0.85573120
+    star 2: E=-11.7601487 mas, N=-2.0711085 mas (dE=-0.5712600, dN=-0.1834702), w=0.14426880
+  Snap 8 (H=+2h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.599999 mas, max|CP|=0.093592 deg, CPs=(-0.050028, -0.093592, -0.076224, -0.032660)
+    star 1: E=-11.7699164 mas, N=-2.0373248 mas (dE=-0.5810277, dN=-0.1496865), w=1.00000000
+  => CONTROL_2X_RADIUS_ADVERSARY_R0.60 MAX ABSOLUTE CLOSURE PHASE = 0.188444 deg
+CONFIG COUNTEREXAMPLE_H0_ONLY_POINT_R0.00: center rho=15.4000 mas, PA=264.7000 deg -> (E=-15.334160, N=-1.422507) mas, R_max=0.00 mas
+  Snap 3 (H=+0h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.089946 deg, CPs=(+0.063815, +0.089580, +0.089946, +0.064181)
+    star 1: E=-15.3341604 mas, N=-1.4225070 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 4 (H=+0h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.007499 deg, CPs=(-0.006394, -0.000076, -0.001181, -0.007499)
+    star 1: E=-15.3341604 mas, N=-1.4225070 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  Snap 5 (H=+0h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.000000 mas, max|CP|=0.091040 deg, CPs=(+0.004284, -0.091040, -0.054543, +0.040781)
+    star 1: E=-15.3341604 mas, N=-1.4225070 mas (dE=+0.0000000, dN=+0.0000000), w=1.00000000
+  => COUNTEREXAMPLE_H0_ONLY_POINT_R0.00 MAX ABSOLUTE CLOSURE PHASE = 0.091040 deg
+CONFIG COUNTEREXAMPLE_H0_ONLY_EXT_R0.30: center rho=15.4500 mas, PA=264.8000 deg -> (E=-15.386414, N=-1.400273) mas, R_max=0.30 mas
+  Snap 3 (H=+0h, lam=2.05um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.300000 mas, max|CP|=0.028366 deg, CPs=(+0.022629, +0.028366, +0.028366, +0.022629)
+    star 1: E=-15.1027889 mas, N=-1.3025147 mas (dE=+0.2836250, dN=+0.0977587), w=0.93521301
+    star 2: E=-15.0968525 mas, N=-1.3218612 mas (dE=+0.2895614, dN=+0.0784121), w=0.06478699
+  Snap 4 (H=+0h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.300000 mas, max|CP|=0.001255 deg, CPs=(-0.001207, -0.000760, -0.000809, -0.001255)
+    star 1: E=-15.0956543 mas, N=-1.3263897 mas (dE=+0.2907597, dN=+0.0738837), w=0.69727963
+    star 2: E=-15.5087190 mas, N=-1.6742103 mas (dE=-0.1223051, dN=-0.2739370), w=0.30272037
+  Snap 5 (H=+0h, lam=2.35um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.300000 mas, max|CP|=0.032115 deg, CPs=(-0.000000, -0.032115, +0.000000, +0.032115)
+    star 1: E=-15.6852523 mas, N=-1.4266441 mas (dE=-0.2988383, dN=-0.0263707), w=0.08390767
+    star 2: E=-15.6852581 mas, N=-1.4265828 mas (dE=-0.2988441, dN=-0.0263094), w=0.91609233
+  => COUNTEREXAMPLE_H0_ONLY_EXT_R0.30 MAX ABSOLUTE CLOSURE PHASE = 0.032115 deg
+CONFIG COUNTEREXAMPLE_LAM220_ONLY_EXT_R0.30: center rho=16.5000 mas, PA=272.8000 deg -> (E=-16.480301, N=0.806021) mas, R_max=0.30 mas
+  Snap 1 (H=-2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=1, max_r=0.300000 mas, max|CP|=0.080774 deg, CPs=(+0.080774, +0.054139, +0.000222, +0.026857)
+    star 1: E=-16.5711953 mas, N=+0.5201222 mas (dE=-0.0908940, dN=-0.2858990), w=1.00000000
+  Snap 4 (H=+0h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=3, max_r=0.300000 mas, max|CP|=0.016203 deg, CPs=(+0.016192, +0.016176, +0.016187, +0.016203)
+    star 1: E=-16.3665748 mas, N=+1.0836293 mas (dE=+0.1137265, dN=+0.2776081), w=0.50861982
+    star 2: E=-16.6194003 mas, N=+1.0718246 mas (dE=-0.1390991, dN=+0.2658034), w=0.23031847
+    star 3: E=-16.6356561 mas, N=+1.0626627 mas (dE=-0.1553549, dN=+0.2566415), w=0.26106171
+  Snap 7 (H=+2h, lam=2.20um): D=5.90000 mag (f=0.00436516), K=2, max_r=0.300000 mas, max|CP|=0.081946 deg, CPs=(+0.081946, +0.000000, +0.000000, +0.081946)
+    star 1: E=-16.3746590 mas, N=+1.0868053 mas (dE=+0.1056422, dN=+0.2807841), w=0.63114265
+    star 2: E=-16.3749563 mas, N=+1.0869170 mas (dE=+0.1053450, dN=+0.2808957), w=0.36885735
+  => COUNTEREXAMPLE_LAM220_ONLY_EXT_R0.30 MAX ABSOLUTE CLOSURE PHASE = 0.081946 deg
+BANDWIDTH_CHECK R_spec=  20.0: max_36 |CP| at main saddle = 0.314578 deg
+BANDWIDTH_CHECK R_spec= 500.0: max_36 |CP| at main saddle = 0.316037 deg
+BANDWIDTH_CHECK R_spec=4000.0: max_36 |CP| at main saddle = 0.316042 deg
+DECLINATION_CHECK d_delta=-0.50 arcsec: max_36 |CP| at main saddle = 0.31604149 deg
+DECLINATION_CHECK d_delta=-0.05 arcsec: max_36 |CP| at main saddle = 0.31604206 deg
+DECLINATION_CHECK d_delta=+0.05 arcsec: max_36 |CP| at main saddle = 0.31604218 deg
+DECLINATION_CHECK d_delta=+0.50 arcsec: max_36 |CP| at main saddle = 0.31604275 deg
+FINAL_SUMMARY: HYPOTHESIS SUPPORTED | continuum_LB=0.309043 deg | adversarial_UB=0.316042 deg | threshold=0.10 deg
+CONTROLS_SUMMARY: point_R0=[0.428513, 0.431628] deg | double_R0.60=[0.174280, 0.188444] deg | H0_only_CE=0.032115 deg (pt 0.091040 deg) | lam220_only_CE=0.081946 deg (pt_LB 0.156052 deg)

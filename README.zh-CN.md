@@ -4,6 +4,8 @@
 
 ## 新研究 · 从观测到结论
 
+[UCAC2 9255556 的隐藏恒星检验](studies/CompanionClosure/README.zh-CN.md) · 假设伴光集中在半径 0.30 毫角秒内，三时角三波长方案给出的最强闭合相位至少约 0.31°。单独观测中天可能漏检。
+
 [AT 2026anfn 的 A 像](studies/ImageAFading/README.zh-CN.md) · 在限定的热谱和静止透镜模型下，主测光方案要求原区域至少损失约 13% 的 F150W 带内光。更大孔径允许亮度不变。
 
 [重排地球自转纪录](studies/RotationRecords/README.zh-CN.md) · 到 2030 年元旦，按同月同天数拼接的每日零时峰值为 +0.311 秒。只匹配天数时达到 +1.007 秒。两者均为历史情景。
