@@ -2,6 +2,19 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md) · [Fireball study](studies/glm/README.en.md) · [Asteroid flybys](#flybys) · [Reproduce the flyby study](#reproduce)
 
+## Public data notes
+
+**4 studies · 6 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-flybyclocks)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [Earth’s rotation and the length of a day](studies/RotationAndTime/README.md) | During the first ten months of 2026, 238 of 304 days were longer than 86,400 seconds. In the same months of the previous three years shorter days were more common. | [159](studies/RotationAndTime/README.md#r159) |
+| [What mass estimates can establish](studies/MassEvidence/README.md) | The largest median remnant mass in Table 4 of the GWTC-6.0 O4c observations is 124 times the mass of the Sun. Its 90% credible interval extends down to 98. A second event has a lower median of 115 solar masses, but its entire interval lies above 100. | [186](studies/MassEvidence/README.md#r186) · [195](studies/MassEvidence/README.md#r195) |
+| [What follow-up observations changed for Gaia candidates](studies/StellarFollowup/README.md) | Of 151 systems on an initial Gaia DR3 list, 35 had estimated minimum companion masses of at least five times the Sun’s mass. None of those 35 systems was listed as having a confirmed compact companion in the follow-up table. | [200](studies/StellarFollowup/README.md#r200) · [201](studies/StellarFollowup/README.md#r201) |
+| [Supernova selection and the Hubble tension](studies/SupernovaSelection/README.md) | A December 2026 preprint by Alessandro Melchiorri tested all 111,930 ways of removing four of the 42 supernovae used to calibrate a local estimate of the universe’s expansion rate. | [196](studies/SupernovaSelection/README.md#r196) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
 ## What the observations can establish
 
 [What could lead reveal about DESI 1917?](studies/DESI1917Lead/README.md) · A strontium correction changes what a future lead limit could exclude for seven zero-metallicity models. The present limit is too loose.
